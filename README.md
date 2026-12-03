@@ -11,8 +11,6 @@
 GitHub Actions 每天北京时间 07:00（UTC 23:00）自动运行 `scripts/refresh.py` 全管线：
 抓取 → 解析 → 步行距离 → 多源合并 → 租金聚合 → 生成地图 → 发布到 Pages。
 
-网站：Pages 部署完成后见仓库 Pages 设置中的地址。
-
 ## 手动更新
 
 Actions 页面 → update-condo-radar → Run workflow。
