@@ -189,6 +189,7 @@ def geocode_projects(names, cache):
 
 
 def main():
+    os.makedirs(OUT, exist_ok=True)
     li = parse_livinginsider()
     dp = parse_dotproperty()
     print(f'LivingInsider 租房解析 {len(li)} 条（有价 {sum(1 for r in li if r["price_thb"])}）')
