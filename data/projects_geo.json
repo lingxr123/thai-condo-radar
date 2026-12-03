@@ -1548,5 +1548,24 @@
  },
  "Walden Asoke": {
   "status": "missing"
+ },
+ "Kraam Sukhumvit 26": {
+  "status": "ok",
+  "lat": 13.7260499,
+  "lng": 100.570059,
+  "osm_name": "Kraam Sukhumvit 26",
+  "osm_type": "building:apartments",
+  "overlap": 3,
+  "dist_to_anchor_m": 4451
+ },
+ "Premier Condo Sukhumvit 24": {
+  "status": "missing"
+ },
+ "Via 31": {
+  "status": "ok",
+  "lat": 13.7392229,
+  "lng": 100.5684107,
+  "osm_name": "Via 31",
+  "dist_to_anchor_m": 3732
  }
 }
