@@ -341,6 +341,13 @@ with open(os.path.join(OUT, 'mymaps-import.csv'), 'w', encoding='utf-8-sig', new
             it['img'] or ''])
 
 tpl = open(os.path.join(HERE, 'scripts', 'template.html'), encoding='utf-8').read()
+
+# vendor（Leaflet 本地库）：云端/全新环境中从 assets/vendor 复制到 out/vendor
+import shutil
+_assets = os.path.join(HERE, 'assets', 'vendor')
+_vendor = os.path.join(OUT, 'vendor')
+if not os.path.exists(_vendor) and os.path.exists(_assets):
+    shutil.copytree(_assets, _vendor)
 # 已建好的 Google My Maps（data/mymaps.json 由 tools/gmaps 生成）
 mp = os.path.join(HERE, 'data', 'mymaps.json')
 mymaps = None
