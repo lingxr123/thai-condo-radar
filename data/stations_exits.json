@@ -1,0 +1,816 @@
+{
+ "siam": {
+  "en": "Siam",
+  "th": "สยาม",
+  "center": [
+   13.74556,
+   100.53417
+  ],
+  "station_nodes": [
+   {
+    "lat": 13.7456236,
+    "lng": 100.5342199,
+    "name": "Siam",
+    "ref": "CEN",
+    "osm_id": "1692209237",
+    "dist_to_center_m": 9
+   }
+  ],
+  "platforms": [
+   {
+    "lat": 13.7446968,
+    "lng": 100.5355829,
+    "name": "แยกเฉลิมเผ่า"
+   },
+   {
+    "lat": 13.7456566,
+    "lng": 100.5334091,
+    "name": "สยามสแควร์"
+   },
+   {
+    "lat": 13.7458988,
+    "lng": 100.5330435,
+    "name": "สยามเซ็นเตอร์"
+   },
+   {
+    "lat": 13.7448757,
+    "lng": 100.5356177,
+    "name": "ป้ายรถป็อป แยกเฉลิมเผ่า"
+   },
+   {
+    "lat": 13.7458154,
+    "lng": 100.5325744,
+    "name": "ป้ายรถป็อป ลิโด้"
+   },
+   {
+    "lat": 13.7430652,
+    "lng": 100.5356072,
+    "name": ""
+   },
+   {
+    "lat": 13.742302,
+    "lng": 100.5333922,
+    "name": "อาคาร 60 ปี คณะสัตวแพทยศาสตร์"
+   }
+  ],
+  "exits": [
+   {
+    "ref": "4",
+    "lat": 13.7455931,
+    "lng": 100.5339752,
+    "name": "",
+    "osm_id": "1697017206",
+    "dist_to_center_m": 21
+   },
+   {
+    "ref": "3",
+    "lat": 13.7457304,
+    "lng": 100.534,
+    "name": "",
+    "osm_id": "1697017196",
+    "dist_to_center_m": 26
+   },
+   {
+    "ref": "",
+    "lat": 13.7457963,
+    "lng": 100.5342781,
+    "name": "",
+    "osm_id": "1699259271",
+    "dist_to_center_m": 29
+   },
+   {
+    "ref": "",
+    "lat": 13.7454707,
+    "lng": 100.53467,
+    "name": "",
+    "osm_id": "1697017212",
+    "dist_to_center_m": 55
+   },
+   {
+    "ref": "2",
+    "lat": 13.7456708,
+    "lng": 100.5335355,
+    "name": "2",
+    "osm_id": "1697017229",
+    "dist_to_center_m": 70
+   },
+   {
+    "ref": "1",
+    "lat": 13.745807,
+    "lng": 100.5335574,
+    "name": "",
+    "osm_id": "1697017224",
+    "dist_to_center_m": 72
+   },
+   {
+    "ref": "6",
+    "lat": 13.7454324,
+    "lng": 100.5348889,
+    "name": "6",
+    "osm_id": "1697017181",
+    "dist_to_center_m": 79
+   },
+   {
+    "ref": "",
+    "lat": 13.7455724,
+    "lng": 100.5349169,
+    "name": "",
+    "osm_id": "1697017190",
+    "dist_to_center_m": 81
+   },
+   {
+    "ref": "Siam Elevator 1",
+    "lat": 13.745513,
+    "lng": 100.534915,
+    "name": "Siam Elevator 1",
+    "osm_id": "5537508322",
+    "dist_to_center_m": 81
+   },
+   {
+    "ref": "Siam Elevator 2",
+    "lat": 13.745441,
+    "lng": 100.53498,
+    "name": "Siam Elevator 2",
+    "osm_id": "5537527323",
+    "dist_to_center_m": 89
+   },
+   {
+    "ref": "",
+    "lat": 13.7453726,
+    "lng": 100.5350112,
+    "name": "",
+    "osm_id": "1697017226",
+    "dist_to_center_m": 94
+   },
+   {
+    "ref": "",
+    "lat": 13.7459175,
+    "lng": 100.5333833,
+    "name": "",
+    "osm_id": "1697066016",
+    "dist_to_center_m": 94
+   },
+   {
+    "ref": "",
+    "lat": 13.745601,
+    "lng": 100.5333065,
+    "name": "",
+    "osm_id": "1698367059",
+    "dist_to_center_m": 94
+   },
+   {
+    "ref": "",
+    "lat": 13.7456472,
+    "lng": 100.535135,
+    "name": "",
+    "osm_id": "1697030021",
+    "dist_to_center_m": 105
+   },
+   {
+    "ref": "",
+    "lat": 13.7457387,
+    "lng": 100.5331545,
+    "name": "",
+    "osm_id": "1697017210",
+    "dist_to_center_m": 112
+   },
+   {
+    "ref": "",
+    "lat": 13.7458722,
+    "lng": 100.5331754,
+    "name": "",
+    "osm_id": "1697017221",
+    "dist_to_center_m": 113
+   },
+   {
+    "ref": "",
+    "lat": 13.7455102,
+    "lng": 100.5352787,
+    "name": "",
+    "osm_id": "1697017186",
+    "dist_to_center_m": 120
+   },
+   {
+    "ref": "",
+    "lat": 13.7452025,
+    "lng": 100.5356536,
+    "name": "",
+    "osm_id": "1697479163",
+    "dist_to_center_m": 166
+   },
+   {
+    "ref": "3",
+    "lat": 13.7464299,
+    "lng": 100.5301614,
+    "name": "",
+    "osm_id": "1697147534",
+    "dist_to_center_m": 445
+   },
+   {
+    "ref": "4",
+    "lat": 13.7462323,
+    "lng": 100.5298633,
+    "name": "",
+    "osm_id": "1697106345",
+    "dist_to_center_m": 473
+   },
+   {
+    "ref": "1",
+    "lat": 13.7466334,
+    "lng": 100.5290273,
+    "name": "",
+    "osm_id": "4588400001",
+    "dist_to_center_m": 570
+   },
+   {
+    "ref": "1",
+    "lat": 13.7467343,
+    "lng": 100.5284657,
+    "name": "",
+    "osm_id": "1700628492",
+    "dist_to_center_m": 632
+   }
+  ],
+  "n_tagged_nodes": 1074
+ },
+ "chidlom": {
+  "en": "Chit Lom",
+  "th": "ชิดลม",
+  "center": [
+   13.74417,
+   100.54306
+  ],
+  "station_nodes": [
+   {
+    "lat": 13.7430684,
+    "lng": 100.5489762,
+    "name": "Phloen Chit",
+    "ref": "E2",
+    "osm_id": "5391631777",
+    "dist_to_center_m": 653
+   },
+   {
+    "lat": 13.7440974,
+    "lng": 100.5430684,
+    "name": "Chit Lom",
+    "ref": "E1",
+    "osm_id": "5391636575",
+    "dist_to_center_m": 8
+   }
+  ],
+  "platforms": [
+   {
+    "lat": 13.743836,
+    "lng": 100.545275,
+    "name": "เซ็นทรัล ชิดลม"
+   },
+   {
+    "lat": 13.7435105,
+    "lng": 100.5457823,
+    "name": "ซอยต้นสน"
+   }
+  ],
+  "exits": [
+   {
+    "ref": "3",
+    "lat": 13.7441677,
+    "lng": 100.5432609,
+    "name": "",
+    "osm_id": "1726159691",
+    "dist_to_center_m": 22
+   },
+   {
+    "ref": "1",
+    "lat": 13.7443453,
+    "lng": 100.5423,
+    "name": "",
+    "osm_id": "1697479237",
+    "dist_to_center_m": 85
+   },
+   {
+    "ref": "5",
+    "lat": 13.7440601,
+    "lng": 100.5440295,
+    "name": "",
+    "osm_id": "1726159689",
+    "dist_to_center_m": 106
+   },
+   {
+    "ref": "Chit Lom Elevator",
+    "lat": 13.7443897,
+    "lng": 100.5420437,
+    "name": "Chit Lom Elevator",
+    "osm_id": "5537551223",
+    "dist_to_center_m": 113
+   },
+   {
+    "ref": "4",
+    "lat": 13.7437729,
+    "lng": 100.5442505,
+    "name": "",
+    "osm_id": "1726159688",
+    "dist_to_center_m": 136
+   }
+  ],
+  "n_tagged_nodes": 781
+ },
+ "phloen-chit": {
+  "en": "Phloen Chit",
+  "th": "เพลินจิต",
+  "center": [
+   13.74333,
+   100.54889
+  ],
+  "station_nodes": [
+   {
+    "lat": 13.7430684,
+    "lng": 100.5489762,
+    "name": "Phloen Chit",
+    "ref": "E2",
+    "osm_id": "5391631777",
+    "dist_to_center_m": 31
+   }
+  ],
+  "platforms": [
+   {
+    "lat": 13.7424776,
+    "lng": 100.5515032,
+    "name": "เพลินจิตเซ็นเตอร์"
+   },
+   {
+    "lat": 13.7431362,
+    "lng": 100.5491343,
+    "name": "BTS เพลินจิต (ทางออก 3)"
+   }
+  ],
+  "exits": [
+   {
+    "ref": "Phloen Chit Elevator",
+    "lat": 13.743063,
+    "lng": 100.549322,
+    "name": "Phloen Chit Elevator",
+    "osm_id": "5537579721",
+    "dist_to_center_m": 55
+   },
+   {
+    "ref": "1",
+    "lat": 13.7432755,
+    "lng": 100.5483676,
+    "name": "",
+    "osm_id": "1726145400",
+    "dist_to_center_m": 57
+   },
+   {
+    "ref": "2",
+    "lat": 13.7431223,
+    "lng": 100.5483425,
+    "name": "",
+    "osm_id": "1726145395",
+    "dist_to_center_m": 64
+   },
+   {
+    "ref": "5",
+    "lat": 13.7432089,
+    "lng": 100.5482487,
+    "name": "",
+    "osm_id": "1726145398",
+    "dist_to_center_m": 71
+   },
+   {
+    "ref": "3",
+    "lat": 13.7430613,
+    "lng": 100.5497426,
+    "name": "",
+    "osm_id": "1726145390",
+    "dist_to_center_m": 97
+   }
+  ],
+  "n_tagged_nodes": 989
+ },
+ "nana": {
+  "en": "Nana",
+  "th": "นานา",
+  "center": [
+   13.74056,
+   100.55528
+  ],
+  "station_nodes": [
+   {
+    "lat": 13.7405358,
+    "lng": 100.5554291,
+    "name": "Nana",
+    "ref": "E3",
+    "osm_id": "5391628766",
+    "dist_to_center_m": 16
+   }
+  ],
+  "platforms": [
+   {
+    "lat": 13.7398879,
+    "lng": 100.5565441,
+    "name": "ซอยสุขุมวิท 11/1"
+   },
+   {
+    "lat": 13.7407003,
+    "lng": 100.5553952,
+    "name": "BTS นานา (ทางออก 1)"
+   },
+   {
+    "lat": 13.7393716,
+    "lng": 100.556887,
+    "name": "สวนชูวิทย์"
+   },
+   {
+    "lat": 13.7388954,
+    "lng": 100.557941,
+    "name": "ซอยสุขุมวิท 15"
+   }
+  ],
+  "exits": [
+   {
+    "ref": "4",
+    "lat": 13.7402255,
+    "lng": 100.5556148,
+    "name": "",
+    "osm_id": "3490640110",
+    "dist_to_center_m": 52
+   },
+   {
+    "ref": "3",
+    "lat": 13.740442,
+    "lng": 100.5557779,
+    "name": "",
+    "osm_id": "3490640103",
+    "dist_to_center_m": 56
+   }
+  ],
+  "n_tagged_nodes": 797
+ },
+ "asoke": {
+  "en": "Asok",
+  "th": "อโศก",
+  "center": [
+   13.73722,
+   100.56
+  ],
+  "station_nodes": [
+   {
+    "lat": 13.7370432,
+    "lng": 100.5603571,
+    "name": "Asok",
+    "ref": "E4",
+    "osm_id": "5391625873",
+    "dist_to_center_m": 43
+   },
+   {
+    "lat": 13.7374671,
+    "lng": 100.561498,
+    "name": "Sukhumvit",
+    "ref": "BL22",
+    "osm_id": "5391691787",
+    "dist_to_center_m": 165
+   }
+  ],
+  "platforms": [
+   {
+    "lat": 13.7341397,
+    "lng": 100.5601927,
+    "name": "ตรงข้ามซอยสุขุมวิท 16"
+   },
+   {
+    "lat": 13.7396653,
+    "lng": 100.5618987,
+    "name": "Sino-Thai Tower"
+   },
+   {
+    "lat": 13.7354217,
+    "lng": 100.5628142,
+    "name": "ซอยประสานมิตร"
+   },
+   {
+    "lat": 13.7343138,
+    "lng": 100.5607048,
+    "name": "ซอยสุขุมวิท 16"
+   }
+  ],
+  "exits": [
+   {
+    "ref": "1",
+    "lat": 13.7374103,
+    "lng": 100.5600529,
+    "name": "",
+    "osm_id": "1726123621",
+    "dist_to_center_m": 22
+   },
+   {
+    "ref": "4",
+    "lat": 13.7370017,
+    "lng": 100.5602019,
+    "name": "",
+    "osm_id": "7739026694",
+    "dist_to_center_m": 33
+   },
+   {
+    "ref": "5",
+    "lat": 13.7374846,
+    "lng": 100.5597356,
+    "name": "",
+    "osm_id": "1726123620",
+    "dist_to_center_m": 41
+   },
+   {
+    "ref": "2",
+    "lat": 13.7374454,
+    "lng": 100.5595968,
+    "name": "",
+    "osm_id": "1726123619",
+    "dist_to_center_m": 50
+   },
+   {
+    "ref": "",
+    "lat": 13.737078,
+    "lng": 100.56052,
+    "name": "",
+    "osm_id": "5537595221",
+    "dist_to_center_m": 59
+   },
+   {
+    "ref": "",
+    "lat": 13.737088,
+    "lng": 100.560571,
+    "name": "",
+    "osm_id": "5537597321",
+    "dist_to_center_m": 64
+   },
+   {
+    "ref": "",
+    "lat": 13.7368267,
+    "lng": 100.560428,
+    "name": "",
+    "osm_id": "1699182459",
+    "dist_to_center_m": 64
+   },
+   {
+    "ref": "",
+    "lat": 13.736821,
+    "lng": 100.560433,
+    "name": "",
+    "osm_id": "5539593522",
+    "dist_to_center_m": 65
+   },
+   {
+    "ref": "",
+    "lat": 13.737055,
+    "lng": 100.5605977,
+    "name": "",
+    "osm_id": "1699182496",
+    "dist_to_center_m": 67
+   },
+   {
+    "ref": "4",
+    "lat": 13.73669,
+    "lng": 100.5606207,
+    "name": "",
+    "osm_id": "1699182499",
+    "dist_to_center_m": 89
+   },
+   {
+    "ref": "3",
+    "lat": 13.7369204,
+    "lng": 100.560787,
+    "name": "",
+    "osm_id": "1699182502",
+    "dist_to_center_m": 92
+   },
+   {
+    "ref": "3",
+    "lat": 13.7368965,
+    "lng": 100.5610316,
+    "name": "",
+    "osm_id": "1690602640",
+    "dist_to_center_m": 118
+   },
+   {
+    "ref": "6",
+    "lat": 13.7366465,
+    "lng": 100.5609508,
+    "name": "",
+    "osm_id": "2223355270",
+    "dist_to_center_m": 121
+   },
+   {
+    "ref": "2",
+    "lat": 13.7368144,
+    "lng": 100.5615551,
+    "name": "",
+    "osm_id": "1693004085",
+    "dist_to_center_m": 175
+   },
+   {
+    "ref": "1",
+    "lat": 13.738532,
+    "lng": 100.5614678,
+    "name": "",
+    "osm_id": "1368244531",
+    "dist_to_center_m": 216
+   }
+  ],
+  "n_tagged_nodes": 739
+ },
+ "phrom-phong": {
+  "en": "Phrom Phong",
+  "th": "พร้อมพงษ์",
+  "center": [
+   13.73056,
+   100.56944
+  ],
+  "station_nodes": [
+   {
+    "lat": 13.7304345,
+    "lng": 100.5697129,
+    "name": "Phrom Phong",
+    "ref": "E5",
+    "osm_id": "5391626093",
+    "dist_to_center_m": 33
+   }
+  ],
+  "platforms": [
+   {
+    "lat": 13.730058,
+    "lng": 100.5700844,
+    "name": ""
+   },
+   {
+    "lat": 13.7289099,
+    "lng": 100.572109,
+    "name": ""
+   }
+  ],
+  "exits": [
+   {
+    "ref": "4",
+    "lat": 13.7299998,
+    "lng": 100.5702173,
+    "name": "",
+    "osm_id": "1726130563",
+    "dist_to_center_m": 105
+   },
+   {
+    "ref": "3",
+    "lat": 13.7301397,
+    "lng": 100.5703037,
+    "name": "",
+    "osm_id": "1726130566",
+    "dist_to_center_m": 105
+   }
+  ],
+  "n_tagged_nodes": 345
+ },
+ "ratchathewi": {
+  "en": "Ratchathewi",
+  "th": "ราชเทวี",
+  "center": [
+   13.75194,
+   100.53194
+  ],
+  "station_nodes": [
+   {
+    "lat": 13.751458,
+    "lng": 100.536801,
+    "name": "Pratunam",
+    "ref": "OR09",
+    "osm_id": "13980424259",
+    "dist_to_center_m": 530
+   }
+  ],
+  "platforms": [
+   {
+    "lat": 13.7548007,
+    "lng": 100.5327982,
+    "name": ""
+   },
+   {
+    "lat": 13.751988,
+    "lng": 100.5350454,
+    "name": ""
+   }
+  ],
+  "exits": [],
+  "n_tagged_nodes": 511
+ },
+ "phaya-thai": {
+  "en": "Phaya Thai",
+  "th": "พญาไท",
+  "center": [
+   13.75667,
+   100.53361
+  ],
+  "station_nodes": [
+   {
+    "lat": 13.7569644,
+    "lng": 100.5338214,
+    "name": "Phaya Thai",
+    "ref": "N2",
+    "osm_id": "5388610344",
+    "dist_to_center_m": 40
+   },
+   {
+    "lat": 13.75671,
+    "lng": 100.5349074,
+    "name": "Phaya Thai",
+    "ref": "A8",
+    "osm_id": "6711028526",
+    "dist_to_center_m": 141
+   }
+  ],
+  "platforms": [
+   {
+    "lat": 13.7594302,
+    "lng": 100.5350896,
+    "name": "Bhumirajanagarindra Hospital"
+   },
+   {
+    "lat": 13.7592845,
+    "lng": 100.5352911,
+    "name": "Opposite Bhumirajanagarindra Hospital"
+   },
+   {
+    "lat": 13.756611,
+    "lng": 100.5337995,
+    "name": ""
+   },
+   {
+    "lat": 13.7574182,
+    "lng": 100.5370853,
+    "name": "Si Ayutthaya Tower"
+   }
+  ],
+  "exits": [
+   {
+    "ref": "2",
+    "lat": 13.7562778,
+    "lng": 100.5336028,
+    "name": "",
+    "osm_id": "1700633958",
+    "dist_to_center_m": 44
+   },
+   {
+    "ref": "5",
+    "lat": 13.75693,
+    "lng": 100.533926,
+    "name": "",
+    "osm_id": "1700639675",
+    "dist_to_center_m": 45
+   },
+   {
+    "ref": "Phaya Thai Elevator",
+    "lat": 13.7570707,
+    "lng": 100.5340171,
+    "name": "Phaya Thai Elevator",
+    "osm_id": "5537356621",
+    "dist_to_center_m": 63
+   },
+   {
+    "ref": "",
+    "lat": 13.7568929,
+    "lng": 100.534386,
+    "name": "",
+    "osm_id": "1714885763",
+    "dist_to_center_m": 88
+   },
+   {
+    "ref": "3",
+    "lat": 13.7576539,
+    "lng": 100.5340701,
+    "name": "",
+    "osm_id": "1700633960",
+    "dist_to_center_m": 120
+   },
+   {
+    "ref": "4",
+    "lat": 13.7575267,
+    "lng": 100.5344392,
+    "name": "",
+    "osm_id": "8041269518",
+    "dist_to_center_m": 131
+   },
+   {
+    "ref": "",
+    "lat": 13.7567824,
+    "lng": 100.5348883,
+    "name": "",
+    "osm_id": "1726180828",
+    "dist_to_center_m": 139
+   },
+   {
+    "ref": "",
+    "lat": 13.7566454,
+    "lng": 100.5355128,
+    "name": "",
+    "osm_id": "1726180827",
+    "dist_to_center_m": 206
+   }
+  ],
+  "n_tagged_nodes": 526
+ }
+}

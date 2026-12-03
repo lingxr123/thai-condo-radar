@@ -1,0 +1,1132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>曼谷百丽宫 2km · 绿线公寓 · 真实步行距离</title>
+<link rel="stylesheet" href="vendor/leaflet.css">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body { font: 13px/1.6 -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+         color: #2C2C2A; background: #F7F7F5; }
+  #app { display: flex; height: 100vh; }
+  aside { width: 400px; min-width: 400px; display: flex; flex-direction: column;
+          background: #fff; border-right: 1px solid rgba(0,0,0,.12); }
+  header { padding: 14px 16px 10px; border-bottom: 1px solid rgba(0,0,0,.08); }
+  h1 { font-size: 15px; font-weight: 500; margin: 0 0 4px; }
+  .sub { font-size: 12px; color: #5F5E5A; }
+  .stats { display: flex; gap: 14px; margin-top: 8px; font-size: 12px; color: #185FA5; }
+  .stats b { font-weight: 500; font-size: 15px; }
+  .filters { display: flex; gap: 6px; padding: 10px 16px 6px; flex-wrap: wrap;
+             border-bottom: 1px solid rgba(0,0,0,.08); }
+  .filters button { font: inherit; font-size: 12px; padding: 3px 9px; cursor: pointer;
+             border: 1px solid rgba(0,0,0,.15); background: #fff; border-radius: 999px; color: #2C2C2A; }
+  .filters button.on { background: #E6F1FB; border-color: #185FA5; color: #0C447C; }
+  .fbar { display: flex; gap: 8px; padding: 4px 16px; flex-wrap: wrap; align-items: center;
+          font-size: 12px; color: #5F5E5A; }
+  .fbar:last-of-type { padding-bottom: 9px; border-bottom: 1px solid rgba(0,0,0,.08); }
+  .fbar select { font: inherit; font-size: 12px; padding: 2px 4px; border: 1px solid rgba(0,0,0,.15);
+                 border-radius: 5px; background: #fff; color: #2C2C2A; }
+  .fbar label { display: inline-flex; align-items: center; gap: 3px; cursor: pointer; }
+  .fbar input[type=checkbox] { margin: 0; }
+  #list { overflow-y: auto; flex: 1; }
+  .row { padding: 9px 16px; border-bottom: 1px solid rgba(0,0,0,.05); cursor: pointer; }
+  .row:hover { background: #F1EFE8; }
+  .row.on { background: #E6F1FB; }
+  .r1 { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .name { font-size: 13px; font-weight: 500; }
+  .walk { font-size: 12px; white-space: nowrap; padding: 1px 7px; border-radius: 999px; color: #fff; }
+  .r2 { font-size: 12px; color: #5F5E5A; margin-top: 2px; }
+  main { flex: 1; position: relative; }
+  #map { position: absolute; inset: 0; }
+  .dot { border-radius: 50%; border: 1.5px solid #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.25); }
+  .stn { font-size: 11px; color: #0F6E56; background: rgba(255,255,255,.9);
+         padding: 0 4px; border-radius: 3px; white-space: nowrap; }
+  .pop { font-size: 12px; line-height: 1.65; }
+  .pop h3 { margin: 0 0 4px; font-size: 13px; font-weight: 500; }
+  .pop a { color: #185FA5; }
+  .badge { display: inline-block; background: #E1F5EE; color: #085041; padding: 1px 6px;
+           border-radius: 4px; font-size: 11px; }
+  .warn { position: absolute; left: 12px; bottom: 12px; z-index: 500; max-width: 380px;
+          background: rgba(255,255,255,.94); border: 1px solid rgba(0,0,0,.12);
+          border-radius: 8px; padding: 8px 10px; font-size: 11px; color: #5F5E5A; }
+  .legend { position: absolute; right: 12px; top: 12px; z-index: 500; background: rgba(255,255,255,.94);
+            border: 1px solid rgba(0,0,0,.12); border-radius: 8px; padding: 8px 10px; font-size: 11px; }
+  .legend div { display: flex; align-items: center; gap: 6px; margin: 3px 0; }
+  .sw { width: 10px; height: 10px; border-radius: 50%; }
+  /* Google 地图导出 */
+  .gbtn { font: inherit; font-size: 11px; padding: 3px 9px; border-radius: 5px; cursor: pointer;
+          border: 1px solid #185FA5; background: #E6F1FB; color: #0C447C; white-space: nowrap; }
+  .gbtn:hover { background: #D3E6F8; }
+  a.gbtn { text-decoration: none; display: inline-block; }
+  .gbtn.ghost { border-color: rgba(0,0,0,.16); background: #fff; color: #2C2C2A; }
+  #gmodal { position: fixed; inset: 0; z-index: 2000; background: rgba(20,20,18,.45);
+            display: none; align-items: center; justify-content: center; padding: 16px; }
+  #gmodal.on { display: flex; }
+  .gcard { background: #fff; border-radius: 12px; max-width: 520px; width: 100%; max-height: 88vh;
+           overflow: auto; padding: 18px 20px; box-shadow: 0 12px 40px rgba(0,0,0,.3); }
+  .gcard h2 { margin: 0 0 2px; font-size: 15px; }
+  .gcard p { font-size: 12px; color: #5F5E5A; line-height: 1.7; margin: 6px 0; }
+  .gstep { display: flex; gap: 8px; margin: 9px 0; font-size: 12px; line-height: 1.6; color: #2C2C2A; }
+  .gstep b { flex: 0 0 18px; height: 18px; border-radius: 50%; background: #185FA5; color: #fff;
+             font-size: 11px; font-weight: 500; display: flex; align-items: center; justify-content: center; }
+  .gacts { display: flex; gap: 7px; flex-wrap: wrap; margin: 12px 0 6px; }
+  .pk { flex: 0 0 14px; display: flex; align-items: center; }
+  .pk input { margin: 0; }
+  #pickbar { display: none; align-items: center; gap: 8px; padding: 7px 14px; font-size: 12px;
+             background: #FDF3E7; border-top: 1px solid rgba(0,0,0,.08); flex-wrap: wrap; }
+  #pickbar.on { display: flex; }
+
+  /* 云服务 · 登录 / 关注清单 */
+  #btn-watch.watch-on { background: #E1F5EE; border-color: #0F6E56; color: #085041; }
+  #wmodal { position: fixed; inset: 0; z-index: 2100; background: rgba(20,20,18,.45);
+            display: none; align-items: center; justify-content: center; padding: 16px; }
+  #wmodal.on { display: flex; }
+  .wtabs { display: flex; gap: 6px; margin: 4px 0 10px; }
+  .wtabs button { font: inherit; font-size: 12px; padding: 4px 12px; border-radius: 999px;
+                  border: 1px solid rgba(0,0,0,.15); background: #fff; color: #2C2C2A; cursor: pointer; }
+  .wtabs button.on { background: #E6F1FB; border-color: #185FA5; color: #0C447C; }
+  .winput { font: inherit; font-size: 13px; padding: 6px 9px; border: 1px solid rgba(0,0,0,.18);
+            border-radius: 6px; width: 100%; background: #fff; color: #2C2C2A; }
+  .wrow { display: flex; gap: 7px; margin-top: 8px; }
+  .wrow .winput { flex: 1; min-width: 0; }
+  .werr { color: #A32D2D; font-size: 12px; min-height: 18px; margin-top: 6px; line-height: 1.5; }
+  .whint { font-size: 11px; color: #888780; margin: 6px 0 0; }
+  .wbar { display: flex; align-items: center; justify-content: space-between; gap: 8px;
+          font-size: 12px; color: #5F5E5A; padding: 2px 0 8px;
+          border-bottom: 1px solid rgba(0,0,0,.08); margin-bottom: 10px; }
+  .witem { border: 1px solid rgba(0,0,0,.1); border-radius: 8px; padding: 9px 10px; margin-bottom: 8px; }
+  .wtop { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+  .wtop b { font-size: 13px; font-weight: 500; }
+  .wmeta { font-size: 11px; color: #5F5E5A; margin: 2px 0 6px; }
+  .wctl { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+  .wctl select, .wctl input { font: inherit; font-size: 12px; padding: 3px 6px; border-radius: 5px;
+                              border: 1px solid rgba(0,0,0,.15); background: #fff; color: #2C2C2A; }
+  .wctl .wnote { flex: 1; min-width: 130px; }
+  .wdel { font: inherit; font-size: 11px; border: none; background: none; color: #A32D2D;
+          cursor: pointer; padding: 0; }
+  .wempty { font-size: 12px; color: #888780; padding: 12px 2px; }
+  .wtag { display: inline-block; font-size: 10px; color: #085041; background: #E1F5EE;
+          border-radius: 3px; padding: 0 4px; margin-left: 5px; vertical-align: 1px; }
+  /* 关注状态回写到主页面：已约看最醒目 */
+  .wtag[data-st="scheduled"]    { background: #A32D2D; color: #fff; font-weight: 600; }
+  .wtag[data-st="todo"]         { background: #E6F1FB; color: #185FA5; }
+  .wtag[data-st="visited"]      { background: #E1F5EE; color: #085041; }
+  .wtag[data-st="revisit"]      { background: #FAEEDA; color: #854F0B; }
+  .wtag[data-st="negotiating"]  { background: #EEDEF6; color: #712B89; }
+  .wtag[data-st="dropped"]      { background: #F1EFE8; color: #888780; }
+  .row.w-scheduled { background: #FFF2F0; }
+  .row.w-scheduled .name { color: #A32D2D; font-weight: 600; }
+  .wpin { position: absolute; top: -6px; right: -7px; z-index: 2; width: 16px; height: 16px;
+          border-radius: 50%; background: #A32D2D; color: #fff; font-size: 10px; font-weight: 600;
+          line-height: 16px; text-align: center; border: 1.5px solid #fff;
+          box-shadow: 0 1px 3px rgba(0,0,0,.3); }
+
+  /* 移动端：地图在上、列表在下，避免 400px 侧栏把地图挤没 */
+  @media (max-width: 820px) {
+    #app { flex-direction: column-reverse; height: 100vh; }
+    aside { width: 100%; min-width: 0; height: 52vh; border-right: none;
+            border-top: 1px solid rgba(0,0,0,.12); }
+    main { height: 48vh; flex: none; }
+    header { padding: 9px 12px 7px; }
+    h1 { font-size: 14px; }
+    .sub { display: none; }
+    .stats { margin-top: 5px; gap: 10px; }
+    .filters, .fbar { padding-left: 12px; padding-right: 12px; }
+    .warn { display: none; }
+    .legend { font-size: 10px; padding: 5px 7px; gap: 4px; }
+    .row { padding: 8px 12px; }
+  }
+</style>
+</head>
+<body>
+<div id="app">
+  <aside>
+    <header>
+      <h1>曼谷百丽宫 2km · 绿线公寓</h1>
+      <div class="sub">只公寓 · 只绿线 · 按真实步行距离排序（非直线）</div>
+      <div class="stats">
+        <span><b id="s-proj">0</b> 个项目</span>
+        <span><b id="s-unit">0</b> 套在售</span>
+        <span><b id="s-med">-</b> m 中位步行</span>
+        <span id="s-sched-box" style="display:none;color:#A32D2D"><b id="s-sched">0</b> 已约看</span>
+      </div>
+      <div style="margin-top:7px;display:flex;gap:6px;flex-wrap:wrap">
+        <a class="gbtn" id="btn-google" href="https://www.google.com/maps/d/u/0/" target="_blank" rel="noopener">在 Google 地图打开全部</a>
+        <button class="gbtn ghost" id="btn-quick">下载 KML</button>
+        <button class="gbtn ghost" id="btn-watch">关注清单</button>
+      </div>
+    </header>
+    <div class="filters">
+      <button data-max="99999" class="on">全部</button>
+      <button data-max="300">≤300m</button>
+      <button data-max="600">≤600m</button>
+      <button data-max="1000">≤1000m</button>
+    </div>
+    <div class="fbar">
+      <label>预算
+        <select id="f-budget">
+          <option value="999999999999">不限</option>
+          <option value="5000000">≤500 万</option>
+          <option value="10000000">≤1000 万</option>
+          <option value="20000000">≤2000 万</option>
+          <option value="50000000">≤5000 万</option>
+        </select>
+      </label>
+      <label>卧室
+        <select id="f-beds">
+          <option value="">不限</option>
+          <option value="studio">Studio</option>
+          <option value="1">1 房</option>
+          <option value="2">2 房</option>
+          <option value="3">3 房及以上</option>
+        </select>
+      </label>
+      <label>排序
+        <select id="f-sort">
+          <option value="walk">步行最近</option>
+          <option value="price">总价最低</option>
+          <option value="ppsqm">单价最低</option>
+          <option value="yield">回报率最高</option>
+          <option value="fresh">最新上架</option>
+        </select>
+      </label>
+    </div>
+    <div class="fbar">
+      <label><input type="checkbox" id="f-fresh3"> 只看 3 个月内上架</label>
+      <label><input type="checkbox" id="f-exit"> 只看真实出口</label>
+      <label><input type="checkbox" id="f-img"> 只看有图</label>
+    </div>
+    <div id="list"></div>
+    <div id="pickbar">
+      <span>已勾 <b id="pk-n">0</b> 个</span>
+      <button class="gbtn" id="pk-go">Google 地图打开看房动线</button>
+      <button class="gbtn ghost" id="pk-watch">存入关注清单</button>
+      <button class="gbtn ghost" id="pk-clear">清空</button>
+    </div>
+  </aside>
+  <main>
+    <div id="map"></div>
+    <div class="legend">
+      <div><span class="sw" style="background:#1D9E75"></span>步行 ≤300 m</div>
+      <div><span class="sw" style="background:#378ADD"></span>301–600 m</div>
+      <div><span class="sw" style="background:#EF9F27"></span>601–1000 m</div>
+      <div><span class="sw" style="background:#888780"></span>&gt;1000 m</div>
+    </div>
+    <div id="tilewarn" style="display:none;position:absolute;left:12px;top:12px;z-index:800;background:#FDF3E7;border:1px solid #EF9F27;color:#8A5A10;padding:7px 11px;border-radius:6px;font-size:12px"></div>
+    <div class="warn">底图为本地离线瓦片（无需 key、无需代理）。步行距离为 OSRM 步行走路网实测，终点为 BTS 真实出入口编号；标注「站心估算」的项目因 OSM 缺该站出入口数据，精度约 ±100 m。</div>
+  </main>
+</div>
+
+<div id="gmodal">
+  <div class="gcard">
+    <h2>在 Google 地图里看这批房源</h2>
+    <p>当前筛选：<b id="g-n">0</b> 个项目 / <b id="g-u">0</b> 套。</p>
+
+    <div id="g-ready" style="display:none">
+      <p><b id="g-title">—</b><br/>
+        这张图已经建在<b>你自己的 Google 账号</b>里，含全部项目 + 8 个绿线站点。点下面按钮直接打开，不用再导入。</p>
+      <div class="gacts">
+        <button class="gbtn" id="g-view">在 Google 地图打开</button>
+        <button class="gbtn ghost" id="g-kml">下载当前筛选 KML</button>
+        <button class="gbtn ghost" id="g-csv">下载 CSV</button>
+      </div>
+      <div class="gstep"><b>手机</b><span>Google 地图 App → 右下「已保存」→「地图」→ 同名地图，点位写着步行几米、到几号口、在售几套、多少钱。</span></div>
+      <div class="gstep"><b>更新</b><span>房源刷新后：点「下载 KML」，到 My Maps 打开这张图 → 图层右下「⋮」→「重新导入并合并」或新建图层导入，30 秒完成。</span></div>
+      <p id="g-editline" style="border-top:1px solid rgba(0,0,0,.08);padding-top:8px"></p>
+    </div>
+
+    <div id="g-todo">
+      <p>还没有建好 Google 地图。点下面「下载 KML」，再到 My Maps 导入一次即可（只需一次）。</p>
+      <div class="gacts">
+        <button class="gbtn" id="g-kml2">① 下载 KML</button>
+        <button class="gbtn ghost" id="g-csv2">② 下载 CSV</button>
+        <button class="gbtn ghost" id="g-open2">③ 打开 My Maps</button>
+      </div>
+      <div class="gstep"><b>1</b><span>点「下载 KML」，文件落到浏览器下载目录。</span></div>
+      <div class="gstep"><b>2</b><span>「打开 My Maps」→「+ 创建新地图」→ 图层下「导入」→ 选刚下载的 kml。</span></div>
+    </div>
+
+    <div class="gacts" style="justify-content:flex-end"><button class="gbtn ghost" id="g-close">关闭</button></div>
+  </div>
+</div>
+
+<div id="wmodal">
+  <div class="gcard">
+    <h2>关注清单与看房进度</h2>
+    <p id="w-sub">清单存在云端，换手机打开也是同一份。</p>
+
+    <div id="w-login">
+      <div class="wtabs">
+        <button data-m="phone" class="on">手机号</button>
+        <button data-m="email">邮箱</button>
+      </div>
+      <input class="winput" id="w-phone" type="tel" inputmode="numeric" maxlength="11" placeholder="11 位手机号">
+      <input class="winput" id="w-email" type="email" placeholder="邮箱地址" style="display:none">
+      <div class="wrow">
+        <input class="winput" id="w-code" type="text" inputmode="numeric" maxlength="6" placeholder="6 位验证码">
+        <button class="gbtn ghost" id="w-send">获取验证码</button>
+      </div>
+      <div class="werr" id="w-err"></div>
+      <div class="gacts"><button class="gbtn" id="w-submit">登录 / 注册</button></div>
+      <p class="whint">首次登录自动注册，不需要密码。手机号仅支持中国大陆 11 位；短信有每日发送上限，收不到就切「邮箱」。</p>
+    </div>
+
+    <div id="w-in" style="display:none">
+      <div class="wbar"><span id="w-who">—</span><button class="gbtn ghost" id="w-out">退出登录</button></div>
+      <div class="gacts">
+        <button class="gbtn" id="w-add">存入当前勾选的楼盘</button>
+        <button class="gbtn ghost" id="w-reload">刷新</button>
+      </div>
+      <div id="w-list"></div>
+    </div>
+
+    <div class="werr" id="w-err2"></div>
+
+    <div class="gacts" style="justify-content:flex-end"><button class="gbtn ghost" id="w-close">关闭</button></div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-cloud-sdk@dev/lib/index.global.js"></script>
+<script src="vendor/leaflet.js"></script>
+<script>
+const DATA = __DATA__;
+const COLOR = m => m <= 300 ? '#1D9E75' : m <= 600 ? '#378ADD' : m <= 1000 ? '#EF9F27' : '#888780';
+const fmtM = v => v == null ? '-' : '฿' + (v / 1e6).toFixed(1) + 'M';
+
+const map = L.map('map', {
+  zoomControl: true, scrollWheelZoom: true, minZoom: 13, maxZoom: 19
+}).setView([DATA.anchor.lat, DATA.anchor.lng], 14);
+
+/* 底图策略（2026-11 实测）
+   - Carto basemaps 已强制 API key，返回 "API KEY REQUIRED" 灰图 → 弃用
+   - tile.openstreetmap.org 国内直连超时 → 只能当备选
+   - tile.openstreetmap.fr/hot 直连可通，但慢
+   - 默认用本地离线瓦片：无 key、无代理、断网可看、发给别人不白屏
+   若本地瓦片缺失（例如只拷走了 index.html），自动回退到在线 HOT。 */
+let tileErr = 0, fellBack = false;
+const baseLocal = L.tileLayer('tiles/{z}/{x}/{y}.png', {
+  minZoom: 13, maxNativeZoom: 16, maxZoom: 19,
+  attribution: '&copy; OpenStreetMap contributors · 本地离线瓦片'
+});
+const baseHOT = L.tileLayer('https://{s}.tile.openstreetmap.fr/hot/{z}/{x}/{y}.png', {
+  minZoom: 13, maxNativeZoom: 18, maxZoom: 19, subdomains: 'abc',
+  attribution: '&copy; OpenStreetMap contributors · HOT'
+});
+const baseOSM = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  minZoom: 13, maxNativeZoom: 18, maxZoom: 19,
+  attribution: '&copy; OpenStreetMap contributors'
+});
+
+baseLocal.on('tileerror', () => {
+  tileErr++;
+  if (tileErr >= 4 && !fellBack) {
+    fellBack = true;
+    map.removeLayer(baseLocal);
+    baseHOT.addTo(map);
+    const w = document.getElementById('tilewarn');
+    if (w) { w.style.display = 'block'; w.textContent = '本地瓦片缺失，已自动切换到在线底图（需联网）'; }
+  }
+});
+baseLocal.addTo(map);
+L.control.layers({ '本地离线（推荐）': baseLocal, '在线 HOT': baseHOT, '在线 OSM（需代理）': baseOSM }, null,
+                 { position: 'topright', collapsed: false }).addTo(map);
+
+L.circle([DATA.anchor.lat, DATA.anchor.lng], {
+  radius: DATA.radius, color: '#E24B4A', weight: 1.5, dashArray: '6 5',
+  fillColor: '#E24B4A', fillOpacity: .04
+}).addTo(map);
+
+L.marker([DATA.anchor.lat, DATA.anchor.lng], {
+  icon: L.divIcon({ className: '', html: '<div class="dot" style="width:16px;height:16px;background:#E24B4A"></div>', iconSize: [16,16], iconAnchor: [8,8] })
+}).addTo(map).bindPopup('<div class="pop"><h3>百丽宫 Siam Paragon</h3>2 公里筛选圆心</div>');
+
+DATA.stations.forEach(s => {
+  L.marker([s.lat, s.lng], {
+    icon: L.divIcon({ className: '', html: '<div class="dot" style="width:11px;height:11px;background:#0F6E56"></div>', iconSize: [11,11], iconAnchor: [5.5,5.5] })
+  }).addTo(map).bindTooltip('BTS ' + s.en, { permanent: true, direction: 'right', className: 'stn', offset: [6, 0] });
+});
+
+let line = null, activeMk = null, exitDot = null;
+const layer = L.layerGroup().addTo(map);
+
+function srcShort(s) {
+  return ({ dotproperty: 'DotProperty', livinginsider: 'LivingInsider' })[s] || s;
+}
+
+function exitLabel(it) {
+  if (it.exit_kind === 'exit') return it.exit ? ` ${it.exit} 号口` : ' 出口';
+  return '（站心估算）';
+}
+
+function fmtSqm(u) {
+  if (!u.sqm) return '面积未知';
+  return u.sqm + ' sqm' + (u.sqm_src === 'estimated' ? '（估）' : '');
+}
+function fmtBeds(b) {
+  return (b || '').replace('studio', 'Studio').replace(/(\d)bedroom/, '$1 房');
+}
+function fmtAge(m) {
+  if (m == null) return '时间未知';
+  if (m <= 0) return '本月新上';
+  if (m <= 1) return '1 个月内';
+  if (m < 12) return m + ' 个月前';
+  return (m / 12).toFixed(1).replace('.0', '') + ' 年前';
+}
+function fmtTenure(t) {
+  if (!t) return '';
+  const map = { leasehold: ['Leasehold', '#A32D2D', '租赁产权（有年限），价格低但不可永久持有'],
+                freehold: ['Freehold', '#0F6E56', '永久产权'],
+                'foreign-quota': ['外籍配额', '#185FA5', '已标明外籍配额，外国人可直接购买'] };
+  const v = map[t];
+  if (!v) return '';
+  return `<span title="${v[2]}" style="color:${v[1]};border:1px solid ${v[1]}33;background:${v[1]}11;padding:0 4px;border-radius:3px;font-size:10px">${v[0]}</span>`;
+}
+function fmtPpsqm(v) {
+  return v ? '฿' + Math.round(v / 1000) + 'k/sqm' : '';
+}
+function ppsqmLabel(it) {
+  if (!it.ppsqm_med) return '';
+  const s = fmtPpsqm(it.ppsqm_med);
+  return it.ppsqm_warn ? s + '<span title="单价明显低于曼谷核心区水平，可能是面积估算偏差或租赁产权，务必核实" style="color:#A32D2D"> ?</span>' : s;
+}
+
+function fmtRent(v) { return '฿' + v.toLocaleString('en'); }
+function rentLabel(it) {
+  if (!it.rent_med) return '';
+  const y = it.yield_pct ? ' · <span title="毛回报率 = 月租中位×12 ÷ 售价中位，楼盘级估算；租售户型结构不同时会有偏差，样本少于 3 套的仅供参考">毛回报 ' + it.yield_pct + '%' + (it.rent_n < 3 ? '（样本少）' : '') + '</span>' : '';
+  return fmtRent(it.rent_med) + '/月' + y;
+}
+
+/* 关注清单状态（云端 radar_watchlist）回写到主页：key = project_key(楼盘名) */
+const WSTATUS = { todo: '待核实', scheduled: '已约看', visited: '已看',
+                  revisit: '需复看', negotiating: '议价', dropped: '放弃' };
+window.__watch = window.__watch || {};   // project -> row，由云服务模块填充
+
+function watchTagHtml(project) {
+  const r = window.__watch[project];
+  if (!r) return '';
+  const st = r.status || 'todo';
+  const label = WSTATUS[st] || st;
+  return '<span class="wtag" data-st="' + String(st).replace(/"/g, '') + '">' + label + '</span>';
+}
+
+function popupHtml(it) {
+  const head = it.img
+    ? `<img src="${it.img}" alt="" loading="lazy" referrerpolicy="no-referrer"
+         style="width:100%;height:112px;object-fit:cover;border-radius:5px;margin-bottom:6px"
+         onerror="this.style.display='none'">` : '';
+  const rows = it.units.slice(0, 8).map(u => {
+    const stale = (u.flags || []).includes('stale') ? '<span style="color:#A32D2D">过期?</span>' : '';
+    return `<div style="padding:4px 0;border-bottom:1px dashed rgba(0,0,0,.07)">
+      <a href="${u.url}" target="_blank" rel="noopener"><b>${fmtM(u.price)}</b></a>
+      ${fmtBeds(u.beds)} · ${fmtSqm(u)}
+      ${u.floor ? ' · ' + u.floor + ' 楼' : ''}${u.dir ? ' · 朝' + u.dir : ''}
+      ${u.ppsqm ? ' · ' + fmtPpsqm(u.ppsqm) : ''}
+      <span style="color:#888780">· ${fmtAge(u.age)} · ${u.src}</span> ${fmtTenure(u.tenure)} ${stale}</div>`;
+  }).join('');
+  const more = it.units.length > 8 ? `<div style="color:#888780;padding-top:4px">另有 ${it.units.length - 8} 套未显示</div>` : '';
+  const freshTxt = it.fresh != null ? fmtAge(it.fresh) : '时间未知';
+  const estTxt = it.est_n ? `　<span style="color:#8A5A10">${it.est_n} 套面积为估算</span>` : '';
+  return `<div class="pop">
+    ${head}
+    <h3>${it.project}${watchTagHtml(it.project)}</h3>
+    <div><span class="badge">步行 ${it.walk_m} m · ${it.walk_min} 分钟 → BTS ${it.station}${exitLabel(it)}</span></div>
+    <div style="margin-top:4px">直线 ${it.straight_m} m　绕行 ${it.detour}×　距百丽宫 ${it.dist_anchor_m} m</div>
+    <div>在售 <b>${it.n}</b> 套　${fmtM(it.min_price)}${it.max_price && it.max_price !== it.min_price ? '–' + fmtM(it.max_price) : ''}
+      ${it.ppsqm_med ? '　' + ppsqmLabel(it) : ''}</div>
+    ${it.rent_med ? `<div>在租 <b>${it.rent_n}</b> 套　参考租金 ${fmtRent(it.rent_med)}/月${it.rent_max && it.rent_max !== it.rent_min ? '（' + fmtRent(it.rent_min) + '–' + fmtRent(it.rent_max) + '）' : ''}${it.yield_pct ? '　毛回报 <b>' + it.yield_pct + '%</b>' : ''}</div>` : ''}
+    <div style="margin-top:3px"><a href="${gmView(it)}" target="_blank" rel="noopener">Google 地图查看</a>　|　<a href="${gmWalk(it)}" target="_blank" rel="noopener">步行导航到 BTS ${it.station}${exitLabel(it)}</a></div>
+    <div>户型 ${it.beds.join('/')}　面积 ${it.sqm_min || '-'}–${it.sqm_max || '-'} sqm</div>
+    <div>最新上架 ${freshTxt}　来源 ${it.sources.map(srcShort).join(' + ')}${estTxt}</div>
+    <div style="margin-top:5px;border-top:1px solid rgba(0,0,0,.08);padding-top:4px">${rows}${more}</div>
+  </div>`;
+}
+
+const state = { maxWalk: 99999, budget: 999999999999, beds: '', sort: 'walk',
+                fresh3: false, exitOnly: false, imgOnly: false };
+const picked = new Set();   // 勾选进「看房动线」的项目名
+
+function pass(it) {
+  if (it.walk_m > state.maxWalk) return false;
+  if (state.budget < 999999999999) {
+    if (!it.min_price || it.min_price > state.budget) return false;
+  }
+  if (state.beds) {
+    if (state.beds === 'studio') {
+      if (!it.units.some(u => (u.beds || '') === 'studio')) return false;
+    } else {
+      const n = +state.beds;
+      if (!it.units.some(u => {
+        const m = /^(\d)bedroom/.exec(u.beds || '');
+        return m && +m[1] >= n;
+      })) return false;
+    }
+  }
+  if (state.fresh3 && !(it.fresh != null && it.fresh <= 3)) return false;
+  if (state.exitOnly && it.exit_kind !== 'exit') return false;
+  if (state.imgOnly && !it.img) return false;
+  return true;
+}
+
+function render() {
+  layer.clearLayers();
+  const rows = currentRows();
+
+  const list = document.getElementById('list');
+  list.innerHTML = '';
+  if (!rows.length) {
+    list.innerHTML = '<div style="padding:24px 16px;color:#888780">没有符合当前条件的项目，放宽一下筛选试试。</div>';
+  }
+  rows.forEach(it => {
+    const wr = window.__watch[it.project];
+    const sched = wr && wr.status === 'scheduled';
+    const schedPin = sched ? '<span class="wpin">约</span>' : '';
+    const div = document.createElement('div');
+    div.className = 'row' + (sched ? ' w-scheduled' : '');
+    div.dataset.project = it.project;
+    div.innerHTML = `<div class="r1"><label class="pk" onclick="event.stopPropagation()"><input type="checkbox" class="pickbox" data-k="${String(it.project).replace(/"/g, '&quot;')}"${picked.has(it.project) ? ' checked' : ''}></label><span class="name">${it.project}</span>${watchTagHtml(it.project)}
+        <span class="walk" style="background:${COLOR(it.walk_m)}">${it.walk_m} m</span></div>
+      <div class="r2">BTS ${it.station}${exitLabel(it)} · ${it.walk_min} 分钟
+        · ${fmtM(it.min_price)}${it.ppsqm_med ? ' · ' + ppsqmLabel(it) : ''}</div>
+      <div class="r2">${it.n} 套 · ${it.sqm_min || '-'}–${it.sqm_max || '-'} sqm
+        ${it.rent_med ? `· 在租 ${it.rent_n} 套 · ${rentLabel(it)}` : ''}
+        · ${it.fresh != null ? fmtAge(it.fresh) : '时间未知'} · ${it.sources.map(srcShort).join('+')}</div>`;
+    div.onclick = () => focus(it, div);
+    list.appendChild(div);
+    if (it.img) {
+      L.marker([it.lat, it.lng], {
+        icon: L.divIcon({ className: '', html:
+          `<div style="position:relative;width:34px;height:34px">
+             <div style="width:34px;height:34px;border-radius:50%;border:2px solid ${COLOR(it.walk_m)};overflow:hidden;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.3)">
+               <img src="${it.img}" alt="" loading="lazy" referrerpolicy="no-referrer" style="width:100%;height:100%;object-fit:cover" onerror="this.parentNode.style.background='${COLOR(it.walk_m)}'">
+             </div>${schedPin}</div>`, iconSize: [34,34], iconAnchor: [17,17] })
+      }).addTo(layer).bindPopup(popupHtml(it), { maxWidth: 360 }).on('click', () => focus(it, div));
+    } else {
+      L.marker([it.lat, it.lng], {
+        icon: L.divIcon({ className: '', html: '<div style="position:relative;width:13px;height:13px"><div class="dot" style="width:13px;height:13px;background:' + COLOR(it.walk_m) + '"></div>' + schedPin + '</div>', iconSize: [13,13], iconAnchor: [6.5,6.5] })
+      }).addTo(layer).bindPopup(popupHtml(it), { maxWidth: 360 }).on('click', () => focus(it, div));
+    }
+  });
+  document.getElementById('s-proj').textContent = rows.length;
+  document.getElementById('s-unit').textContent = rows.reduce((a, b) => a + b.n, 0);
+  const med = rows.map(r => r.walk_m).sort((a, b) => a - b);
+  document.getElementById('s-med').textContent = med.length ? med[Math.floor(med.length / 2)] : '-';
+  if (state.maxWalk === 99999 && rows.length && !window.__keepView) {
+    map.fitBounds(L.latLngBounds(rows.map(r => [r.lat, r.lng])).extend([DATA.anchor.lat, DATA.anchor.lng]), { padding: [30, 30] });
+  }
+}
+
+document.querySelectorAll('.filters button').forEach(b => {
+  b.onclick = () => {
+    document.querySelectorAll('.filters button').forEach(x => x.classList.remove('on'));
+    b.classList.add('on');
+    state.maxWalk = +b.dataset.max;
+    render();
+  };
+});
+document.getElementById('f-budget').onchange = e => { state.budget = +e.target.value; render(); };
+document.getElementById('f-beds').onchange = e => { state.beds = e.target.value; render(); };
+document.getElementById('f-sort').onchange = e => { state.sort = e.target.value; render(); };
+document.getElementById('f-fresh3').onchange = e => { state.fresh3 = e.target.checked; render(); };
+document.getElementById('f-exit').onchange = e => { state.exitOnly = e.target.checked; render(); };
+document.getElementById('f-img').onchange = e => { state.imgOnly = e.target.checked; render(); };
+render();
+
+function focus(it, rowEl) {
+  document.querySelectorAll('.row').forEach(e => e.classList.remove('on'));
+  if (rowEl) rowEl.classList.add('on');
+  // 清理上一轮的高亮，避免反复点击堆叠图层
+  if (line) { map.removeLayer(line); line = null; }
+  if (activeMk) { map.removeLayer(activeMk); activeMk = null; }
+  if (exitDot) { map.removeLayer(exitDot); exitDot = null; }
+
+  if (it.path && it.path.length > 1) {
+    line = L.polyline(it.path, { color: '#185FA5', weight: 3, opacity: .85, dashArray: '7 5' }).addTo(map);
+  }
+  if (it.exit_kind === 'exit' && it.exit_lat != null) {
+    exitDot = L.circleMarker([it.exit_lat, it.exit_lng], { radius: 6, color: '#0F6E56', weight: 2, fillColor: '#fff', fillOpacity: 1 })
+      .addTo(map).bindTooltip('BTS ' + it.station + (it.exit ? ' ' + it.exit + ' 号口' : ''), { direction: 'top' });
+  }
+  map.setView([it.lat, it.lng], 16, { animate: true });
+  activeMk = L.marker([it.lat, it.lng], {
+    icon: L.divIcon({ className: '', html: '<div class="dot" style="width:18px;height:18px;background:' + COLOR(it.walk_m) + '"></div>', iconSize: [18,18], iconAnchor: [9,9] })
+  }).addTo(map).bindPopup(popupHtml(it), { maxWidth: 360 });
+  activeMk.openPopup();
+}
+
+/* ================= Google 地图：查看 / 导航 / 导出 ================= */
+// 由 build_map.py 注入：{url, mid, updated_at} 或 null
+const MYMAPS = __MYMAPS__;
+const G_MYMAPS = (MYMAPS && MYMAPS.url) ? MYMAPS.url : 'https://www.google.com/maps/d/';
+
+function currentRows() {
+  return DATA.items.filter(pass).sort({
+    walk: (a, b) => a.walk_m - b.walk_m,
+    price: (a, b) => (a.min_price || 1e12) - (b.min_price || 1e12),
+    ppsqm: (a, b) => (a.ppsqm_med || 1e12) - (b.ppsqm_med || 1e12),
+    yield: (a, b) => (b.yield_pct || -1) - (a.yield_pct || -1),
+    fresh: (a, b) => (a.fresh == null ? 999 : a.fresh) - (b.fresh == null ? 999 : b.fresh),
+  }[state.sort]);
+}
+
+function gmView(it) {
+  return 'https://www.google.com/maps/search/?api=1&query=' + it.lat + ',' + it.lng;
+}
+// 起点=楼盘，终点=真实出口；步行模式得出的就是"导航到门口"的距离
+function gmWalk(it) {
+  const dest = (it.exit_kind === 'exit' && it.exit_lat != null)
+    ? it.exit_lat + ',' + it.exit_lng : it.lat + ',' + it.lng;
+  return 'https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=' +
+    it.lat + ',' + it.lng + '&destination=' + dest;
+}
+// 看房动线：起点/终点 + 最多 8 个途经点
+function gmRoute(list) {
+  if (!list.length) return '';
+  if (list.length === 1) return gmView(list[0]);
+  const a = list[0], z = list[list.length - 1];
+  const mid = list.slice(1, -1).slice(0, 8);
+  let u = 'https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=' +
+    a.lat + ',' + a.lng + '&destination=' + z.lat + ',' + z.lng;
+  if (mid.length) u += '&waypoints=' + encodeURIComponent(mid.map(w => w.lat + ',' + w.lng).join('|'));
+  return u;
+}
+
+function xEsc(s) {
+  return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+function kmlStyle(m) { return m <= 300 ? 's0' : m <= 600 ? 's1' : m <= 1000 ? 's2' : 's3'; }
+
+const KML_STYLES =
+  '<Style id="s0"><IconStyle><color>ff3ba10f</color><scale>1.05</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon></IconStyle></Style>' +
+  '<Style id="s1"><IconStyle><color>ffeb8d37</color><scale>1.0</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href></Icon></IconStyle></Style>' +
+  '<Style id="s2"><IconStyle><color>ffdd7f14</color><scale>0.95</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon></IconStyle></Style>' +
+  '<Style id="s3"><IconStyle><color>ff8f8f8f</color><scale>0.85</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/gry-circle.png</href></Icon></IconStyle></Style>' +
+  '<Style id="station"><IconStyle><color>ff5ea50f</color><scale>0.85</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href></Icon></IconStyle></Style>';
+
+function stationKml() {
+  const inner = DATA.stations.map(s =>
+    '<Placemark><name>' + xEsc('BTS ' + s.en) + '</name><description>' + xEsc(s.th) + '</description>' +
+    '<styleUrl>#station</styleUrl><Point><coordinates>' + s.lng + ',' + s.lat + ',0</coordinates></Point></Placemark>'
+  ).join('');
+  return '<Folder><name>绿线站点（' + DATA.stations.length + '）</name>' + inner + '</Folder>';
+}
+
+function buildKmlJs(rows) {
+  const pms = rows.map(it => {
+    const price = it.min_price
+      ? '฿' + (it.min_price / 1e6).toFixed(1) + 'M' +
+        (it.max_price && it.max_price !== it.min_price ? '–' + (it.max_price / 1e6).toFixed(1) + 'M' : '')
+      : '价格未知';
+    const exitTxt = (it.exit_kind === 'exit' && it.exit) ? it.exit + ' 号出口' : '（站心，精度低）';
+    const img = it.img
+      ? '<img src="' + xEsc(it.img) + '" width="210" style="border-radius:5px;margin-bottom:6px"/><br/>' : '';
+    const units = it.units.slice(0, 4).map(u =>
+      '<a href="' + xEsc(u.url) + '">฿' + ((u.price || 0) / 1e6).toFixed(1) + 'M ' + xEsc(fmtBeds(u.beds)) +
+      (u.sqm ? ' ' + u.sqm + 'sqm' : '') + (u.floor ? ' ' + u.floor + '楼' : '') + '</a><br/>').join('');
+    const desc = img +
+      '<b>步行 ' + it.walk_m + ' m / ' + it.walk_min + ' 分钟 → BTS ' + xEsc(it.station) + ' ' + xEsc(exitTxt) + '</b><br/>' +
+      '直线 ' + it.straight_m + ' m（绕行 ' + it.detour + '×）　距百丽宫 ' + it.dist_anchor_m + ' m<br/>' +
+      '在售 ' + it.n + ' 套 ' + price + (it.ppsqm_med ? '　单价 ฿' + Math.round(it.ppsqm_med / 1000) + 'k/sqm' : '') + '<br/>' +
+      (it.rent_med ? '在租 ' + it.rent_n + ' 套　参考租金 ' + fmtRent(it.rent_med) + '/月' + (it.yield_pct ? '　毛回报率 ≈ ' + it.yield_pct + '%' : '') + '<br/>' : '') +
+      '户型 ' + it.beds.join('/') + '　面积 ' + (it.sqm_min || '-') + '–' + (it.sqm_max || '-') + ' sqm<br/>' +
+      '最新上架 ' + (it.fresh != null ? it.fresh + ' 个月前' : '未知') + '　来源 ' + it.sources.map(srcShort).join('+') + '<br/>' +
+      '<a href="' + gmWalk(it) + '">步行导航到这里</a>　|　<a href="' + gmView(it) + '">在 Google 地图查看</a><br/>' + units;
+    const ed = [['步行m', it.walk_m], ['步行分钟', it.walk_min], ['站点', it.station],
+                ['出口', it.exit || '站心'], ['精度', it.exit_kind === 'exit' ? '真实出口' : '站心估算'],
+                ['最低价万', it.min_price ? Math.round(it.min_price / 1e4) : ''],
+                ['单价k', it.ppsqm_med ? Math.round(it.ppsqm_med / 1000) : ''],
+                ['套数', it.n], ['户型', it.beds.join('/')],
+                ['上架月', it.fresh != null ? it.fresh : ''], ['来源', it.sources.join('+')]]
+      .map(kv => '<Data name="' + xEsc(kv[0]) + '"><value>' + xEsc(kv[1]) + '</value></Data>').join('');
+    return '<Placemark><name>' + xEsc(it.project) + ' · 步行' + it.walk_m + 'm</name>' +
+      '<description><![CDATA[' + desc.split(']]>').join(']]&gt;') + ']]></description>' +
+      '<styleUrl>#' + kmlStyle(it.walk_m) + '</styleUrl>' +
+      '<ExtendedData>' + ed + '</ExtendedData>' +
+      '<Point><coordinates>' + it.lng + ',' + it.lat + ',0</coordinates></Point></Placemark>';
+  }).join('');
+  return '<?xml version="1.0" encoding="UTF-8"?>\n<kml xmlns="http://www.opengis.net/kml/2.2"><Document>' +
+    '<name>曼谷百丽宫 2km · 绿线公寓（' + rows.length + ' 项目）</name>' +
+    '<description><![CDATA[只含绿线沿线公寓；距离为沿路网步行到最近 BTS 出入口的真实距离，非直线。]]></description>' +
+    KML_STYLES + stationKml() +
+    '<Folder><name>公寓 · 按步行距离（' + rows.length + '）</name>' + pms + '</Folder>' +
+    '</Document></kml>';
+}
+
+function buildCsvJs(rows) {
+  const q = v => {
+    const s = String(v == null ? '' : v);
+    return /[",\n\r]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+  };
+  const out = [['Name', 'Latitude', 'Longitude', 'Description', 'WalkM', 'WalkMin', 'Station',
+                'Exit', 'Precision', 'PriceLowM', 'Units', 'Beds', 'SqmRange', 'FreshMonths',
+                'Sources', 'Link'].join(',')];
+  rows.forEach(it => {
+    out.push([
+      it.project + ' · 步行' + it.walk_m + 'm', it.lat, it.lng,
+      '步行' + it.walk_m + 'm/' + it.walk_min + '分 → BTS ' + it.station +
+        (it.exit ? ' ' + it.exit + '号口' : '') + '；在售' + it.n + '套；最低฿' +
+        (it.min_price ? (it.min_price / 1e6).toFixed(2) : '-') + 'M；' +
+        (it.sqm_min || '-') + '-' + (it.sqm_max || '-') + 'sqm；' + it.beds.join('/'),
+      it.walk_m, it.walk_min, it.station, it.exit || '',
+      it.exit_kind === 'exit' ? '真实出口' : '站心估算',
+      it.min_price ? (it.min_price / 1e6).toFixed(2) : '', it.n, it.beds.join('/'),
+      (it.sqm_min || '') + '-' + (it.sqm_max || ''),
+      it.fresh != null ? it.fresh : '', it.sources.join('+'), gmView(it),
+    ].map(q).join(','));
+  });
+  return '\ufeff' + out.join('\r\n');
+}
+
+function download(name, text, mime) {
+  const blob = new Blob([text], { type: mime || 'application/vnd.google-earth.kml+xml;charset=utf-8' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = name;
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(() => { URL.revokeObjectURL(url); a.remove(); }, 4000);
+}
+
+const gmodal = document.getElementById('gmodal');
+const GM_READY = !!(MYMAPS && MYMAPS.mid);
+const GM_VIEW = GM_READY ? (MYMAPS.view_url || MYMAPS.url) : null;
+
+function fillModal() {
+  const rows = currentRows();
+  document.getElementById('g-n').textContent = rows.length;
+  document.getElementById('g-u').textContent = rows.reduce((a, b) => a + b.n, 0);
+  document.getElementById('g-ready').style.display = GM_READY ? '' : 'none';
+  document.getElementById('g-todo').style.display = GM_READY ? 'none' : '';
+  if (GM_READY) {
+    document.getElementById('g-title').textContent = MYMAPS.title || '曼谷绿线公寓';
+    const e = document.getElementById('g-editline');
+    e.innerHTML = '编辑/更新这张图：<a href="' + MYMAPS.url + '" target="_blank" rel="noopener" style="color:#1a73e8">' +
+      'My Maps 编辑器</a>　·　链接 <code style="font-size:11px">' + MYMAPS.mid + '</code>';
+  }
+}
+function openGoogle() {
+  fillModal();
+  gmodal.classList.add('on');
+}
+// 主按钮是一个真链接（target=_blank），浏览器原生新开标签最稳；
+// 点它的同时顺手把当前筛选的 KML 下载到本地留档
+const btnG = document.getElementById('btn-google');
+if (btnG) {
+  btnG.href = GM_VIEW || 'https://www.google.com/maps/d/u/0/';
+  btnG.onclick = () => {
+    const rows = currentRows();
+    if (rows.length) setTimeout(() => download('thai-condo-' + rows.length + 'proj.kml', buildKmlJs(rows)), 700);
+  };
+}
+document.getElementById('g-close').onclick = () => gmodal.classList.remove('on');
+gmodal.addEventListener('click', e => { if (e.target === gmodal) gmodal.classList.remove('on'); });
+function dlKml() {
+  const rows = currentRows();
+  if (!rows.length) { alert('当前筛选没有项目，先放宽条件'); return; }
+  download('thai-condo-' + rows.length + 'proj.kml', buildKmlJs(rows));
+}
+function dlCsv() {
+  const rows = currentRows();
+  if (!rows.length) { alert('当前筛选没有项目，先放宽条件'); return; }
+  download('thai-condo-' + rows.length + 'proj.csv', buildCsvJs(rows), 'text/csv;charset=utf-8');
+}
+function openUrl(u) {
+  if (!u) return;
+  // 用 <a target=_blank> 触发：window.open 带 noopener 会返回 null，容易误判被拦截
+  const a = document.createElement('a');
+  a.href = u; a.target = '_blank'; a.rel = 'noopener';
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(() => a.remove(), 2000);
+}
+function bind(id, fn) { const el = document.getElementById(id); if (el) el.onclick = fn; }
+bind('g-kml', dlKml); bind('g-kml2', dlKml);
+bind('g-csv', dlCsv); bind('g-csv2', dlCsv);
+bind('g-view', () => openUrl(GM_VIEW));
+bind('g-open2', () => openUrl('https://www.google.com/maps/d/u/0/'));
+bind('btn-quick', dlKml);
+fillModal();
+
+// —— 勾选生成看房动线 ——
+function syncPick() {
+  document.getElementById('pk-n').textContent = picked.size;
+  document.getElementById('pickbar').classList.toggle('on', picked.size > 0);
+}
+document.getElementById('list').addEventListener('change', e => {
+  const cb = e.target && e.target.closest ? e.target.closest('.pickbox') : null;
+  if (!cb) return;
+  if (cb.checked) {
+    if (picked.size >= 10) {
+      cb.checked = false;
+      alert('Google 地图单条路线最多 10 个点（起点 + 8 途经 + 终点），先取消几个');
+      return;
+    }
+    picked.add(cb.dataset.k);
+  } else {
+    picked.delete(cb.dataset.k);
+  }
+  syncPick();
+});
+document.getElementById('pk-clear').onclick = () => {
+  picked.clear();
+  document.querySelectorAll('.pickbox').forEach(c => { c.checked = false; });
+  syncPick();
+};
+document.getElementById('pk-go').onclick = () => {
+  const list = [...picked].map(k => DATA.items.find(x => x.project === k)).filter(Boolean);
+  if (!list.length) return;
+  openUrl(gmRoute(list));
+};
+
+/* ================= 云服务：登录 · 关注清单 ================= */
+// publicConfig 由 build_map.py 从 data/cloud.json 注入（不硬编码在源码里）
+const CLOUD_CFG = __CLOUD__;
+(function () {
+  const STATUS = Object.entries(WSTATUS);   // 与主页面状态徽标共用一套定义
+  const $ = id => document.getElementById(id);
+  const ew = $('wmodal');
+  const btnW = $('btn-watch');
+  if (!ew || !btnW) return;
+
+  let cloud = null, session = null, rows = [], mode = 'phone', pending = null;
+  let busy = false;
+
+  const esc = s => String(s == null ? '' : s)
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+  function setErr(m) {
+    // 未登录时错误显示在登录表单里，登录后显示在清单下方，避免两处重复
+    const loginErr = $('w-err'), mainErr = $('w-err2');
+    if (loginErr) loginErr.textContent = session ? '' : (m || '');
+    if (mainErr) mainErr.textContent = session ? (m || '') : '';
+  }
+
+  function friendly(e) {
+    if (!e) return '操作没成功，请稍后重试';
+    // 平台错误码带 DATABASE_ 前缀（如 DATABASE_42501），统一去掉再判断
+    const code = String(e.code || '').replace(/^DATABASE_/, '');
+    const raw = String(e.message || '');
+    if (/LimitExceeded|TooManyRequests|RateLimit/i.test(code + raw)) {
+      return '验证码发送次数已到上限（平台有每日限制）：请改用邮箱登录，或明天再试';
+    }
+    if (code === '42P01') return '云端数据表还没建好，请稍后再试';
+    if (code === '42501') return '没有权限：请先登录，或这条记录不属于当前账号';
+    if (code === '23505') return '这个楼盘已经在清单里了';
+    if (code === '23514') return '提交的内容不符合要求，检查一下备注长度';
+    if (e.kind === 'unauthenticated' || code === 'invalid_grant' || code === '401') return '登录已过期，请重新登录';
+    if (e.kind === 'network' || e.kind === 'backend-unavailable') return '网络或云端服务暂时不可用，请稍后重试';
+    if (/invalid_argument/i.test(code)) return '输入的信息格式不对，请检查后再试';
+    return raw || '操作没成功，请稍后重试';
+  }
+
+  function initCloud() {
+    if (typeof WorkBuddyCloud === 'undefined' || !WorkBuddyCloud.createWorkBuddyCloud) return null;
+    if (!CLOUD_CFG || !CLOUD_CFG.endpoint || !CLOUD_CFG.publishableKey) return null;
+    return WorkBuddyCloud.createWorkBuddyCloud({
+      endpoint: CLOUD_CFG.endpoint,
+      oauthRelayBaseUrl: CLOUD_CFG.oauthRelayBaseUrl,
+      publishableKey: CLOUD_CFG.publishableKey,
+    });
+  }
+
+  /* ---------- 登录态 ---------- */
+  function renderAuth() {
+    const signed = !!session;
+    $('w-login').style.display = signed ? 'none' : '';
+    $('w-in').style.display = signed ? '' : 'none';
+    if (signed) {
+      const u = session.user || {};
+      let who = '已登录';
+      if (u.name) who += '：' + u.name;
+      else if (u.email) {
+        const [a, b] = String(u.email).split('@');
+        who += '：' + (a || '').slice(0, 2) + '***@' + (b || '');
+      } else if (u.phone) who += '：' + String(u.phone).slice(0, 3) + '****' + String(u.phone).slice(-2);
+      $('w-who').textContent = who;
+    }
+    btnW.textContent = signed ? '关注清单 ' + rows.length : '关注清单';
+    btnW.classList.toggle('watch-on', signed);
+  }
+
+  /* ---------- 发送 / 校验验证码 ---------- */
+  function curVal() {
+    return (mode === 'phone' ? $('w-phone').value : $('w-email').value).trim();
+  }
+  function valProblem() {
+    const v = curVal();
+    if (mode === 'phone') return /^1\d{10}$/.test(v) ? '' : '请输入正确的 11 位手机号';
+    return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) ? '' : '请输入正确的邮箱地址';
+  }
+
+  function countdown(sec) {
+    const btn = $('w-send');
+    let n = sec;
+    btn.disabled = true;
+    btn.textContent = n + 's 后重发';
+    const t = setInterval(() => {
+      n -= 1;
+      if (n <= 0) { clearInterval(t); btn.disabled = false; btn.textContent = '重新获取'; return; }
+      btn.textContent = n + 's 后重发';
+    }, 1000);
+  }
+
+  async function sendCode() {
+    setErr('');
+    if (!cloud) { setErr('云服务组件没加载出来，请检查网络后刷新页面'); return; }
+    const bad = valProblem();
+    if (bad) { setErr(bad); return; }
+    const btn = $('w-send');
+    btn.disabled = true; btn.textContent = '发送中…';
+    const payload = mode === 'phone' ? { phone: curVal() } : { email: curVal() };
+    let res;
+    try { res = await cloud.auth.sendOtp(payload); }
+    catch (e) { res = { error: e }; }
+    if (res.error) {
+      btn.disabled = false; btn.textContent = '获取验证码';
+      setErr(friendly(res.error));
+      return;
+    }
+    const d = res.data || {};
+    pending = { mode: mode, value: curVal(), verificationId: d.verificationId, isExistingUser: d.isExistingUser };
+    countdown(60);
+  }
+
+  async function submitCode() {
+    setErr('');
+    if (busy) return;
+    if (!cloud) { setErr('云服务组件没加载出来，请检查网络后刷新页面'); return; }
+    const bad = valProblem();
+    if (bad) { setErr(bad); return; }
+    if (!pending || pending.mode !== mode || pending.value !== curVal()) {
+      setErr('请先给当前' + (mode === 'phone' ? '手机号' : '邮箱') + '获取验证码');
+      return;
+    }
+    const token = $('w-code').value.trim();
+    if (!/^\d{4,8}$/.test(token)) { setErr('请输入短信/邮件里的验证码'); return; }
+    const payload = {
+      verificationId: pending.verificationId,
+      isExistingUser: pending.isExistingUser,
+      token: token,
+    };
+    if (mode === 'phone') payload.phone = pending.value; else payload.email = pending.value;
+
+    busy = true;
+    const btn = $('w-submit');
+    btn.disabled = true; btn.textContent = '验证中…';
+    let res;
+    try { res = await cloud.auth.verifyOtp(payload); }
+    catch (e) { res = { error: e }; }
+    btn.disabled = false; btn.textContent = '登录 / 注册';
+    busy = false;
+
+    if (res.error) { setErr(friendly(res.error)); return; }
+    const s = await cloud.auth.getSession();
+    session = (s && s.data) || null;
+    if (!session) { setErr('验证通过但没拿到登录态，请重试'); return; }
+    pending = null; $('w-code').value = '';
+    setErr('');
+    renderAuth();
+    await loadRows();
+  }
+
+  /* ---------- 清单读写 ---------- */
+  async function loadRows() {
+    if (!cloud || !session) return;
+    $('w-list').innerHTML = '<div class="wempty">读取中…</div>';
+    const res = await cloud.database
+      .from('radar_watchlist')
+      .select('id, project_key, project_name, station, walk_m, exit_name, price_min, units, status, note, next_action_at, updated_at')
+      .order('updated_at', { ascending: false });
+    if (res.error) {
+      $('w-list').innerHTML = '';
+      setErr(friendly(res.error));
+      return;
+    }
+    rows = res.data || [];
+    renderWatch();
+    renderAuth();
+    markRows();
+  }
+
+  function renderWatch() {
+    const box = $('w-list');
+    if (!rows.length) {
+      box.innerHTML = '<div class="wempty">还没有关注的项目。左侧勾选楼盘，点「存入关注清单」。</div>';
+      return;
+    }
+    box.innerHTML = rows.map(r => {
+      const meta = [
+        '步行 ' + (r.walk_m == null ? '-' : r.walk_m) + ' m',
+        'BTS ' + (r.station || '-') + (r.exit_name ? ' ' + r.exit_name + ' 号口' : ''),
+        r.price_min ? '฿' + (r.price_min / 1e6).toFixed(1) + 'M' : '价格未知',
+        (r.units || 0) + ' 套',
+      ].join(' · ');
+      const next = r.next_action_at ? String(r.next_action_at).slice(0, 10) : '';
+      return '<div class="witem" data-id="' + esc(r.id) + '">' +
+        '<div class="wtop"><b>' + esc(r.project_name) + '</b>' +
+        '<button class="wdel" data-id="' + esc(r.id) + '">删除</button></div>' +
+        '<div class="wmeta">' + esc(meta) + '</div>' +
+        '<div class="wctl">' +
+          '<select class="wst">' + STATUS.map(function (p) {
+            return '<option value="' + p[0] + '"' + (r.status === p[0] ? ' selected' : '') + '>' + p[1] + '</option>';
+          }).join('') + '</select>' +
+          '<input class="wnext" type="date" value="' + esc(next) + '">' +
+          '<input class="wnote" value="' + esc(r.note || '') + '" placeholder="备注：中介、约看时间、顾虑">' +
+        '</div></div>';
+    }).join('');
+  }
+
+  // 把云端关注状态回写到主页：行徽标 / 红色高亮 / 地图「约」角标 / 顶部「已约看 N」
+  function updateSchedStat() {
+    // 与行徽标/地图角标共用 window.__watch 这一份数据，避免显示不一致
+    const m = window.__watch || {};
+    const n = Object.keys(m).filter(k => m[k] && m[k].status === 'scheduled').length;
+    const box = document.getElementById('s-sched-box');
+    const val = document.getElementById('s-sched');
+    if (box) box.style.display = n ? '' : 'none';
+    if (val) val.textContent = n;
+  }
+
+  function markRows() {
+    const m = {};
+    rows.forEach(r => { m[r.project_key] = r; });
+    window.__watch = m;
+    updateSchedStat();
+    // 同步状态时不重置用户当前的地图视野
+    window.__keepView = true;
+    try { render(); } finally { window.__keepView = false; }
+  }
+
+  async function addPicked() {
+    setErr('');
+    if (!session) {
+      ew.classList.add('on');
+      renderAuth();
+      setErr('先登录：清单要存到云端才能跨设备同步');
+      return;
+    }
+    const names = [...picked];
+    if (!names.length) { setErr('先在左侧勾选楼盘（最多 10 个）'); return; }
+    const have = new Set(rows.map(r => r.project_key));
+    const items = names.map(n => DATA.items.find(x => x.project === n)).filter(Boolean)
+      .filter(it => !have.has(it.project));
+    if (!items.length) { setErr('勾选的楼盘都已经在清单里了'); return; }
+    const who = (session.user && session.user.name) || null;
+    const payload = items.map(it => ({
+      project_key: it.project,
+      project_name: it.project,
+      station: it.station || null,
+      walk_m: it.walk_m == null ? null : Math.round(it.walk_m),
+      exit_name: it.exit || null,
+      price_min: it.min_price ? Math.round(it.min_price) : null,
+      units: it.n || null,
+      status: 'todo',
+      owner_name: who,
+    }));
+    const res = await cloud.database.from('radar_watchlist').insert(payload);
+    if (res.error) { setErr(friendly(res.error)); return; }
+    await loadRows();
+  }
+
+  async function patch(id, fields) {
+    const body = Object.assign({}, fields, { updated_at: new Date().toISOString() });
+    const res = await cloud.database.from('radar_watchlist').update(body).eq('id', id).select('id');
+    if (res.error) { setErr(friendly(res.error)); return; }
+    if (!Array.isArray(res.data) || !res.data.length) { setErr('没改成：这条记录可能不属于当前账号'); return; }
+    setErr('');
+    const r = rows.find(x => String(x.id) === String(id));
+    if (r) Object.assign(r, fields);
+    markRows();   // 状态一改，主页徽标/角标/统计立即跟着变
+  }
+
+  async function del(id) {
+    const res = await cloud.database.from('radar_watchlist').delete().eq('id', id).select('id');
+    if (res.error) { setErr(friendly(res.error)); return; }
+    if (!Array.isArray(res.data) || !res.data.length) { setErr('没删成：这条记录可能不属于当前账号'); return; }
+    rows = rows.filter(x => String(x.id) !== String(id));
+    renderWatch(); renderAuth(); markRows();
+  }
+
+  /* ---------- 事件 ---------- */
+  document.querySelectorAll('.wtabs button').forEach(b => {
+    b.onclick = () => {
+      document.querySelectorAll('.wtabs button').forEach(x => x.classList.remove('on'));
+      b.classList.add('on');
+      mode = b.dataset.m;
+      $('w-phone').style.display = mode === 'phone' ? '' : 'none';
+      $('w-email').style.display = mode === 'email' ? '' : 'none';
+      pending = null;
+      setErr('');
+    };
+  });
+  $('w-send').onclick = sendCode;
+  $('w-submit').onclick = submitCode;
+  $('w-reload').onclick = () => loadRows();
+  $('w-add').onclick = addPicked;
+  $('w-close').onclick = () => ew.classList.remove('on');
+  ew.addEventListener('click', e => { if (e.target === ew) ew.classList.remove('on'); });
+  $('w-out').onclick = async () => {
+    if (cloud) { try { await cloud.auth.signOut(); } catch (e) { } }
+    session = null; rows = [];
+    renderAuth(); renderWatch(); markRows();
+    setErr('');
+  };
+
+  $('w-list').addEventListener('change', e => {
+    const t = e.target;
+    const box = t.closest ? t.closest('.witem') : null;
+    if (!box) return;
+    if (t.classList.contains('wst')) patch(box.dataset.id, { status: t.value });
+    else if (t.classList.contains('wnext')) patch(box.dataset.id, { next_action_at: t.value || null });
+    else if (t.classList.contains('wnote')) patch(box.dataset.id, { note: t.value || null });
+  });
+  $('w-list').addEventListener('click', e => {
+    if (e.target.classList && e.target.classList.contains('wdel')) {
+      if (confirm('从关注清单里删除这个楼盘？')) del(e.target.dataset.id);
+    }
+  });
+
+  const pkWatch = $('pk-watch');
+  if (pkWatch) pkWatch.onclick = addPicked;
+
+  function openW() {
+    ew.classList.add('on');
+    renderAuth();
+    setErr('');
+    if (session) loadRows();
+  }
+  btnW.onclick = openW;
+
+  // 列表由 render 统一生成；包装只补顶部统计，避免与 markRows 递归
+  const _render = render;
+  render = function () { _render(); updateSchedStat(); };
+
+  /* ---------- 启动 ---------- */
+  cloud = initCloud();
+  if (!cloud) {
+    btnW.onclick = () => {
+      ew.classList.add('on');
+      setErr('云服务组件没加载出来（网络原因）。刷新页面重试；若长期打不开，检查是否能访问 cdn.jsdelivr.net。');
+    };
+    return;
+  }
+  (async function boot() {
+    try {
+      const s = await cloud.auth.getSession();
+      session = (s && s.data) || null;
+    } catch (e) { session = null; }
+    renderAuth();
+    if (session) await loadRows();
+    if (cloud.auth.onAuthStateChange) {
+      cloud.auth.onAuthStateChange((ev, s) => {
+        if (ev === 'SIGNED_OUT') { session = null; rows = []; renderAuth(); renderWatch(); markRows(); }
+        else if (s && !session) { session = s; renderAuth(); loadRows(); }
+      });
+    }
+  })();
+})();
+</script>
+</body>
+</html>

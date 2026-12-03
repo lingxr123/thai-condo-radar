@@ -1,0 +1,1552 @@
+{
+ "15 Sukhumvit Residences": {
+  "status": "ok",
+  "lat": 13.7420665,
+  "lng": 100.5581593,
+  "osm_name": "15 Sukhumvit Residences",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 2584
+ },
+ "185 Rajadamri": {
+  "status": "missing"
+ },
+ "28 Chidlom": {
+  "status": "ok",
+  "lat": 13.746839,
+  "lng": 100.5438412,
+  "osm_name": "28 Chidlom",
+  "osm_type": "landuse:residential",
+  "overlap": 2,
+  "dist_to_anchor_m": 988
+ },
+ "39 by Sansiri": {
+  "status": "ok",
+  "lat": 13.7317664,
+  "lng": 100.570231,
+  "osm_name": "39 by Sansiri",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 4177
+ },
+ "98 Wireless": {
+  "status": "ok",
+  "lat": 13.7417161,
+  "lng": 100.5467918,
+  "osm_name": "98 Wireless",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 1414
+ },
+ "Aguston Sukhumvit 22": {
+  "status": "ok",
+  "lat": 13.7250478,
+  "lng": 100.5642065,
+  "osm_name": "Aguston Sukhumvit 22",
+  "osm_type": "building:apartments",
+  "overlap": 3,
+  "dist_to_anchor_m": 3988
+ },
+ "All Seasons Mansion": {
+  "status": "ok",
+  "lat": 13.7393665,
+  "lng": 100.5485185,
+  "osm_name": "All Seasons Mansion",
+  "osm_type": "building:yes",
+  "overlap": 3,
+  "dist_to_anchor_m": 1695
+ },
+ "Asoke Tower": {
+  "status": "ok",
+  "lat": 13.7453124,
+  "lng": 100.5622026,
+  "osm_name": "Asoke Towers",
+  "osm_type": "building:yes",
+  "overlap": 1,
+  "dist_to_anchor_m": 2974
+ },
+ "Baan Klang Krung Siam Pathumwan": {
+  "status": "missing"
+ },
+ "Beatniq Sukhumvit 32": {
+  "status": "missing"
+ },
+ "Bright Sukhumvit 24": {
+  "status": "ok",
+  "lat": 13.7238582,
+  "lng": 100.5661992,
+  "osm_name": "Bright Sukhumvit 24",
+  "osm_type": "landuse:residential",
+  "overlap": 3,
+  "dist_to_anchor_m": 4239
+ },
+ "Citi Smart Sukhumvit 18": {
+  "status": "ok",
+  "lat": 13.7349777,
+  "lng": 100.5622808,
+  "osm_name": "Citi Smart",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 3247
+ },
+ "Conner Ratchathewi": {
+  "status": "missing"
+ },
+ "Edge by Sansiri Sukhumvit 23": {
+  "status": "missing"
+ },
+ "Grand Park View Asoke": {
+  "status": "ok",
+  "lat": 13.7438187,
+  "lng": 100.5617371,
+  "osm_name": "Grand Park View Asoke",
+  "osm_type": "building:yes",
+  "overlap": 4,
+  "dist_to_anchor_m": 2937
+ },
+ "Hyde Sukhumvit 11": {
+  "status": "ok",
+  "lat": 13.743768,
+  "lng": 100.5560809,
+  "osm_name": "Hyde Sukhumvit 11",
+  "osm_type": "building:apartments",
+  "overlap": 3,
+  "dist_to_anchor_m": 2331
+ },
+ "Hyde Sukhumvit 13": {
+  "status": "ok",
+  "lat": 13.743768,
+  "lng": 100.5560809,
+  "osm_name": "Hyde Sukhumvit 11",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 2331
+ },
+ "Ideo Mobi Payathai": {
+  "status": "ok",
+  "lat": 13.7554494,
+  "lng": 100.5657596,
+  "osm_name": "Ideo Mobi Rama 9",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 3496
+ },
+ "Ideo Q Phayathai": {
+  "status": "ok",
+  "lat": 13.7558257,
+  "lng": 100.5325095,
+  "osm_name": "Ideo Q Phayathai",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 1053
+ },
+ "Ideo Q Siam Ratchathewi": {
+  "status": "ok",
+  "lat": 13.7528987,
+  "lng": 100.5338567,
+  "osm_name": "Ideo Q Ratchathewi",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 706
+ },
+ "Lette Ize Ratchatewi": {
+  "status": "ok",
+  "lat": 13.7530255,
+  "lng": 100.5308492,
+  "osm_name": "Condolette Ize",
+  "osm_type": "building:apartments",
+  "overlap": 1,
+  "dist_to_anchor_m": 827
+ },
+ "Life One Wireless": {
+  "status": "missing"
+ },
+ "M Phyathai": {
+  "status": "missing"
+ },
+ "Maestro 07 Victory Monument": {
+  "status": "missing"
+ },
+ "Magnolias Ratchadamri Boulevard": {
+  "status": "missing"
+ },
+ "Millennium Residence": {
+  "status": "ok",
+  "lat": 13.7290938,
+  "lng": 100.5626148,
+  "osm_name": "Millennium Residence",
+  "osm_type": "landuse:residential",
+  "overlap": 1,
+  "dist_to_anchor_m": 3589
+ },
+ "Muniq Langsuan": {
+  "status": "missing"
+ },
+ "Muniq Sukhumvit 23": {
+  "status": "ok",
+  "lat": 13.737868,
+  "lng": 100.5624653,
+  "osm_name": "Muniq Sukhumvit 23",
+  "osm_type": "building:apartments",
+  "overlap": 3,
+  "dist_to_anchor_m": 3152
+ },
+ "Na Vara Residence": {
+  "status": "missing"
+ },
+ "Noble Around Sukhumvit 33": {
+  "status": "ok",
+  "lat": 13.7359379,
+  "lng": 100.5674486,
+  "osm_name": "Noble Around Sukhumvit 33",
+  "osm_type": "building:apartments",
+  "overlap": 4,
+  "dist_to_anchor_m": 3731
+ },
+ "Noble Be 19": {
+  "status": "ok",
+  "lat": 13.7423008,
+  "lng": 100.559172,
+  "osm_name": "Noble BE19",
+  "osm_type": "landuse:residential",
+  "overlap": 1,
+  "dist_to_anchor_m": 2686
+ },
+ "Noble Be Sukhumvit 33": {
+  "status": "ok",
+  "lat": 13.7355091,
+  "lng": 100.5672724,
+  "osm_name": "Noble BE33",
+  "osm_type": "building:apartments",
+  "overlap": 1,
+  "dist_to_anchor_m": 3728
+ },
+ "Noble Emmerse Phrom Phong": {
+  "status": "missing"
+ },
+ "Noble Ploenchit": {
+  "status": "ok",
+  "lat": 13.7443512,
+  "lng": 100.5485517,
+  "osm_name": "Noble Ploenchit",
+  "osm_type": "building:residential",
+  "overlap": 2,
+  "dist_to_anchor_m": 1517
+ },
+ "Noble Recole Sukhumvit 19": {
+  "status": "ok",
+  "lat": 13.7421496,
+  "lng": 100.5598845,
+  "osm_name": "Noble Recole",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 2765
+ },
+ "Noble Refine": {
+  "status": "ok",
+  "lat": 13.7280726,
+  "lng": 100.5710686,
+  "osm_name": "Noble Refine",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 4436
+ },
+ "Noble Remix Sukhumvit 36": {
+  "status": "ok",
+  "lat": 13.7241126,
+  "lng": 100.5771048,
+  "osm_name": "Noble Remix",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 5218
+ },
+ "Noble State 39": {
+  "status": "ok",
+  "lat": 13.7342956,
+  "lng": 100.5707176,
+  "osm_name": "Noble State 39",
+  "osm_type": "building:apartments",
+  "overlap": 3,
+  "dist_to_anchor_m": 4124
+ },
+ "One Siam": {
+  "status": "ok",
+  "lat": 13.7448452,
+  "lng": 100.533672,
+  "osm_name": "Phoenix at ONE",
+  "osm_type": "shop:hairdresser",
+  "overlap": 1,
+  "dist_to_anchor_m": 225
+ },
+ "Oriental Residence": {
+  "status": "ok",
+  "lat": 13.7382107,
+  "lng": 100.5463558,
+  "osm_name": "Oriental Residence",
+  "osm_type": "tourism:hotel",
+  "overlap": 1,
+  "dist_to_anchor_m": 1567
+ },
+ "Park Origin Ratchathewi": {
+  "status": "ok",
+  "lat": 13.7251198,
+  "lng": 100.5656544,
+  "osm_name": "Park Origin Phrom Phong",
+  "osm_type": "landuse:residential",
+  "overlap": 2,
+  "dist_to_anchor_m": 4109
+ },
+ "Pathumwan Resort": {
+  "status": "ok",
+  "lat": 13.7544053,
+  "lng": 100.5346186,
+  "osm_name": "Pathumwan Resort",
+  "osm_type": "building:yes",
+  "overlap": 2,
+  "dist_to_anchor_m": 868
+ },
+ "Q Chidlom Phetchaburi": {
+  "status": "ok",
+  "lat": 13.7490796,
+  "lng": 100.543774,
+  "osm_name": "Q Chidlom–Phetchaburi",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 1018
+ },
+ "Q Langsuan": {
+  "status": "ok",
+  "lat": 13.7391607,
+  "lng": 100.5425028,
+  "osm_name": "Q Langsuan",
+  "osm_type": "building:residential",
+  "overlap": 1,
+  "dist_to_anchor_m": 1181
+ },
+ "Q Sukhumvit": {
+  "status": "ok",
+  "lat": 13.7399074,
+  "lng": 100.5553992,
+  "osm_name": "Q1 Sukhumvit",
+  "osm_type": "building:apartments",
+  "overlap": 1,
+  "dist_to_anchor_m": 2356
+ },
+ "Quintara Phume Sukhumvit 39": {
+  "status": "missing"
+ },
+ "Richmond Palace": {
+  "status": "ok",
+  "lat": 13.7323668,
+  "lng": 100.5745094,
+  "osm_name": "The Richmond Palace",
+  "osm_type": "building:yes",
+  "overlap": 2,
+  "dist_to_anchor_m": 4582
+ },
+ "Saranjai Mansion": {
+  "status": "missing"
+ },
+ "Scope Langsuan": {
+  "status": "ok",
+  "lat": 13.7424491,
+  "lng": 100.5441013,
+  "osm_name": "Scope Langsuan",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 1115
+ },
+ "Scope Promsri": {
+  "status": "missing"
+ },
+ "Scope Thonglor": {
+  "status": "ok",
+  "lat": 13.7237956,
+  "lng": 100.5783775,
+  "osm_name": "Scope Thonglor",
+  "osm_type": "landuse:construction",
+  "overlap": 2,
+  "dist_to_anchor_m": 5356
+ },
+ "Shush Ratchathewi": {
+  "status": "missing"
+ },
+ "Siamese Exclusive Sukhumvit 31": {
+  "status": "missing"
+ },
+ "Still Sukhumvit 20": {
+  "status": "ok",
+  "lat": 13.7344077,
+  "lng": 100.563471,
+  "osm_name": "GO INN Sukhumvit 20",
+  "osm_type": "tourism:hotel",
+  "overlap": 2,
+  "dist_to_anchor_m": 3390
+ },
+ "Sukhumvit City Resort Sukhumvit 11": {
+  "status": "ok",
+  "lat": 13.746856,
+  "lng": 100.5566532,
+  "osm_name": "Sukhumvit City Resort",
+  "osm_type": "building:apartments",
+  "overlap": 3,
+  "dist_to_anchor_m": 2371
+ },
+ "Sukhumvit Living Town": {
+  "status": "ok",
+  "lat": 13.7461343,
+  "lng": 100.5622259,
+  "osm_name": "Sukhumvit Living Town",
+  "osm_type": "building:apartments",
+  "overlap": 3,
+  "dist_to_anchor_m": 2974
+ },
+ "Sukhumvit Suite": {
+  "status": "ok",
+  "lat": 13.7428654,
+  "lng": 100.5575339,
+  "osm_name": "Sukhumvit Suite",
+  "osm_type": "building:yes",
+  "overlap": 2,
+  "dist_to_anchor_m": 2501
+ },
+ "Supalai Elite Phayathai": {
+  "status": "ok",
+  "lat": 13.757183,
+  "lng": 100.5394534,
+  "osm_name": "Supalai Elite Phayathai",
+  "osm_type": "building:apartments",
+  "overlap": 3,
+  "dist_to_anchor_m": 1284
+ },
+ "Supalai Oriental Sukhumvit 39": {
+  "status": "missing"
+ },
+ "Supalai Premier Ratchathewi": {
+  "status": "ok",
+  "lat": 13.7306912,
+  "lng": 100.5222049,
+  "osm_name": "Supalai Premier Si Phraya–Sam Yan",
+  "osm_type": "landuse:residential",
+  "overlap": 2,
+  "dist_to_anchor_m": 2225
+ },
+ "The Address Phayathai": {
+  "status": "ok",
+  "lat": 13.7511628,
+  "lng": 100.5331449,
+  "osm_name": "The Address Pathumwan Building B",
+  "osm_type": "building:yes",
+  "overlap": 1,
+  "dist_to_anchor_m": 534
+ },
+ "The Address Siam": {
+  "status": "ok",
+  "lat": 13.7518926,
+  "lng": 100.5341153,
+  "osm_name": "The Address Siam",
+  "osm_type": "building:yes",
+  "overlap": 2,
+  "dist_to_anchor_m": 592
+ },
+ "The Address Siam Ratchathewi": {
+  "status": "ok",
+  "lat": 13.7524807,
+  "lng": 100.5302777,
+  "osm_name": "The Address Siam-Ratchathewi",
+  "osm_type": "landuse:residential",
+  "overlap": 3,
+  "dist_to_anchor_m": 810
+ },
+ "The Address Sukhumvit 28": {
+  "status": "ok",
+  "lat": 13.7278821,
+  "lng": 100.5723081,
+  "osm_name": "The Address Sukhumvit 28",
+  "osm_type": "building:apartments",
+  "overlap": 3,
+  "dist_to_anchor_m": 4564
+ },
+ "The Concord Sukhumvit 15": {
+  "status": "ok",
+  "lat": 13.7439897,
+  "lng": 100.5584321,
+  "osm_name": "เดอะ คอนคอร์ด (สุขุมวิท 15)",
+  "osm_type": "building:apartments",
+  "overlap": 1,
+  "dist_to_anchor_m": 2580
+ },
+ "The Crest Sukhumvit 34": {
+  "status": "ok",
+  "lat": 13.7250952,
+  "lng": 100.5764846,
+  "osm_name": "The Crest Sukhumvit 34",
+  "osm_type": "building:residential",
+  "overlap": 3,
+  "dist_to_anchor_m": 5108
+ },
+ "The Emporio Place": {
+  "status": "ok",
+  "lat": 13.7229956,
+  "lng": 100.5671462,
+  "osm_name": "The Emporio Place",
+  "osm_type": "landuse:residential",
+  "overlap": 2,
+  "dist_to_anchor_m": 4379
+ },
+ "The Esse Asoke": {
+  "status": "missing"
+ },
+ "The Esse at Singha Complex": {
+  "status": "ok",
+  "lat": 13.7480885,
+  "lng": 100.5638448,
+  "osm_name": "The Esse at Singha Complex",
+  "osm_type": "building:yes",
+  "overlap": 3,
+  "dist_to_anchor_m": 3152
+ },
+ "The Estelle Phromphong": {
+  "status": "ok",
+  "lat": 13.7376383,
+  "lng": 100.5664949,
+  "osm_name": "The Quarter Phromphong by UHG",
+  "osm_type": "tourism:hotel",
+  "overlap": 1,
+  "dist_to_anchor_m": 3576
+ },
+ "The Lakes Sukhumvit 16": {
+  "status": "ok",
+  "lat": 13.7338032,
+  "lng": 100.5608986,
+  "osm_name": "greet Bangkok Sukhumvit 16 Jono",
+  "osm_type": "tourism:hotel",
+  "overlap": 2,
+  "dist_to_anchor_m": 3167
+ },
+ "The Line Ratchathewi": {
+  "status": "ok",
+  "lat": 13.7521021,
+  "lng": 100.5333615,
+  "osm_name": "The Line Ratchathewi",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 629
+ },
+ "The Lumpini 24": {
+  "status": "ok",
+  "lat": 13.7227929,
+  "lng": 100.5661226,
+  "osm_name": "The Lumpini 24",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 4304
+ },
+ "The Reserve Kasemsan 3": {
+  "status": "missing"
+ },
+ "The Residences at Sindhorn Kempinski Hotel Bangkok": {
+  "status": "ok",
+  "lat": 13.7368618,
+  "lng": 100.5436994,
+  "osm_name": "Sindhorn Kempinski Hotel",
+  "osm_type": "tourism:hotel",
+  "overlap": 3,
+  "dist_to_anchor_m": 1455
+ },
+ "The Room Phayathai": {
+  "status": "ok",
+  "lat": 13.7569776,
+  "lng": 100.5409794,
+  "osm_name": "The Room Phayathai",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 1338
+ },
+ "The Room Sukhumvit 21": {
+  "status": "ok",
+  "lat": 13.7438055,
+  "lng": 100.5613178,
+  "osm_name": "เดอะรูม สุขุมวิท 21",
+  "osm_type": "building:apartments",
+  "overlap": 1,
+  "dist_to_anchor_m": 2892
+ },
+ "The Seed Musee Sukhumvit 26": {
+  "status": "missing"
+ },
+ "The Waterford Diamond Sukhumvit 301": {
+  "status": "ok",
+  "lat": 13.7265013,
+  "lng": 100.5730871,
+  "osm_name": "Waterford Diamond Tower",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 4710
+ },
+ "Tonson One Residence": {
+  "status": "ok",
+  "lat": 13.742295,
+  "lng": 100.5456437,
+  "osm_name": "Tonson One Residence",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 1275
+ },
+ "Via 34": {
+  "status": "missing"
+ },
+ "Via Botani Sukhumvit 47": {
+  "status": "ok",
+  "lat": 13.7314911,
+  "lng": 100.5748761,
+  "osm_name": "Via Botani",
+  "osm_type": "building:yes",
+  "overlap": 2,
+  "dist_to_anchor_m": 4653
+ },
+ "Villa Rachatewi": {
+  "status": "ok",
+  "lat": 13.7525852,
+  "lng": 100.5365875,
+  "osm_name": "Marwin Villa",
+  "osm_type": "tourism:hotel",
+  "overlap": 1,
+  "dist_to_anchor_m": 696
+ },
+ "Vittorio Sukhumvit 39": {
+  "status": "ok",
+  "lat": 13.7307981,
+  "lng": 100.5712031,
+  "osm_name": "Vittorio",
+  "osm_type": "building:apartments",
+  "overlap": 1,
+  "dist_to_anchor_m": 4317
+ },
+ "Voque Sukhumvit 31": {
+  "status": "ok",
+  "lat": 13.7418703,
+  "lng": 100.5667977,
+  "osm_name": "Voque Sukhumvit 31",
+  "osm_type": "building:yes",
+  "overlap": 3,
+  "dist_to_anchor_m": 3507
+ },
+ "Wish Signature Midtown Siam": {
+  "status": "missing"
+ },
+ "Xt Phayathai": {
+  "status": "ok",
+  "lat": 13.7576135,
+  "lng": 100.5391164,
+  "osm_name": "XT Phayathai",
+  "osm_type": "landuse:construction",
+  "overlap": 2,
+  "dist_to_anchor_m": 1314
+ },
+ "Aequa Sukhumvit 49": {
+  "status": "ok",
+  "lat": 13.7274661,
+  "lng": 100.5750891,
+  "osm_name": "Aequa Residence",
+  "osm_type": "building:apartments",
+  "overlap": 1,
+  "dist_to_anchor_m": 4854
+ },
+ "Baan Sindhorn Lang Suan": {
+  "status": "ok",
+  "lat": 13.7386561,
+  "lng": 100.543785,
+  "osm_name": "Sindhorn Residences",
+  "osm_type": "building:apartments",
+  "overlap": 1,
+  "dist_to_anchor_m": 1320
+ },
+ "Baan Siri 31": {
+  "status": "ok",
+  "lat": 13.7379053,
+  "lng": 100.5660696,
+  "osm_name": "Baan Siri 31",
+  "osm_type": "building:yes",
+  "overlap": 3,
+  "dist_to_anchor_m": 3524
+ },
+ "Baan Siri Sukhumvit 13": {
+  "status": "ok",
+  "lat": 13.7343045,
+  "lng": 100.5632752,
+  "osm_name": "Baan Sukhumvit Soi 18",
+  "osm_type": "tourism:hotel",
+  "overlap": 2,
+  "dist_to_anchor_m": 3376
+ },
+ "Circle Condominium": {
+  "status": "ok",
+  "lat": 13.7494351,
+  "lng": 100.555817,
+  "osm_name": "Circle Condominium Building 1",
+  "osm_type": "building:yes",
+  "overlap": 2,
+  "dist_to_anchor_m": 2303
+ },
+ "Circle Sukhumvit 31": {
+  "status": "ok",
+  "lat": 13.7390325,
+  "lng": 100.5662737,
+  "osm_name": "Circle 31",
+  "osm_type": "tourism:apartment",
+  "overlap": 2,
+  "dist_to_anchor_m": 3513
+ },
+ "Ds Tower 1 Sukhumvit 33": {
+  "status": "ok",
+  "lat": 13.7357919,
+  "lng": 100.5684854,
+  "osm_name": "33 Tower",
+  "osm_type": "building:yes",
+  "overlap": 1,
+  "dist_to_anchor_m": 3842
+ },
+ "Ds Tower Ii Sukhumvit 39": {
+  "status": "missing"
+ },
+ "Fynn Asoke": {
+  "status": "missing"
+ },
+ "Fynn Sukhumvit 31": {
+  "status": "ok",
+  "lat": 13.7418703,
+  "lng": 100.5667977,
+  "osm_name": "Voque Sukhumvit 31",
+  "osm_type": "building:yes",
+  "overlap": 2,
+  "dist_to_anchor_m": 3507
+ },
+ "Ideo Mobi Asoke": {
+  "status": "ok",
+  "lat": 13.7554494,
+  "lng": 100.5657596,
+  "osm_name": "Ideo Mobi Rama 9",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 3496
+ },
+ "Ideo Q Ratchathewi": {
+  "status": "ok",
+  "lat": 13.7528987,
+  "lng": 100.5338567,
+  "osm_name": "Ideo Q Ratchathewi",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 706
+ },
+ "Ideo Q Victory": {
+  "status": "ok",
+  "lat": 13.7622971,
+  "lng": 100.537315,
+  "osm_name": "IDEO Q Victory",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 1768
+ },
+ "Intercontinental Residences Bangkok Asoke": {
+  "status": "ok",
+  "lat": 13.7466354,
+  "lng": 100.5615984,
+  "osm_name": "Asoke Residence Sukhumvit by UHG",
+  "osm_type": "tourism:hotel",
+  "overlap": 1,
+  "dist_to_anchor_m": 2905
+ },
+ "Keyne by Sansiri": {
+  "status": "ok",
+  "lat": 13.7248134,
+  "lng": 100.5768691,
+  "osm_name": "Keyne by Sansiri",
+  "osm_type": "building:residential",
+  "overlap": 2,
+  "dist_to_anchor_m": 5159
+ },
+ "Klass Siam": {
+  "status": "missing"
+ },
+ "Le Cote Thonglor 8": {
+  "status": "missing"
+ },
+ "Liv49 Sukhumvit 49": {
+  "status": "missing"
+ },
+ "Lumpini Suite Phetchaburi Makkasan": {
+  "status": "missing"
+ },
+ "Maestro 14 Siam Ratchathewi": {
+  "status": "missing"
+ },
+ "Marque Sukhumvit": {
+  "status": "ok",
+  "lat": 13.7303713,
+  "lng": 100.5711167,
+  "osm_name": "Marque Sukhumvit",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 4328
+ },
+ "Metropolis Rajprasong": {
+  "status": "missing"
+ },
+ "Muniq Phrom Phong": {
+  "status": "ok",
+  "lat": 13.7320946,
+  "lng": 100.5683863,
+  "osm_name": "fufu Hair Color Salon | Phrom Phong",
+  "osm_type": "shop:hairdresser",
+  "overlap": 2,
+  "dist_to_anchor_m": 3980
+ },
+ "Navin Court": {
+  "status": "missing"
+ },
+ "Noble Revent": {
+  "status": "ok",
+  "lat": 13.7571489,
+  "lng": 100.5353171,
+  "osm_name": "Noble Revent",
+  "osm_type": "tourism:hotel",
+  "overlap": 2,
+  "dist_to_anchor_m": 1175
+ },
+ "Park 24 Sukhumvit 24": {
+  "status": "ok",
+  "lat": 13.7243094,
+  "lng": 100.5666794,
+  "osm_name": "Marriott Executive Apartments Sukhumvit Park, Bangkok",
+  "osm_type": "tourism:hotel",
+  "overlap": 2,
+  "dist_to_anchor_m": 4252
+ },
+ "Phayathai Place": {
+  "status": "ok",
+  "lat": 13.7508791,
+  "lng": 100.5304436,
+  "osm_name": "Evergreen Place Siam by UHG",
+  "osm_type": "tourism:hotel",
+  "overlap": 1,
+  "dist_to_anchor_m": 662
+ },
+ "Rhythm Rangnam": {
+  "status": "missing"
+ },
+ "Siri Residence Sukhumvit 24": {
+  "status": "ok",
+  "lat": 13.7280787,
+  "lng": 100.5683651,
+  "osm_name": "Siri Residence",
+  "osm_type": "building:apartments",
+  "overlap": 1,
+  "dist_to_anchor_m": 4179
+ },
+ "The Address Chidlom": {
+  "status": "ok",
+  "lat": 13.7481112,
+  "lng": 100.545873,
+  "osm_name": "The Address Chidlom",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 1218
+ },
+ "The Address Phathumwan": {
+  "status": "ok",
+  "lat": 13.7511628,
+  "lng": 100.5331449,
+  "osm_name": "The Address Pathumwan Building B",
+  "osm_type": "building:yes",
+  "overlap": 1,
+  "dist_to_anchor_m": 534
+ },
+ "The Diplomat Sukhumvit 39": {
+  "status": "ok",
+  "lat": 13.7314369,
+  "lng": 100.5703209,
+  "osm_name": "The Diplomat 39",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 4201
+ },
+ "The President Park Sukhumvit 24": {
+  "status": "ok",
+  "lat": 13.7243094,
+  "lng": 100.5666794,
+  "osm_name": "Marriott Executive Apartments Sukhumvit Park, Bangkok",
+  "osm_type": "tourism:hotel",
+  "overlap": 2,
+  "dist_to_anchor_m": 4252
+ },
+ "The Prime 11": {
+  "status": "ok",
+  "lat": 13.7440946,
+  "lng": 100.5562607,
+  "osm_name": "The Prime 11",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 2345
+ },
+ "The Rajdamri": {
+  "status": "ok",
+  "lat": 13.7397036,
+  "lng": 100.5410165,
+  "osm_name": "The Rajdamri Serviced Residence",
+  "osm_type": "building:apartments",
+  "overlap": 1,
+  "dist_to_anchor_m": 1026
+ },
+ "The Trendy Condominium": {
+  "status": "ok",
+  "lat": 13.7409405,
+  "lng": 100.557759,
+  "osm_name": "Trendy Condominiums",
+  "osm_type": "building:residential",
+  "overlap": 1,
+  "dist_to_anchor_m": 2569
+ },
+ "Urbana Langsuan": {
+  "status": "ok",
+  "lat": 13.7397273,
+  "lng": 100.5437858,
+  "osm_name": "Urbana Langsuan",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 1244
+ },
+ "Venio Sukhumvit 10": {
+  "status": "ok",
+  "lat": 13.7347354,
+  "lng": 100.5565936,
+  "osm_name": "Venio Sukhumvit 10",
+  "osm_type": "building:apartments",
+  "overlap": 3,
+  "dist_to_anchor_m": 2708
+ },
+ "Wattana Height": {
+  "status": "missing"
+ },
+ "Wattana Suite": {
+  "status": "ok",
+  "lat": 13.7436483,
+  "lng": 100.5584374,
+  "osm_name": "Wattana Suite",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 2585
+ },
+ "Wish Siam": {
+  "status": "ok",
+  "lat": 13.7408461,
+  "lng": 100.5681652,
+  "osm_name": "Siam Wisdom",
+  "osm_type": "amenity:restaurant",
+  "overlap": 1,
+  "dist_to_anchor_m": 3671
+ },
+ "Wish Signature 2 Midtown Siam": {
+  "status": "missing"
+ },
+ "Wittayu Complex": {
+  "status": "missing"
+ },
+ "Ashton Asoke": {
+  "status": "ok",
+  "lat": 13.7390667,
+  "lng": 100.5608674,
+  "osm_name": "Ashton Asoke",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 2948
+ },
+ "Ashton Residence 41": {
+  "status": "missing"
+ },
+ "Asoke Place": {
+  "status": "ok",
+  "lat": 13.7443817,
+  "lng": 100.5631788,
+  "osm_name": "Supalai Premier Place Asoke",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 3086
+ },
+ "Athenee Residence": {
+  "status": "ok",
+  "lat": 13.7417379,
+  "lng": 100.5494451,
+  "osm_name": "Athenee Residence",
+  "osm_type": "building:apartments",
+  "overlap": 1,
+  "dist_to_anchor_m": 1682
+ },
+ "Baan Siri Ruedee": {
+  "status": "ok",
+  "lat": 13.7379053,
+  "lng": 100.5660696,
+  "osm_name": "Baan Siri 31",
+  "osm_type": "building:yes",
+  "overlap": 2,
+  "dist_to_anchor_m": 3524
+ },
+ "Celes Asoke": {
+  "status": "ok",
+  "lat": 13.7383156,
+  "lng": 100.5620863,
+  "osm_name": "Celes Asoke",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 3098
+ },
+ "Focus Ploenchit": {
+  "status": "ok",
+  "lat": 13.739798,
+  "lng": 100.5515018,
+  "osm_name": "Focus ploenchit",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 1966
+ },
+ "Grand Langsuan": {
+  "status": "ok",
+  "lat": 13.739535,
+  "lng": 100.5425737,
+  "osm_name": "Grand Langsuan",
+  "osm_type": "building:residential",
+  "overlap": 2,
+  "dist_to_anchor_m": 1158
+ },
+ "H Sukhumvit 43": {
+  "status": "ok",
+  "lat": 13.7330306,
+  "lng": 100.573988,
+  "osm_name": "H Sukhumvit 43",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 4504
+ },
+ "Ideo Mobi Rangnam": {
+  "status": "ok",
+  "lat": 13.7554494,
+  "lng": 100.5657596,
+  "osm_name": "Ideo Mobi Rama 9",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 3496
+ },
+ "Maestro 02 Ruamrudee": {
+  "status": "missing"
+ },
+ "Maestro 12": {
+  "status": "missing"
+ },
+ "Manhattan Chidlom": {
+  "status": "ok",
+  "lat": 13.7491547,
+  "lng": 100.5433925,
+  "osm_name": "Manhattan Chidlom",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 981
+ },
+ "Mirage Sukhumvit 27": {
+  "status": "ok",
+  "lat": 13.735805,
+  "lng": 100.5647587,
+  "osm_name": "Baan Sukhumvit 27",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 3461
+ },
+ "Noble Above Wireless Ruamrudee": {
+  "status": "missing"
+ },
+ "Omni Tower": {
+  "status": "missing"
+ },
+ "Siamese Gioia Sukhumvit 31": {
+  "status": "missing"
+ },
+ "The Extro Phayathai Rangnam": {
+  "status": "ok",
+  "lat": 13.760678,
+  "lng": 100.5395183,
+  "osm_name": "THE EXTRO Phayathai - Rangnam",
+  "osm_type": "building:construction",
+  "overlap": 3,
+  "dist_to_anchor_m": 1650
+ },
+ "The Madison Sukhumvit 41": {
+  "status": "ok",
+  "lat": 13.7408772,
+  "lng": 100.5557051,
+  "osm_name": "Aspira Sukhumvit",
+  "osm_type": "tourism:hotel",
+  "overlap": 1,
+  "dist_to_anchor_m": 2356
+ },
+ "The Platinum": {
+  "status": "ok",
+  "lat": 13.7480715,
+  "lng": 100.5424861,
+  "osm_name": "Platinum Pop",
+  "osm_type": "shop:mall",
+  "overlap": 1,
+  "dist_to_anchor_m": 857
+ },
+ "Wind Sukhumvit 23": {
+  "status": "ok",
+  "lat": 13.7397867,
+  "lng": 100.5645077,
+  "osm_name": "Wind Sukhumvit 23",
+  "osm_type": "building:yes",
+  "overlap": 3,
+  "dist_to_anchor_m": 3308
+ },
+ "Beverly 33": {
+  "status": "missing"
+ },
+ "Domus Condominium": {
+  "status": "missing"
+ },
+ "Hansar Rajdamri": {
+  "status": "missing"
+ },
+ "Kallista Mansion Sukhumvit 11": {
+  "status": "ok",
+  "lat": 13.715921,
+  "lng": 100.5939021,
+  "osm_name": "Sukhumvit Mansion No. 3",
+  "osm_type": "building:yes",
+  "overlap": 2,
+  "dist_to_anchor_m": 7248
+ },
+ "Noble House Phayathai": {
+  "status": "ok",
+  "lat": 13.7395128,
+  "lng": 100.549017,
+  "osm_name": "Noble House Ruamrudee",
+  "osm_type": "building:yes",
+  "overlap": 2,
+  "dist_to_anchor_m": 1736
+ },
+ "One X Sukhumvit 26": {
+  "status": "ok",
+  "lat": 13.7251226,
+  "lng": 100.5683792,
+  "osm_name": "Condo One X",
+  "osm_type": "building:apartments",
+  "overlap": 1,
+  "dist_to_anchor_m": 4352
+ },
+ "Pyne by Sansiri": {
+  "status": "ok",
+  "lat": 13.734951,
+  "lng": 100.546871,
+  "osm_name": "Prive by Sansiri",
+  "osm_type": "building:yes",
+  "overlap": 1,
+  "dist_to_anchor_m": 1846
+ },
+ "Siri on 8 Sukhumvit 8": {
+  "status": "ok",
+  "lat": 13.7370119,
+  "lng": 100.5561326,
+  "osm_name": "Siri on 8",
+  "osm_type": "building:apartments",
+  "overlap": 1,
+  "dist_to_anchor_m": 2549
+ },
+ "Supalai Place Sukhumvit 39": {
+  "status": "ok",
+  "lat": 13.7428638,
+  "lng": 100.5734264,
+  "osm_name": "Supalai Place",
+  "osm_type": "building:yes",
+  "overlap": 2,
+  "dist_to_anchor_m": 4203
+ },
+ "Tempo Ruamrudee": {
+  "status": "missing"
+ },
+ "The Bangkok Sukhumvit 61": {
+  "status": "ok",
+  "lat": 13.7296724,
+  "lng": 100.5840251,
+  "osm_name": "The Reserve Sukhumvit 61",
+  "osm_type": "landuse:residential",
+  "overlap": 2,
+  "dist_to_anchor_m": 5651
+ },
+ "The Complete Rajprarop": {
+  "status": "ok",
+  "lat": 13.7604441,
+  "lng": 100.5415955,
+  "osm_name": "The Complete Rajaprarop",
+  "osm_type": "landuse:residential",
+  "overlap": 1,
+  "dist_to_anchor_m": 1710
+ },
+ "The Oleander": {
+  "status": "ok",
+  "lat": 13.7465393,
+  "lng": 100.5566131,
+  "osm_name": "The Oleander",
+  "osm_type": "building:apartments",
+  "overlap": 1,
+  "dist_to_anchor_m": 2367
+ },
+ "Voque Sukhumvit 16": {
+  "status": "ok",
+  "lat": 13.727985,
+  "lng": 100.560721,
+  "osm_name": "Voque",
+  "osm_type": "building:apartments",
+  "overlap": 1,
+  "dist_to_anchor_m": 3491
+ },
+ "49 Plus": {
+  "status": "ok",
+  "lat": 13.7303345,
+  "lng": 100.5755979,
+  "osm_name": "The 49 Plus",
+  "osm_type": "building:yes",
+  "overlap": 2,
+  "dist_to_anchor_m": 4773
+ },
+ "Baan Chan": {
+  "status": "ok",
+  "lat": 13.7699317,
+  "lng": 100.5069242,
+  "osm_name": "Shabu Baan Chan",
+  "osm_type": "amenity:restaurant",
+  "overlap": 2,
+  "dist_to_anchor_m": 3966
+ },
+ "Benjasri Condominium": {
+  "status": "missing"
+ },
+ "Langsuan Ville": {
+  "status": "ok",
+  "lat": 13.7398142,
+  "lng": 100.5426453,
+  "osm_name": "Langsuan Ville",
+  "osm_type": "building:residential",
+  "overlap": 2,
+  "dist_to_anchor_m": 1143
+ },
+ "Maestro 39": {
+  "status": "ok",
+  "lat": 13.7398559,
+  "lng": 100.5726212,
+  "osm_name": "Maestro 39 Residence",
+  "osm_type": "building:residential",
+  "overlap": 2,
+  "dist_to_anchor_m": 4164
+ },
+ "Park Origin Phayathai Hampton Residence Phayathai": {
+  "status": "missing"
+ },
+ "Ploenchit Condominium": {
+  "status": "ok",
+  "lat": 13.7228439,
+  "lng": 100.5386846,
+  "osm_name": "Sathorn Gardens Condominium",
+  "osm_type": "building:apartments",
+  "overlap": 1,
+  "dist_to_anchor_m": 2676
+ },
+ "Prive by Sansiri": {
+  "status": "ok",
+  "lat": 13.734951,
+  "lng": 100.546871,
+  "osm_name": "Prive by Sansiri",
+  "osm_type": "building:yes",
+  "overlap": 2,
+  "dist_to_anchor_m": 1846
+ },
+ "Raintree Villa": {
+  "status": "ok",
+  "lat": 13.7311485,
+  "lng": 100.5785272,
+  "osm_name": "Raintree Villa",
+  "osm_type": "landuse:residential",
+  "overlap": 2,
+  "dist_to_anchor_m": 5036
+ },
+ "Royal Castle Sukhumvit 39": {
+  "status": "ok",
+  "lat": 13.7343459,
+  "lng": 100.5720055,
+  "osm_name": "Royal Castle",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 4254
+ },
+ "Royce Private Residences": {
+  "status": "ok",
+  "lat": 13.7407818,
+  "lng": 100.5661686,
+  "osm_name": "Royce Residence",
+  "osm_type": "landuse:residential",
+  "overlap": 1,
+  "dist_to_anchor_m": 3460
+ },
+ "Serene Place Sukhumvit 24": {
+  "status": "ok",
+  "lat": 13.7264369,
+  "lng": 100.5673287,
+  "osm_name": "Serene Place Sukhumvit 24",
+  "osm_type": "building:apartments",
+  "overlap": 4,
+  "dist_to_anchor_m": 4177
+ },
+ "Sync Nature Siam": {
+  "status": "missing"
+ },
+ "The Base Phetchaburi Thonglor": {
+  "status": "ok",
+  "lat": 13.7430717,
+  "lng": 100.5889314,
+  "osm_name": "Supalai Park Ekkamai-Thonglor",
+  "osm_type": "building:yes",
+  "overlap": 1,
+  "dist_to_anchor_m": 5871
+ },
+ "Baan Navarang": {
+  "status": "missing"
+ },
+ "Baan Ploenchit": {
+  "status": "missing"
+ },
+ "Baan Rajprasong": {
+  "status": "missing"
+ },
+ "Baan Siri Sukhumvit Soi 10": {
+  "status": "ok",
+  "lat": 13.7379053,
+  "lng": 100.5660696,
+  "osm_name": "Baan Siri 31",
+  "osm_type": "building:yes",
+  "overlap": 2,
+  "dist_to_anchor_m": 3524
+ },
+ "Downtown Forty Nine": {
+  "status": "missing"
+ },
+ "Euro Classic Condominium": {
+  "status": "missing"
+ },
+ "Klass Laungsuan": {
+  "status": "ok",
+  "lat": 13.7420557,
+  "lng": 100.5441702,
+  "osm_name": "Klass Langsuan",
+  "osm_type": "building:apartments",
+  "overlap": 1,
+  "dist_to_anchor_m": 1141
+ },
+ "Liberty Park 2": {
+  "status": "missing"
+ },
+ "The Crest Sukhumvit 49": {
+  "status": "ok",
+  "lat": 13.7291786,
+  "lng": 100.5660851,
+  "osm_name": "The Crest Sukhumvit 24",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 3904
+ },
+ "The Nest Sukhumvit 22": {
+  "status": "ok",
+  "lat": 13.7249967,
+  "lng": 100.5635365,
+  "osm_name": "The Nest Sukhumvit 22",
+  "osm_type": "building:apartments",
+  "overlap": 3,
+  "dist_to_anchor_m": 3933
+ },
+ "The Seed Memories Siam": {
+  "status": "ok",
+  "lat": 13.747857,
+  "lng": 100.5280393,
+  "osm_name": "The Seed Memories Siam",
+  "osm_type": "landuse:residential",
+  "overlap": 3,
+  "dist_to_anchor_m": 733
+ },
+ "Chapter 31": {
+  "status": "ok",
+  "lat": 13.7370309,
+  "lng": 100.5670005,
+  "osm_name": "Chapter 31",
+  "dist_to_anchor_m": 3647
+ },
+ "Craft Ploenchit": {
+  "status": "ok",
+  "lat": 13.7451484,
+  "lng": 100.5498196,
+  "osm_name": "Craft Ploenchit",
+  "dist_to_anchor_m": 1641
+ },
+ "Ideo Verve Ratchaprarop": {
+  "status": "ok",
+  "lat": 13.7061704,
+  "lng": 100.6015555,
+  "osm_name": "Ideo Verve Sukhumvit",
+  "dist_to_anchor_m": 8507
+ },
+ "O2 Hip": {
+  "status": "ok",
+  "lat": 13.7449917,
+  "lng": 100.5494762,
+  "osm_name": "O2 Hip",
+  "dist_to_anchor_m": 1606
+ },
+ "Siamese 39": {
+  "status": "ok",
+  "lat": 13.7567585,
+  "lng": 100.5839834,
+  "osm_name": "Siamese Residence",
+  "dist_to_anchor_m": 5442
+ },
+ "The Crest Ruamrudee": {
+  "status": "ok",
+  "lat": 13.7395128,
+  "lng": 100.549017,
+  "osm_name": "Noble House Ruamrudee",
+  "dist_to_anchor_m": 1736
+ },
+ "The Xxxix Sukhumvit 39": {
+  "status": "ok",
+  "lat": 13.7323051,
+  "lng": 100.5705393,
+  "osm_name": "The XXXIX",
+  "dist_to_anchor_m": 4185
+ },
+ "Art Thonglor 25": {
+  "status": "ok",
+  "lat": 13.7401593,
+  "lng": 100.5809651,
+  "osm_name": "Art Thonglor",
+  "osm_type": "building:residential",
+  "overlap": 2,
+  "dist_to_anchor_m": 5048
+ },
+ "Baan Siri 24": {
+  "status": "ok",
+  "lat": 13.7260185,
+  "lng": 100.5682103,
+  "osm_name": "Baan Siri Twenty Four",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 4282
+ },
+ "Fifty Fifth Tower Thonglor": {
+  "status": "ok",
+  "lat": 13.7257856,
+  "lng": 100.5804492,
+  "osm_name": "Fifty Fith Tower Condominium",
+  "osm_type": "building:apartments",
+  "overlap": 1,
+  "dist_to_anchor_m": 5457
+ },
+ "La Maison Ruamrudee": {
+  "status": "ok",
+  "lat": 13.7384635,
+  "lng": 100.5504363,
+  "osm_name": "La Maison Ruamrudee",
+  "osm_type": "building:yes",
+  "overlap": 3,
+  "dist_to_anchor_m": 1925
+ },
+ "Lake Green": {
+  "status": "missing"
+ },
+ "Las Colinas": {
+  "status": "ok",
+  "lat": 13.7374415,
+  "lng": 100.5619829,
+  "osm_name": "Las Colinas Condominium",
+  "osm_type": "building:yes",
+  "overlap": 2,
+  "dist_to_anchor_m": 3118
+ },
+ "Lette Dwell Sukhumvit 26": {
+  "status": "missing"
+ },
+ "Rajvithi City Resort": {
+  "status": "ok",
+  "lat": 13.746856,
+  "lng": 100.5566532,
+  "osm_name": "Sukhumvit City Resort",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 2371
+ },
+ "Sindhorn Residence": {
+  "status": "ok",
+  "lat": 13.7386561,
+  "lng": 100.543785,
+  "osm_name": "Sindhorn Residences",
+  "osm_type": "building:apartments",
+  "overlap": 1,
+  "dist_to_anchor_m": 1320
+ },
+ "Somkid Gardens": {
+  "status": "ok",
+  "lat": 13.7228439,
+  "lng": 100.5386846,
+  "osm_name": "Sathorn Gardens Condominium",
+  "osm_type": "building:apartments",
+  "overlap": 1,
+  "dist_to_anchor_m": 2676
+ },
+ "Tidy Deluxe Sukhumvit 34": {
+  "status": "ok",
+  "lat": 13.7251694,
+  "lng": 100.574752,
+  "osm_name": "Tidy Deluxe Condominium",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 4939
+ },
+ "Aree Place Sukhumvit 26": {
+  "status": "missing"
+ },
+ "Rende Sukhumvit 23": {
+  "status": "ok",
+  "lat": 13.737868,
+  "lng": 100.5624653,
+  "osm_name": "Muniq Sukhumvit 23",
+  "dist_to_anchor_m": 3152
+ },
+ "The Nest Ploenchit": {
+  "status": "ok",
+  "lat": 13.7463262,
+  "lng": 100.5496567,
+  "osm_name": "The Nest Ploenchit",
+  "dist_to_anchor_m": 1616
+ },
+ "The Residences at the St Regis Bangkok": {
+  "status": "ok",
+  "lat": 13.739895,
+  "lng": 100.5400333,
+  "osm_name": "The St. Regis Bangkok",
+  "dist_to_anchor_m": 942
+ },
+ "Via 49": {
+  "status": "ok",
+  "lat": 13.7302122,
+  "lng": 100.5758675,
+  "osm_name": "Via 49",
+  "dist_to_anchor_m": 4806
+ },
+ "Walden Asoke": {
+  "status": "missing"
+ }
+}
