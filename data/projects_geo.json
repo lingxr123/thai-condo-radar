@@ -1567,5 +1567,37 @@
   "lng": 100.5684107,
   "osm_name": "Via 31",
   "dist_to_anchor_m": 3732
+ },
+ "Nimit Lumpini Park North Nimit Langsuan": {
+  "status": "missing"
+ },
+ "Phayathai Plaza": {
+  "status": "ok",
+  "lat": 13.7615962,
+  "lng": 100.5368679,
+  "osm_name": "Tops Market Century Plaza",
+  "osm_type": "shop:supermarket",
+  "overlap": 1,
+  "dist_to_anchor_m": 1684
+ },
+ "Socio Ruamrudee": {
+  "status": "missing"
+ },
+ "Gp Grande Tower": {
+  "status": "ok",
+  "lat": 13.7426198,
+  "lng": 100.5631766,
+  "osm_name": "GP Grande Tower",
+  "dist_to_anchor_m": 3107
+ },
+ "The 49 Plus 2": {
+  "status": "ok",
+  "lat": 13.7299212,
+  "lng": 100.5771243,
+  "osm_name": "The FortyNine Plus II",
+  "dist_to_anchor_m": 4943
+ },
+ "The Royal Maneeya": {
+  "status": "missing"
  }
 }
