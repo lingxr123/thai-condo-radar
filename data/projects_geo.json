@@ -1599,5 +1599,17 @@
  },
  "The Royal Maneeya": {
   "status": "missing"
+ },
+ "Chalermnit Art De Maison": {
+  "status": "missing"
+ },
+ "Cloud Sukhumvit 23": {
+  "status": "ok",
+  "lat": 13.737868,
+  "lng": 100.5624653,
+  "osm_name": "Muniq Sukhumvit 23",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 3152
  }
 }
