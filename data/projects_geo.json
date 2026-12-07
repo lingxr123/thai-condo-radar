@@ -1611,5 +1611,51 @@
   "osm_type": "building:apartments",
   "overlap": 2,
   "dist_to_anchor_m": 3152
+ },
+ "Le Raffine Sukhumvit 24": {
+  "status": "ok",
+  "lat": 13.7259099,
+  "lng": 100.5670958,
+  "osm_name": "Le Raffiné Sukhumvit 24",
+  "osm_type": "building:apartments",
+  "overlap": 3,
+  "dist_to_anchor_m": 4188
+ },
+ "Mano Tower": {
+  "status": "ok",
+  "lat": 13.7440276,
+  "lng": 100.5723898,
+  "osm_name": "Mano Tower",
+  "osm_type": "building:yes",
+  "overlap": 1,
+  "dist_to_anchor_m": 4081
+ },
+ "Somkid Place": {
+  "status": "ok",
+  "lat": 13.7482536,
+  "lng": 100.5448675,
+  "osm_name": "Somkid Place",
+  "osm_type": "building:office",
+  "overlap": 2,
+  "dist_to_anchor_m": 1113
+ },
+ "The Amethyst Sukhumvit 39": {
+  "status": "ok",
+  "lat": 13.7371826,
+  "lng": 100.5709945,
+  "osm_name": "TRIBE Living Bangkok Sukhumvit 39 by AccorHotels",
+  "osm_type": "tourism:hotel",
+  "overlap": 2,
+  "dist_to_anchor_m": 4058
+ },
+ "The Waterford Park Sukhumvit 53": {
+  "status": "missing"
+ },
+ "Krystal Court": {
+  "status": "ok",
+  "lat": 13.7424339,
+  "lng": 100.5548125,
+  "osm_name": "Krystal Court",
+  "dist_to_anchor_m": 2221
  }
 }
