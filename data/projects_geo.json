@@ -1657,5 +1657,47 @@
   "lng": 100.5548125,
   "osm_name": "Krystal Court",
   "dist_to_anchor_m": 2221
+ },
+ "Circle S Sukhumvit 12": {
+  "status": "ok",
+  "lat": 13.7353115,
+  "lng": 100.5577617,
+  "osm_name": "Circle S Sukhumvit 12",
+  "osm_type": "building:apartments",
+  "overlap": 3,
+  "dist_to_anchor_m": 2789
+ },
+ "Lake Avenue": {
+  "status": "ok",
+  "lat": 13.7316659,
+  "lng": 100.5615828,
+  "osm_name": "Lake Avenue",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 3345
+ },
+ "Ploenchit Terrace": {
+  "status": "missing"
+ },
+ "Ratchathewi Tower": {
+  "status": "missing"
+ },
+ "The Master Centrium": {
+  "status": "ok",
+  "lat": 13.7256526,
+  "lng": 100.5199913,
+  "osm_name": "Saima Food Master",
+  "osm_type": "amenity:restaurant",
+  "overlap": 1,
+  "dist_to_anchor_m": 2819
+ },
+ "The Park Chidlom": {
+  "status": "ok",
+  "lat": 13.7476392,
+  "lng": 100.5453318,
+  "osm_name": "The Park Chidlom",
+  "osm_type": "landuse:residential",
+  "overlap": 2,
+  "dist_to_anchor_m": 1154
  }
 }
