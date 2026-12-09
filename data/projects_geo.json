@@ -1699,5 +1699,14 @@
   "osm_type": "landuse:residential",
   "overlap": 2,
   "dist_to_anchor_m": 1154
+ },
+ "Klass Sarasin Rajdamri": {
+  "status": "ok",
+  "lat": 13.7349064,
+  "lng": 100.5408909,
+  "osm_name": "Klass Sarasin Rajdamri",
+  "osm_type": "building:apartments",
+  "overlap": 3,
+  "dist_to_anchor_m": 1462
  }
 }

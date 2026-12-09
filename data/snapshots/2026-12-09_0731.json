@@ -1,0 +1,4946 @@
+{
+ "taken_at": "2026-12-09 07:31:22",
+ "rows": {
+  "3224393": {
+   "project": "The Crest Ruamrudee",
+   "price": 6300000,
+   "sqm": 44.0,
+   "walk_m": 590,
+   "station": "Phloen Chit",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-the-crest-ruamrudee-1bedroom-3224393"
+  },
+  "2774116": {
+   "project": "Scope Langsuan",
+   "price": 36000000,
+   "sqm": 85.0,
+   "walk_m": 184,
+   "station": "Chit Lom",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-scope-langsuan-1bedroom-2774116"
+  },
+  "2774122": {
+   "project": "Scope Langsuan",
+   "price": 36000000,
+   "sqm": 85.0,
+   "walk_m": 184,
+   "station": "Chit Lom",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-scope-langsuan-1bedroom-2774122"
+  },
+  "3048270": {
+   "project": "Urbana Langsuan",
+   "price": null,
+   "sqm": 85.0,
+   "walk_m": 596,
+   "station": "Chit Lom",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-urbana-langsuan-2bedroom-3048270"
+  },
+  "1545542": {
+   "project": "Noble Ploenchit",
+   "price": 9200000,
+   "sqm": null,
+   "walk_m": 340,
+   "station": "Phloen Chit",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-noble-ploenchit-studio-1545542"
+  },
+  "3315143": {
+   "project": "Life One Wireless",
+   "price": 4800000,
+   "sqm": 28.0,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-life-one-wireless-studio-3315143"
+  },
+  "2662030": {
+   "project": "Noble Ploenchit",
+   "price": 24800000,
+   "sqm": 94.26,
+   "walk_m": 340,
+   "station": "Phloen Chit",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-noble-ploenchit-2bedroom-2662030"
+  },
+  "1491890": {
+   "project": "Noble Ploenchit",
+   "price": 24000000,
+   "sqm": 81.28,
+   "walk_m": 340,
+   "station": "Phloen Chit",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-noble-ploenchit-2bedroom-1491890"
+  },
+  "1470564": {
+   "project": "Noble Ploenchit",
+   "price": null,
+   "sqm": 93.84,
+   "walk_m": 340,
+   "station": "Phloen Chit",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-noble-ploenchit-2bedroom-1470564"
+  },
+  "1830482": {
+   "project": "Noble Ploenchit",
+   "price": 16500000,
+   "sqm": 69.95,
+   "walk_m": 340,
+   "station": "Phloen Chit",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-noble-ploenchit-2bedroom-1830482"
+  },
+  "2662041": {
+   "project": "Noble Ploenchit",
+   "price": 14500000,
+   "sqm": 57.1,
+   "walk_m": 340,
+   "station": "Phloen Chit",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-noble-ploenchit-1bedroom-2662041"
+  },
+  "1374007": {
+   "project": "Noble Ploenchit",
+   "price": null,
+   "sqm": 57.1,
+   "walk_m": 340,
+   "station": "Phloen Chit",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-noble-ploenchit-1bedroom-1374007"
+  },
+  "2842137": {
+   "project": "Noble Ploenchit",
+   "price": 13500000,
+   "sqm": 60.28,
+   "walk_m": 340,
+   "station": "Phloen Chit",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-noble-ploenchit-1bedroom-2842137"
+  },
+  "1406676": {
+   "project": "Noble Ploenchit",
+   "price": 13390000,
+   "sqm": 57.09,
+   "walk_m": 340,
+   "station": "Phloen Chit",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-noble-ploenchit-1bedroom-1406676"
+  },
+  "3185702": {
+   "project": "Noble Ploenchit",
+   "price": 9200000,
+   "sqm": 47.38,
+   "walk_m": 340,
+   "station": "Phloen Chit",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-noble-ploenchit-studio-3185702"
+  },
+  "3315252": {
+   "project": "Life One Wireless",
+   "price": 5490000,
+   "sqm": 28.0,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-life-one-wireless-studio-3315252"
+  },
+  "3332056": {
+   "project": "Muniq Langsuan",
+   "price": 20500000,
+   "sqm": 56.0,
+   "walk_m": 1117,
+   "station": "Chit Lom",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-muniq-langsuan-1bedroom-3332056"
+  },
+  "3330633": {
+   "project": "Q Chidlom Phetchaburi",
+   "price": 7190000,
+   "sqm": 47.0,
+   "walk_m": 879,
+   "station": "Chit Lom",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-q-chidlom-phetchaburi-1bedroom-3330633"
+  },
+  "3322247": {
+   "project": "All Seasons Mansion",
+   "price": 35000000,
+   "sqm": 178.0,
+   "walk_m": 638,
+   "station": "Phloen Chit",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-all-seasons-mansion-3bedroom-3322247"
+  },
+  "3313646": {
+   "project": "All Seasons Mansion",
+   "price": 28000000,
+   "sqm": 178.14,
+   "walk_m": 638,
+   "station": "Phloen Chit",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-all-seasons-mansion-3bedroom-3313646"
+  },
+  "3321123": {
+   "project": "28 Chidlom",
+   "price": 11300000,
+   "sqm": 47.29,
+   "walk_m": 426,
+   "station": "Chit Lom",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-28-chidlom-1bedroom-3321123"
+  },
+  "3313550": {
+   "project": "28 Chidlom",
+   "price": 9000000,
+   "sqm": 35.0,
+   "walk_m": 426,
+   "station": "Chit Lom",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-28-chidlom-1bedroom-3313550"
+  },
+  "3298372": {
+   "project": "98 Wireless",
+   "price": 81990000,
+   "sqm": 132.0,
+   "walk_m": 295,
+   "station": "Phloen Chit",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-98-wireless-2bedroom-3298372"
+  },
+  "3304053": {
+   "project": "185 Rajadamri",
+   "price": 55000000,
+   "sqm": 143.47,
+   "walk_m": 1270,
+   "station": "Chit Lom",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-185-rajadamri-2bedroom-3304053"
+  },
+  "3304047": {
+   "project": "All Seasons Mansion",
+   "price": 28990000,
+   "sqm": 178.0,
+   "walk_m": 638,
+   "station": "Phloen Chit",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-all-seasons-mansion-3bedroom-3304047"
+  },
+  "3312283": {
+   "project": "Q Langsuan",
+   "price": 22990000,
+   "sqm": 84.0,
+   "walk_m": 575,
+   "station": "Chit Lom",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-q-langsuan-2bedroom-3312283"
+  },
+  "3295778": {
+   "project": "185 Rajadamri",
+   "price": 29900000,
+   "sqm": 102.5,
+   "walk_m": 1270,
+   "station": "Chit Lom",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-185-rajadamri-2bedroom-3295778"
+  },
+  "3284642": {
+   "project": "Noble Ploenchit",
+   "price": 18000000,
+   "sqm": 69.95,
+   "walk_m": 340,
+   "station": "Phloen Chit",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-noble-ploenchit-2bedroom-3284642"
+  },
+  "3277065": {
+   "project": "Baan Sindhorn Lang Suan",
+   "price": 31000000,
+   "sqm": 126.0,
+   "walk_m": 761,
+   "station": "Chit Lom",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-baan-sindhorn-lang-suan-2bedroom-3277065"
+  },
+  "3249243": {
+   "project": "All Seasons Mansion",
+   "price": 45500000,
+   "sqm": 317.0,
+   "walk_m": 638,
+   "station": "Phloen Chit",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-all-seasons-mansion-4bedroom-3249243"
+  },
+  "3259669": {
+   "project": "Baan Sindhorn Lang Suan",
+   "price": 31500000,
+   "sqm": 126.0,
+   "walk_m": 761,
+   "station": "Chit Lom",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-baan-sindhorn-lang-suan-2bedroom-3259669"
+  },
+  "3244691": {
+   "project": "28 Chidlom",
+   "price": 13490000,
+   "sqm": 39.0,
+   "walk_m": 426,
+   "station": "Chit Lom",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-28-chidlom-1bedroom-3244691"
+  },
+  "3249238": {
+   "project": "The Nest Ploenchit",
+   "price": 5250000,
+   "sqm": 36.0,
+   "walk_m": 443,
+   "station": "Phloen Chit",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-the-nest-ploenchit-1bedroom-3249238"
+  },
+  "3248272": {
+   "project": "Life One Wireless",
+   "price": 4200000,
+   "sqm": 28.0,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-life-one-wireless-studio-3248272"
+  },
+  "3224356": {
+   "project": "All Seasons Mansion",
+   "price": 49000000,
+   "sqm": 318.0,
+   "walk_m": 638,
+   "station": "Phloen Chit",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-all-seasons-mansion-3bedroom-3224356"
+  },
+  "3237895": {
+   "project": "Klass Sarasin Rajdamri",
+   "price": 28900000,
+   "sqm": 142.69,
+   "walk_m": 1260,
+   "station": "Chit Lom",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-klass-sarasin-rajdamri-3bedroom-3237895"
+  },
+  "3224187": {
+   "project": "All Seasons Mansion",
+   "price": 27000000,
+   "sqm": 136.0,
+   "walk_m": 638,
+   "station": "Phloen Chit",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-all-seasons-mansion-2bedroom-3224187"
+  },
+  "3244249": {
+   "project": "28 Chidlom",
+   "price": 15400000,
+   "sqm": 43.0,
+   "walk_m": 426,
+   "station": "Chit Lom",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-28-chidlom-1bedroom-3244249"
+  },
+  "3243450": {
+   "project": "Navin Court",
+   "price": 14900000,
+   "sqm": 123.0,
+   "walk_m": 1200,
+   "station": "Phloen Chit",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-navin-court-2bedroom-3243450"
+  },
+  "3236950": {
+   "project": "The Nest Ploenchit",
+   "price": 5300000,
+   "sqm": 37.0,
+   "walk_m": 443,
+   "station": "Phloen Chit",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-the-nest-ploenchit-1bedroom-3236950"
+  },
+  "3217901": {
+   "project": "All Seasons Mansion",
+   "price": 30800000,
+   "sqm": 178.14,
+   "walk_m": 638,
+   "station": "Phloen Chit",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-all-seasons-mansion-3bedroom-3217901"
+  },
+  "3210352": {
+   "project": "Baan Sindhorn Lang Suan",
+   "price": 26680000,
+   "sqm": 126.5,
+   "walk_m": 761,
+   "station": "Chit Lom",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-baan-sindhorn-lang-suan-2bedroom-3210352"
+  },
+  "3217887": {
+   "project": "All Seasons Mansion",
+   "price": 23690000,
+   "sqm": 138.0,
+   "walk_m": 638,
+   "station": "Phloen Chit",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-all-seasons-mansion-2bedroom-3217887"
+  },
+  "3199316": {
+   "project": "Sindhorn Residence",
+   "price": 35900000,
+   "sqm": 140.0,
+   "walk_m": 761,
+   "station": "Chit Lom",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-sindhorn-residence-2bedroom-3199316"
+  },
+  "3168052": {
+   "project": "98 Wireless",
+   "price": 140000000,
+   "sqm": 245.0,
+   "walk_m": 295,
+   "station": "Phloen Chit",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-98-wireless-3bedroom-3168052"
+  },
+  "3144238": {
+   "project": "Noble Ploenchit",
+   "price": 9890000,
+   "sqm": 47.18,
+   "walk_m": 340,
+   "station": "Phloen Chit",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-noble-ploenchit-1bedroom-3144238"
+  },
+  "3117945": {
+   "project": "185 Rajadamri",
+   "price": 169000000,
+   "sqm": 386.56,
+   "walk_m": 1270,
+   "station": "Chit Lom",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-185-rajadamri-4bedroom-3117945"
+  },
+  "3139102": {
+   "project": "Manhattan Chidlom",
+   "price": 7250000,
+   "sqm": 58.0,
+   "walk_m": 890,
+   "station": "Chit Lom",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-manhattan-chidlom-1bedroom-3139102"
+  },
+  "3100909": {
+   "project": "Muniq Langsuan",
+   "price": 54900000,
+   "sqm": 152.5,
+   "walk_m": 1117,
+   "station": "Chit Lom",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-muniq-langsuan-3bedroom-3100909"
+  },
+  "3100400": {
+   "project": "Muniq Langsuan",
+   "price": 40900000,
+   "sqm": 101.1,
+   "walk_m": 1117,
+   "station": "Chit Lom",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-muniq-langsuan-2bedroom-3100400"
+  },
+  "3332337": {
+   "project": "The Room Phayathai",
+   "price": 10690000,
+   "sqm": 65.16,
+   "walk_m": 761,
+   "station": "Phaya Thai",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-the-room-phayathai-2bedroom-3332337"
+  },
+  "3228469": {
+   "project": "Shush Ratchathewi",
+   "price": 7990000,
+   "sqm": 41.0,
+   "walk_m": 333,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-shush-ratchathewi-1bedroom-3228469"
+  },
+  "3186565": {
+   "project": "The Room Phayathai",
+   "price": 4490000,
+   "sqm": 28.0,
+   "walk_m": 761,
+   "station": "Phaya Thai",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-the-room-phayathai-studio-3186565"
+  },
+  "3332378": {
+   "project": "The Room Phayathai",
+   "price": 6890000,
+   "sqm": 37.76,
+   "walk_m": 761,
+   "station": "Phaya Thai",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-the-room-phayathai-1bedroom-3332378"
+  },
+  "3332348": {
+   "project": "The Room Phayathai",
+   "price": 11890000,
+   "sqm": 70.04,
+   "walk_m": 761,
+   "station": "Phaya Thai",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-the-room-phayathai-2bedroom-3332348"
+  },
+  "2369155": {
+   "project": "The Complete Rajprarop",
+   "price": 4290000,
+   "sqm": null,
+   "walk_m": 1268,
+   "station": "Phaya Thai",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-the-complete-rajprarop-1bedroom-2369155"
+  },
+  "3320900": {
+   "project": "The Address Siam Ratchathewi",
+   "price": 13780000,
+   "sqm": 71.0,
+   "walk_m": 422,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-the-address-siam-ratchathewi-2bedroom-3320900"
+  },
+  "3241515": {
+   "project": "Shush Ratchathewi",
+   "price": null,
+   "sqm": 42.4,
+   "walk_m": 333,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-shush-ratchathewi-1bedroom-3241515"
+  },
+  "2998876": {
+   "project": "Ideo Q Phayathai",
+   "price": null,
+   "sqm": 35.0,
+   "walk_m": 226,
+   "station": "Phaya Thai",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-ideo-q-phayathai-1bedroom-2998876"
+  },
+  "3298172": {
+   "project": "The Extro Phayathai Rangnam",
+   "price": 6990000,
+   "sqm": 33.0,
+   "walk_m": 908,
+   "station": "Phaya Thai",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-the-extro-phayathai-rangnam-1bedroom-3298172"
+  },
+  "3304009": {
+   "project": "Ideo Q Phayathai",
+   "price": 5490000,
+   "sqm": 37.0,
+   "walk_m": 226,
+   "station": "Phaya Thai",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-ideo-q-phayathai-1bedroom-3304009"
+  },
+  "3263945": {
+   "project": "Xt Phayathai",
+   "price": 9000000,
+   "sqm": 61.1,
+   "walk_m": 600,
+   "station": "Phaya Thai",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-xt-phayathai-2bedroom-3263945"
+  },
+  "3274883": {
+   "project": "Supalai Elite Phayathai",
+   "price": 8190000,
+   "sqm": 60.89,
+   "walk_m": 619,
+   "station": "Phaya Thai",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-supalai-elite-phayathai-1bedroom-3274883"
+  },
+  "3274872": {
+   "project": "Wish Signature Midtown Siam",
+   "price": 5350000,
+   "sqm": 35.0,
+   "walk_m": 654,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-wish-signature-midtown-siam-1bedroom-3274872"
+  },
+  "3248270": {
+   "project": "Villa Rachatewi",
+   "price": 13990000,
+   "sqm": 87.0,
+   "walk_m": 926,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-villa-rachatewi-2bedroom-3248270"
+  },
+  "3248271": {
+   "project": "The Address Siam Ratchathewi",
+   "price": 13800000,
+   "sqm": 71.0,
+   "walk_m": 422,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-the-address-siam-ratchathewi-2bedroom-3248271"
+  },
+  "3235260": {
+   "project": "Shush Ratchathewi",
+   "price": 9250000,
+   "sqm": 43.75,
+   "walk_m": 333,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-shush-ratchathewi-1bedroom-3235260"
+  },
+  "3224460": {
+   "project": "Wish Signature Midtown Siam",
+   "price": 7990000,
+   "sqm": 42.0,
+   "walk_m": 654,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-wish-signature-midtown-siam-2bedroom-3224460"
+  },
+  "3216839": {
+   "project": "Ideo Q Phayathai",
+   "price": 7390000,
+   "sqm": 48.5,
+   "walk_m": 226,
+   "station": "Phaya Thai",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-ideo-q-phayathai-1bedroom-3216839"
+  },
+  "3217063": {
+   "project": "Xt Phayathai",
+   "price": 5790000,
+   "sqm": 41.0,
+   "walk_m": 600,
+   "station": "Phaya Thai",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-xt-phayathai-1bedroom-3217063"
+  },
+  "3204832": {
+   "project": "Wish Signature Midtown Siam",
+   "price": 5650000,
+   "sqm": 39.62,
+   "walk_m": 654,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-wish-signature-midtown-siam-1bedroom-3204832"
+  },
+  "3198513": {
+   "project": "Baan Klang Krung Siam Pathumwan",
+   "price": 6200000,
+   "sqm": 48.0,
+   "walk_m": 283,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-baan-klang-krung-siam-pathumwan-1bedroom-3198513"
+  },
+  "3167943": {
+   "project": "The Address Siam Ratchathewi",
+   "price": 7999000,
+   "sqm": 35.0,
+   "walk_m": 422,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-the-address-siam-ratchathewi-1bedroom-3167943"
+  },
+  "3167838": {
+   "project": "Noble Revent",
+   "price": 6199000,
+   "sqm": 47.11,
+   "walk_m": 108,
+   "station": "Phaya Thai",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-noble-revent-1bedroom-3167838"
+  },
+  "3148713": {
+   "project": "Rhythm Rangnam",
+   "price": 13350000,
+   "sqm": 63.59,
+   "walk_m": 568,
+   "station": "Phaya Thai",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-rhythm-rangnam-2bedroom-3148713"
+  },
+  "3159876": {
+   "project": "Rhythm Rangnam",
+   "price": 12290000,
+   "sqm": 57.0,
+   "walk_m": 568,
+   "station": "Phaya Thai",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-rhythm-rangnam-2bedroom-3159876"
+  },
+  "3148577": {
+   "project": "Ideo Q Siam Ratchathewi",
+   "price": 8500000,
+   "sqm": 50.0,
+   "walk_m": 430,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-ideo-q-siam-ratchathewi-2bedroom-3148577"
+  },
+  "3148529": {
+   "project": "Pathumwan Resort",
+   "price": 6400000,
+   "sqm": 65.0,
+   "walk_m": 921,
+   "station": "Phaya Thai",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-pathumwan-resort-2bedroom-3148529"
+  },
+  "3139007": {
+   "project": "Rhythm Rangnam",
+   "price": 11900000,
+   "sqm": 56.8,
+   "walk_m": 568,
+   "station": "Phaya Thai",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-rhythm-rangnam-2bedroom-3139007"
+  },
+  "3138960": {
+   "project": "Ideo Q Victory",
+   "price": 8390000,
+   "sqm": 35.15,
+   "walk_m": 627,
+   "station": "Phaya Thai",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-ideo-q-victory-1bedroom-3138960"
+  },
+  "3144167": {
+   "project": "Ideo Q Victory",
+   "price": 6890000,
+   "sqm": 30.0,
+   "walk_m": 627,
+   "station": "Phaya Thai",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-ideo-q-victory-studio-3144167"
+  },
+  "3129091": {
+   "project": "Ideo Q Siam Ratchathewi",
+   "price": 5500000,
+   "sqm": 29.5,
+   "walk_m": 430,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-ideo-q-siam-ratchathewi-1bedroom-3129091"
+  },
+  "3128935": {
+   "project": "Ideo Q Ratchathewi",
+   "price": 4800000,
+   "sqm": 34.0,
+   "walk_m": 430,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-ideo-q-ratchathewi-1bedroom-3128935"
+  },
+  "3117831": {
+   "project": "Wish Signature Midtown Siam",
+   "price": 21590000,
+   "sqm": 91.75,
+   "walk_m": 654,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-wish-signature-midtown-siam-3bedroom-3117831"
+  },
+  "3117847": {
+   "project": "Ideo Q Ratchathewi",
+   "price": 9500000,
+   "sqm": 60.0,
+   "walk_m": 430,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-ideo-q-ratchathewi-2bedroom-3117847"
+  },
+  "3100339": {
+   "project": "Ideo Q Siam Ratchathewi",
+   "price": 5690000,
+   "sqm": 34.0,
+   "walk_m": 430,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-ideo-q-siam-ratchathewi-1bedroom-3100339"
+  },
+  "3100115": {
+   "project": "The Room Phayathai",
+   "price": 4189000,
+   "sqm": 27.8,
+   "walk_m": 761,
+   "station": "Phaya Thai",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-the-room-phayathai-1bedroom-3100115"
+  },
+  "3076721": {
+   "project": "Supalai Elite Phayathai",
+   "price": 11500000,
+   "sqm": 106.0,
+   "walk_m": 619,
+   "station": "Phaya Thai",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-supalai-elite-phayathai-2bedroom-3076721"
+  },
+  "3087549": {
+   "project": "The Line Ratchathewi",
+   "price": 6900000,
+   "sqm": 35.6,
+   "walk_m": 418,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-the-line-ratchathewi-1bedroom-3087549"
+  },
+  "3076289": {
+   "project": "Ideo Q Phayathai",
+   "price": 6390000,
+   "sqm": 41.5,
+   "walk_m": 226,
+   "station": "Phaya Thai",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-ideo-q-phayathai-1bedroom-3076289"
+  },
+  "3076725": {
+   "project": "Supalai Elite Phayathai",
+   "price": 5390000,
+   "sqm": 44.0,
+   "walk_m": 619,
+   "station": "Phaya Thai",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-supalai-elite-phayathai-1bedroom-3076725"
+  },
+  "3070484": {
+   "project": "Rhythm Rangnam",
+   "price": 11250000,
+   "sqm": 56.8,
+   "walk_m": 568,
+   "station": "Phaya Thai",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-rhythm-rangnam-2bedroom-3070484"
+  },
+  "3064428": {
+   "project": "Phayathai Plaza",
+   "price": 6500000,
+   "sqm": 65.84,
+   "walk_m": 536,
+   "station": "Phaya Thai",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-phayathai-plaza-1bedroom-3064428"
+  },
+  "3036496": {
+   "project": "The Address Phayathai",
+   "price": 7200000,
+   "sqm": 52.0,
+   "walk_m": 577,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-the-address-phayathai-1bedroom-3036496"
+  },
+  "3036499": {
+   "project": "The Address Phayathai",
+   "price": 5290000,
+   "sqm": 38.71,
+   "walk_m": 577,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-the-address-phayathai-1bedroom-3036499"
+  },
+  "3041005": {
+   "project": "Wish Signature Midtown Siam",
+   "price": 5090000,
+   "sqm": 36.21,
+   "walk_m": 654,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-wish-signature-midtown-siam-1bedroom-3041005"
+  },
+  "3011157": {
+   "project": "Wish Signature Midtown Siam",
+   "price": 7400000,
+   "sqm": 45.75,
+   "walk_m": 654,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-wish-signature-midtown-siam-2bedroom-3011157"
+  },
+  "3017495": {
+   "project": "Villa Rachatewi",
+   "price": 5200000,
+   "sqm": 41.0,
+   "walk_m": 926,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-villa-rachatewi-studio-3017495"
+  },
+  "3026435": {
+   "project": "Wish Signature Midtown Siam",
+   "price": 4990000,
+   "sqm": 34.0,
+   "walk_m": 654,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-wish-signature-midtown-siam-1bedroom-3026435"
+  },
+  "2982609": {
+   "project": "Maestro 14 Siam Ratchathewi",
+   "price": 9999000,
+   "sqm": 60.5,
+   "walk_m": 730,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-maestro-14-siam-ratchathewi-2bedroom-2982609"
+  },
+  "2963757": {
+   "project": "Ideo Q Phayathai",
+   "price": 9250000,
+   "sqm": 62.0,
+   "walk_m": 226,
+   "station": "Phaya Thai",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-ideo-q-phayathai-2bedroom-2963757"
+  },
+  "2994925": {
+   "project": "Ideo Q Phayathai",
+   "price": 6990000,
+   "sqm": 50.0,
+   "walk_m": 226,
+   "station": "Phaya Thai",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-ideo-q-phayathai-1bedroom-2994925"
+  },
+  "3003636": {
+   "project": "The Rajdamri",
+   "price": 5200000,
+   "sqm": 112.0,
+   "walk_m": 909,
+   "station": "Chit Lom",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-the-rajdamri-2bedroom-3003636"
+  },
+  "2949108": {
+   "project": "Villa Rachatewi",
+   "price": 13500000,
+   "sqm": 84.0,
+   "walk_m": 926,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-villa-rachatewi-2bedroom-2949108"
+  },
+  "2940026": {
+   "project": "Wish Signature Midtown Siam",
+   "price": 5499000,
+   "sqm": 31.26,
+   "walk_m": 654,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-wish-signature-midtown-siam-1bedroom-2940026"
+  },
+  "2924627": {
+   "project": "Magnolias Ratchadamri Boulevard",
+   "price": 15450000,
+   "sqm": 80.0,
+   "walk_m": 445,
+   "station": "Chit Lom",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-magnolias-ratchadamri-boulevard-2bedroom-2924627"
+  },
+  "2939245": {
+   "project": "Pyne by Sansiri",
+   "price": 14990000,
+   "sqm": 67.8,
+   "walk_m": 1144,
+   "station": "Phloen Chit",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-pyne-by-sansiri-2bedroom-2939245"
+  },
+  "2924410": {
+   "project": "Baan Klang Krung Siam Pathumwan",
+   "price": 7800000,
+   "sqm": 67.0,
+   "walk_m": 283,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-baan-klang-krung-siam-pathumwan-2bedroom-2924410"
+  },
+  "2874068": {
+   "project": "Ideo Q Siam Ratchathewi",
+   "price": 5390000,
+   "sqm": 30.0,
+   "walk_m": 430,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-ideo-q-siam-ratchathewi-1bedroom-2874068"
+  },
+  "2866120": {
+   "project": "Baan Klang Krung Siam Pathumwan",
+   "price": 10490000,
+   "sqm": 84.34,
+   "walk_m": 283,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-baan-klang-krung-siam-pathumwan-2bedroom-2866120"
+  },
+  "2852895": {
+   "project": "The Line Ratchathewi",
+   "price": 7190000,
+   "sqm": 35.41,
+   "walk_m": 418,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-the-line-ratchathewi-1bedroom-2852895"
+  },
+  "2763822": {
+   "project": "Pyne by Sansiri",
+   "price": 15690000,
+   "sqm": 67.77,
+   "walk_m": 1144,
+   "station": "Phloen Chit",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-pyne-by-sansiri-2bedroom-2763822"
+  },
+  "2745754": {
+   "project": "Baan Klang Krung Siam Pathumwan",
+   "price": 6390000,
+   "sqm": 56.0,
+   "walk_m": 283,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-baan-klang-krung-siam-pathumwan-1bedroom-2745754"
+  },
+  "2715759": {
+   "project": "Wish Signature Midtown Siam",
+   "price": 4450000,
+   "sqm": 27.16,
+   "walk_m": 654,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-wish-signature-midtown-siam-1bedroom-2715759"
+  },
+  "2704918": {
+   "project": "The Line Ratchathewi",
+   "price": 17899900,
+   "sqm": 80.31,
+   "walk_m": 418,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-the-line-ratchathewi-2bedroom-2704918"
+  },
+  "2704948": {
+   "project": "The Rajdamri",
+   "price": 6000000,
+   "sqm": 112.0,
+   "walk_m": 909,
+   "station": "Chit Lom",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-the-rajdamri-2bedroom-2704948"
+  },
+  "2704910": {
+   "project": "Ideo Q Siam Ratchathewi",
+   "price": 5290000,
+   "sqm": 30.0,
+   "walk_m": 430,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-ideo-q-siam-ratchathewi-1bedroom-2704910"
+  },
+  "2576532": {
+   "project": "Baan Klang Krung Siam Pathumwan",
+   "price": 8290000,
+   "sqm": 67.0,
+   "walk_m": 283,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-baan-klang-krung-siam-pathumwan-2bedroom-2576532"
+  },
+  "2363887": {
+   "project": "Lette Ize Ratchatewi",
+   "price": 5450000,
+   "sqm": 41.1,
+   "walk_m": 383,
+   "station": "Ratchathewi",
+   "source": "livinginsider",
+   "url": "https://www.livinginsider.com/detail/condo-for-sale-condo-lette-ize-ratchatewi-1bedroom-2363887"
+  },
+  "dp-a7137197741e": {
+   "project": "Noble Ploenchit",
+   "price": 9867000,
+   "sqm": 47.18,
+   "walk_m": 38,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-noble-ploenchit-lumphini-bangkok_6481ff5205ec-cc9f-6d92-e482-14271089"
+  },
+  "dp-0c65caa6fd4f": {
+   "project": "Life One Wireless",
+   "price": 4240000,
+   "sqm": 28.13,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/condo-for-sale-in-life-one-wireless-lumphini-bangkok_5665d2a63a96-1e5f-2282-9e40-bb828f89"
+  },
+  "dp-40a484941f6d": {
+   "project": "Prive by Sansiri",
+   "price": 12000000,
+   "sqm": 54.0,
+   "walk_m": 1144,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/condo-for-sale-in-prive-by-sansiri-lumphini-bangkok_aad360fde4f4-eaa1-6cd2-bb6d-11536089"
+  },
+  "dp-e37ebbbfc14c": {
+   "project": "185 Rajadamri",
+   "price": 150000000,
+   "sqm": 197.1,
+   "walk_m": 1270,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-185-rajadamri-lumphini-bangkok_37a391abb578-8950-c672-8c0a-93c97f89"
+  },
+  "dp-b5461ae871ba": {
+   "project": "The Address Chidlom",
+   "price": 8500000,
+   "sqm": 56.33,
+   "walk_m": 583,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-address-chidlom-lumphini-bangkok_9de2476ab13d-165f-b982-4c55-5c97a089"
+  },
+  "dp-daa98b8c21a4": {
+   "project": "Life One Wireless",
+   "price": 6840000,
+   "sqm": 46.0,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-life-one-wireless-lumphini-bangkok_66a708353c0e-08f1-fd82-732f-3bb4a089"
+  },
+  "dp-c2ab0dd46697": {
+   "project": "Life One Wireless",
+   "price": 6400000,
+   "sqm": 46.0,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-life-one-wireless-lumphini-bangkok_f505d1394b91-ff7f-7b92-4ee5-bb52d089"
+  },
+  "dp-f26861c4925a": {
+   "project": "Klass Condo Langsuan",
+   "price": 8599999,
+   "sqm": 46.0,
+   "walk_m": 339,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-klass-condo-langsuan-lumphini-bangkok_ac9d54438db2-4f11-01f2-3939-a3667f89"
+  },
+  "dp-1e40c21ea2f7": {
+   "project": "28 Chidlom",
+   "price": 11360000,
+   "sqm": 46.0,
+   "walk_m": 315,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-28-chidlom-lumphini-bangkok_b75536dc0522-6dc1-09b2-7e95-4cc77f89"
+  },
+  "dp-e597b9bf98e8": {
+   "project": "Life One Wireless",
+   "price": 6808000,
+   "sqm": 35.23,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-life-one-wireless-lumphini-bangkok_b021f50709f6-2c9e-1582-915a-c5f4a089"
+  },
+  "dp-ef792d711c99": {
+   "project": "Hansar Rajdamri",
+   "price": 15500000,
+   "sqm": 137.0,
+   "walk_m": 836,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-hansar-rajdamri-lumphini-bangkok_5bee61a587dc-33d0-8ce2-388d-9f567f89"
+  },
+  "dp-b0390f69cb91": {
+   "project": "The Address Chidlom",
+   "price": 9300000,
+   "sqm": 58.0,
+   "walk_m": 583,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-address-chidlom-lumphini-bangkok_59ee7711d910-ae60-8f62-d207-81867f89"
+  },
+  "dp-424fc12a6aff": {
+   "project": "Life One Wireless",
+   "price": 5500000,
+   "sqm": 46.0,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-life-one-wireless-lumphini-bangkok_1bb74f641a48-19c1-bcc2-14b4-2cc77f89"
+  },
+  "dp-261873a3a350": {
+   "project": "Q Langsuan",
+   "price": 60300000,
+   "sqm": 159.29,
+   "walk_m": 602,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-q-langsuan-lumphini-bangkok_3d87f8a0e367-a8d0-3f02-5bef-a8359089"
+  },
+  "dp-cc9fcd313272": {
+   "project": "185 Rajadamri",
+   "price": 54330000,
+   "sqm": 126.0,
+   "walk_m": 1270,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-185-rajadamri-lumphini-bangkok_a253ca29e7e0-3eaf-6962-211e-7f567f89"
+  },
+  "dp-a5a752dba41b": {
+   "project": "CRC Tower All Seasons Mansion",
+   "price": 25000000,
+   "sqm": 86.5,
+   "walk_m": 640,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-crc-tower-all-seasons-mansion-lumphini-bangkok_12cf3f81923f-b2ae-7b22-91be-2e267f89"
+  },
+  "dp-9b88a3e21ffd": {
+   "project": "Baan Siri Ruedee",
+   "price": 16000000,
+   "sqm": 86.0,
+   "walk_m": 661,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-baan-siri-ruedee-lumphini-bangkok_53bd28284289-f8e1-0482-761d-c0567f89"
+  },
+  "dp-5e16e9c2ead3": {
+   "project": "The Embassy Wireless",
+   "price": 11730000,
+   "sqm": 46.0,
+   "walk_m": 466,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-embassy-wireless-lumphini-bangkok_6ece7896bfec-96d1-3092-2228-0d987f89"
+  },
+  "dp-5f38cea01aad": {
+   "project": "The Room Rama 4",
+   "price": 6990000,
+   "sqm": 46.0,
+   "walk_m": 1978,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-room-rama-4-rong-mueang-bangkok_229b547a3b7d-db8e-3c72-9a0e-3cc77f89"
+  },
+  "dp-387a29541878": {
+   "project": "28 Chidlom",
+   "price": 17500000,
+   "sqm": 46.0,
+   "walk_m": 315,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-28-chidlom-lumphini-bangkok_5d1b006ecec1-0e81-a482-f2c6-5cc77f89"
+  },
+  "dp-9b39f24d9528": {
+   "project": "28 Chidlom",
+   "price": 11000000,
+   "sqm": 43.8,
+   "walk_m": 315,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-28-chidlom-lumphini-bangkok_3f0084b044ec-db01-ca22-0e1b-85c87f89"
+  },
+  "dp-ca6a2104c3e8": {
+   "project": "Noble Ploenchit",
+   "price": 10500000,
+   "sqm": 47.0,
+   "walk_m": 38,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-noble-ploenchit-lumphini-bangkok_660c5ed65464-0030-2e72-cbda-0ee87f89"
+  },
+  "dp-41bd99b8f1c4": {
+   "project": "185 Rajadamri",
+   "price": 55000000,
+   "sqm": 143.47,
+   "walk_m": 1270,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-185-rajadamri-lumphini-bangkok_786afe74bc75-a421-5742-badc-6ad87f89"
+  },
+  "dp-1628afd09812": {
+   "project": "Magnolias Ratchadamri Boulevard",
+   "price": 12000000,
+   "sqm": 46.0,
+   "walk_m": 445,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-magnolias-ratchadamri-boulevard-lumphini-bangkok_b2381a3e7acf-3b1f-fe92-ff61-47c97f89"
+  },
+  "dp-8beedc7c7c72": {
+   "project": "The Rajdamri",
+   "price": 9500000,
+   "sqm": 120.0,
+   "walk_m": 749,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-the-rajdamri-pathum-wan-bangkok_200d7ccae2ad-ac21-7a02-ac60-be487f89"
+  },
+  "dp-2d2350172c3a": {
+   "project": "185 Rajadamri",
+   "price": 148000000,
+   "sqm": 386.56,
+   "walk_m": 1270,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-185-rajadamri-lumphini-bangkok_643d1b6a39ac-a8df-1572-8d63-10d97f89"
+  },
+  "dp-5cf150b316cf": {
+   "project": "28 Chidlom",
+   "price": 12500000,
+   "sqm": 34.5,
+   "walk_m": 315,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/condo-for-sale-in-28-chidlom-lumphini-bangkok_66b610b99e48-726f-cfc2-92ff-0e487f89"
+  },
+  "dp-fdcdf07f1162": {
+   "project": "98 Wireless",
+   "price": 82000000,
+   "sqm": 132.59,
+   "walk_m": 293,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-98-wireless-lumphini-bangkok_11d80f2a8961-7b40-2072-0fe4-56787f89"
+  },
+  "dp-d3638268a307": {
+   "project": "28 Chidlom",
+   "price": 11000000,
+   "sqm": 46.0,
+   "walk_m": 315,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-28-chidlom-lumphini-bangkok_0115a6a3daed-af5e-3c82-2afb-bd097f89"
+  },
+  "dp-445e81157c7b": {
+   "project": "Sindhorn Tonson",
+   "price": 41000000,
+   "sqm": 106.0,
+   "walk_m": 1175,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-sindhorn-tonson-lumphini-bangkok_5c08810f37cf-c7df-beb2-c081-f6c7b089"
+  },
+  "dp-66d69e91c440": {
+   "project": "The Address Chidlom",
+   "price": 10000000,
+   "sqm": 57.0,
+   "walk_m": 583,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-address-chidlom-lumphini-bangkok_dfffd24d7cb3-366e-3822-9535-ce487f89"
+  },
+  "dp-81ae5445b463": {
+   "project": "All Seasons Mansion 2-bedroom condo",
+   "price": 25000000,
+   "sqm": 136.0,
+   "walk_m": 571,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-lumphini-bangkok_9196ea7e9ec4-86ae-8792-b007-cb887f89"
+  },
+  "dp-1d369e7a96ba": {
+   "project": "185 Rajadamri",
+   "price": 59000000,
+   "sqm": 162.0,
+   "walk_m": 1270,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-185-rajadamri-lumphini-bangkok_85acb1e6e9d8-5741-a622-8e73-860b8f89"
+  },
+  "dp-8b52603ebb1c": {
+   "project": "Tonson One Residence",
+   "price": 42000000,
+   "sqm": 117.5,
+   "walk_m": 280,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/condo-for-sale-in-tonson-one-residence-lumphini-bangkok_e8f4d0de9382-cfe0-2f22-8a95-496a8f89"
+  },
+  "dp-e86aab0ea477": {
+   "project": "SCOPE Langsuan",
+   "price": 49000000,
+   "sqm": 46.0,
+   "walk_m": 179,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-scope-langsuan-lumphini-bangkok_7b8d3f834ec5-464e-2582-3348-036a8f89"
+  },
+  "dp-b5f5115b0d67": {
+   "project": "185 Rajadamri",
+   "price": 46000000,
+   "sqm": 86.5,
+   "walk_m": 1270,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-185-rajadamri-lumphini-bangkok_2959f75e7179-8e4f-9432-3e1c-60cb8f89"
+  },
+  "dp-b82b63a11178": {
+   "project": "185 Rajadamri",
+   "price": 61900000,
+   "sqm": 161.0,
+   "walk_m": 1270,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-185-rajadamri-lumphini-bangkok_018d6dab83d5-7411-1e52-4a8f-e6197f89"
+  },
+  "dp-6557c0461450": {
+   "project": "SCOPE Langsuan",
+   "price": 52000000,
+   "sqm": 46.0,
+   "walk_m": 179,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-scope-langsuan-lumphini-bangkok_f2a73c57f43d-546f-4042-3217-646a8f89"
+  },
+  "dp-6f8b901bb0c6": {
+   "project": "SCOPE Langsuan",
+   "price": 53000000,
+   "sqm": 46.0,
+   "walk_m": 179,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-scope-langsuan-lumphini-bangkok_06d6f44de334-f97e-5f52-5b4a-f56a8f89"
+  },
+  "dp-d7f80c8ab96e": {
+   "project": "Cooper Siam",
+   "price": 8500000,
+   "sqm": 51.5,
+   "walk_m": 850,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-cooper-siam-rong-mueang-bangkok_1004d800de84-c21e-9f62-dc46-4edb8f89"
+  },
+  "dp-8e1ce846524c": {
+   "project": "SCOPE Langsuan",
+   "price": 128000000,
+   "sqm": 155.0,
+   "walk_m": 179,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-scope-langsuan-lumphini-bangkok_dae4e84bc9f6-ece1-3362-2a4b-162a8f89"
+  },
+  "dp-5c17f6a433f1": {
+   "project": "Ploenchit Terrace",
+   "price": 18000000,
+   "sqm": 230.0,
+   "walk_m": 188,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-ploenchit-terrace-lumphini-bangkok_edbcf9a47a0e-b4e1-a662-0121-61738f89"
+  },
+  "dp-95895d63116d": {
+   "project": "Noble Ploenchit",
+   "price": 23500000,
+   "sqm": 77.0,
+   "walk_m": 38,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-noble-ploenchit-lumphini-bangkok_f545b7dc83ed-6a51-e732-14b7-59bb8f89"
+  },
+  "dp-a7b979794a20": {
+   "project": "TRIPLE Y RESIDENCE",
+   "price": 4390000,
+   "sqm": 46.0,
+   "walk_m": 1640,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-triple-y-residence-wang-mai-bangkok_24728aceee5e-f9ff-88c2-9b71-bd097f89"
+  },
+  "dp-af148349f17e": {
+   "project": "FOR SELL Condo All Seasons Mansion BTS-Phloen Chit CX-186096",
+   "price": 27000000,
+   "sqm": 197.1,
+   "walk_m": 854,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-lumphini-bangkok_321dbdded1e1-39a1-c822-8f90-ad097f89"
+  },
+  "dp-66f21a953d35": {
+   "project": "CRC Tower All Seasons Mansion",
+   "price": 39688345,
+   "sqm": 178.14,
+   "walk_m": 640,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-crc-tower-all-seasons-mansion-lumphini-bangkok_a6dbf7447585-b9ee-2552-0e5a-f4d97f89"
+  },
+  "dp-8a39cb76c87f": {
+   "project": "CRC Tower All Seasons Mansion",
+   "price": 31193581,
+   "sqm": 136.56,
+   "walk_m": 640,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-crc-tower-all-seasons-mansion-lumphini-bangkok_bfdfa359df06-4080-3b22-1236-332a8f89"
+  },
+  "dp-52ca9134c704": {
+   "project": "SCOPE Langsuan",
+   "price": 40685000,
+   "sqm": 84.09,
+   "walk_m": 179,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-scope-langsuan-lumphini-bangkok_1d65bb8b8c9c-85af-3a62-eadb-446b8f89"
+  },
+  "dp-01354fac0d6d": {
+   "project": "MUNIQ Langsuan",
+   "price": 22550000,
+   "sqm": 56.0,
+   "walk_m": 1117,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-muniq-langsuan-lumphini-bangkok_e057c7dc9cac-a16e-3bb2-c7f6-5b2c8f89"
+  },
+  "dp-04e981651994": {
+   "project": "Chidlom Place",
+   "price": 29400000,
+   "sqm": null,
+   "walk_m": 471,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/4-bedroom-condo-for-sale-in-chidlom-place-lumphini-bangkok_8a326f00ea44-7c70-93c2-5e61-99dd8f89"
+  },
+  "dp-7a21956ffef0": {
+   "project": "Life One Wireless",
+   "price": 4900000,
+   "sqm": 28.1,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/condo-for-sale-in-life-one-wireless-lumphini-bangkok_f4d2e7520f39-e8b0-5532-2886-bc1b7089"
+  },
+  "dp-16f05b6d81be": {
+   "project": "The Park Chidlom",
+   "price": 72000000,
+   "sqm": 310.64,
+   "walk_m": 440,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/4-bedroom-condo-for-sale-in-the-park-chidlom-lumphini-bangkok_4a528c4f530b-3b01-4532-b090-3dad8f89"
+  },
+  "dp-afdbbcf04ed8": {
+   "project": "MUNIQ Langsuan",
+   "price": 31000000,
+   "sqm": 86.5,
+   "walk_m": 1117,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-muniq-langsuan-lumphini-bangkok_a066f46c7c36-d400-1582-f521-26b41089"
+  },
+  "dp-62e467cf65ee": {
+   "project": "Oriental Residence",
+   "price": 45217000,
+   "sqm": 197.1,
+   "walk_m": 700,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-oriental-residence-lumphini-bangkok_1c63f3092271-fd4f-e502-2ff2-caed8f89"
+  },
+  "dp-93aafbb12f53": {
+   "project": "The Address Chidlom",
+   "price": 7900000,
+   "sqm": 56.0,
+   "walk_m": 583,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-address-chidlom-lumphini-bangkok_6c9a9c92d809-5c70-8272-2d71-74021089"
+  },
+  "dp-18d06cb230d2": {
+   "project": "Lumpini Park North",
+   "price": 45000000,
+   "sqm": 86.5,
+   "walk_m": 1024,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-lumpini-park-north-lumphini-bangkok_4a457f94a717-4baf-8d46-c6dc-7f3c975c"
+  },
+  "dp-874c0650aa6f": {
+   "project": "Baan Siri Ruedee",
+   "price": 18000000,
+   "sqm": 197.1,
+   "walk_m": 661,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-baan-siri-ruedee-lumphini-bangkok_9c847a9276a6-aade-c272-f0a5-57781089"
+  },
+  "dp-f042a2d95dfc": {
+   "project": "Life One Wireless",
+   "price": 6250000,
+   "sqm": 46.0,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-life-one-wireless-lumphini-bangkok_f5f13aa2a413-b9b1-de72-bde6-3f6f0089"
+  },
+  "dp-b2303105e9ec": {
+   "project": "Life One Wireless",
+   "price": 6500000,
+   "sqm": 35.23,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-life-one-wireless-lumphini-bangkok_cd3856338887-d96f-3682-0128-7b71c089"
+  },
+  "dp-f7cb46c84cbb": {
+   "project": "The Address Chidlom",
+   "price": 5500000,
+   "sqm": 38.78,
+   "walk_m": 583,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-address-chidlom-lumphini-bangkok_16472916ddce-b871-0342-c375-d5ad8f89"
+  },
+  "dp-537cbe28aad0": {
+   "project": "The Embassy Wireless",
+   "price": 11900000,
+   "sqm": 46.0,
+   "walk_m": 466,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-embassy-wireless-lumphini-bangkok_97e741c21a7d-2f6e-3102-00af-b1cb4089"
+  },
+  "dp-527c61a0bbb7": {
+   "project": "Life One Wireless",
+   "price": 6300000,
+   "sqm": 46.0,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-life-one-wireless-lumphini-bangkok_d40a3403eeed-8a50-a892-c83d-3c04a089"
+  },
+  "dp-e16ec9912c9a": {
+   "project": "Baan Rajprasong",
+   "price": 6000000,
+   "sqm": 46.0,
+   "walk_m": 1045,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-baan-rajprasong-lumphini-bangkok_9ae2307e947e-eb7f-2212-486c-fdfd3089"
+  },
+  "dp-2f48aade931c": {
+   "project": "Tonson One Residence",
+   "price": 80000000,
+   "sqm": 175.01,
+   "walk_m": 280,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-tonson-one-residence-lumphini-bangkok_c0f65072f41e-3681-a982-6c3c-975c8f89"
+  },
+  "dp-dde88cacd34d": {
+   "project": "The Embassy Wireless",
+   "price": 22500000,
+   "sqm": 86.5,
+   "walk_m": 466,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-the-embassy-wireless-lumphini-bangkok_358613b7800d-5751-6972-501f-e9fb8f89"
+  },
+  "dp-e993fe3bad45": {
+   "project": "MUNIQ Langsuan",
+   "price": 149000000,
+   "sqm": 197.1,
+   "walk_m": 1117,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-muniq-langsuan-lumphini-bangkok_904e25729a04-ef80-b482-4772-1a5d8f89"
+  },
+  "dp-16179e6d12f4": {
+   "project": "The Address Chidlom",
+   "price": 7200000,
+   "sqm": 41.17,
+   "walk_m": 583,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/condo-for-sale-in-the-address-chidlom-lumphini-bangkok_f6f1f38dec86-b8e1-fe12-97f8-3224a189"
+  },
+  "dp-3199dbee5787": {
+   "project": "185 Rajadamri",
+   "price": 40000000,
+   "sqm": 118.0,
+   "walk_m": 1270,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-185-rajadamri-lumphini-bangkok_208f9937fc57-156e-64c2-d16a-af459089"
+  },
+  "dp-e6cca6031aec": {
+   "project": "Baan Rajprasong",
+   "price": 5650000,
+   "sqm": 87.0,
+   "walk_m": 1045,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-baan-rajprasong-lumphini-bangkok_bf180cfdde07-3690-94e2-7ee8-85b33089"
+  },
+  "dp-7d1c75f74fe9": {
+   "project": "Life One Wireless",
+   "price": 5200000,
+   "sqm": 28.1,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/condo-for-sale-in-life-one-wireless-lumphini-bangkok_df61076feaab-5fff-8462-f968-8e169f89"
+  },
+  "dp-0f312d66afea": {
+   "project": "Noble Ploenchit",
+   "price": 14900000,
+   "sqm": 57.0,
+   "walk_m": 38,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-noble-ploenchit-lumphini-bangkok_d1de56b41ec6-2e90-6582-a667-745d8f89"
+  },
+  "dp-cf46a2af5fa5": {
+   "project": "Urbana Langsuan",
+   "price": 4290000,
+   "sqm": 85.0,
+   "walk_m": 566,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-urbana-langsuan-lumphini-bangkok_5eac7fc301c1-813f-0292-1574-9ae98f89"
+  },
+  "dp-f4679e1fe5dc": {
+   "project": "The Rajdamri",
+   "price": 14200000,
+   "sqm": null,
+   "walk_m": 749,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/4-bedroom-condo-for-sale-in-the-rajdamri-pathum-wan-bangkok_35ceb8d9ade1-547f-15e2-f09a-61ac3089"
+  },
+  "dp-2c33aa8d9c14": {
+   "project": "Hansar Rajdamri",
+   "price": 14500000,
+   "sqm": 86.5,
+   "walk_m": 836,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-hansar-rajdamri-lumphini-bangkok_f57f921076b7-22ce-c262-8b33-6359c089"
+  },
+  "dp-7e9625887a05": {
+   "project": "28 Chidlom",
+   "price": 18500000,
+   "sqm": 46.0,
+   "walk_m": 315,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-28-chidlom-lumphini-bangkok_6e39ed57204e-707f-1652-c60f-4288a189"
+  },
+  "dp-92bb10c6d4ff": {
+   "project": "MUNIQ Langsuan",
+   "price": 33800000,
+   "sqm": 86.5,
+   "walk_m": 1117,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-muniq-langsuan-lumphini-bangkok_e8913cae05c1-433f-a022-5d42-558e8f89"
+  },
+  "dp-e556cb58e826": {
+   "project": "Life One Wireless",
+   "price": 7500000,
+   "sqm": 46.0,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-life-one-wireless-lumphini-bangkok_8dc8ccc7f08c-3e51-8572-b5e5-95a61089"
+  },
+  "dp-9b585695617b": {
+   "project": "Life One Wireless",
+   "price": 6900000,
+   "sqm": 35.0,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-life-one-wireless-lumphini-bangkok_9630b77a44b3-3d6f-0332-e1e2-a3772089"
+  },
+  "dp-a31ddbd5a739": {
+   "project": "Ploenchit Terrace",
+   "price": 66000000,
+   "sqm": 197.1,
+   "walk_m": 188,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-ploenchit-terrace-lumphini-bangkok_a39f24b53e47-2fde-6792-abbb-9e6b8f89"
+  },
+  "dp-32f064d8ee42": {
+   "project": "Noble Ploenchit",
+   "price": 16000000,
+   "sqm": 46.0,
+   "walk_m": 38,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-noble-ploenchit-lumphini-bangkok_e65196fe5c15-c98f-0372-5c0b-dcad8f89"
+  },
+  "dp-7beacc040563": {
+   "project": "Magnolias Ratchadamri Boulevard",
+   "price": 11500000,
+   "sqm": 86.5,
+   "walk_m": 445,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-magnolias-ratchadamri-boulevard-lumphini-bangkok_3614564460f3-a7d1-1192-6252-0ed48f89"
+  },
+  "dp-6db84d95d6f5": {
+   "project": "Noble Ploenchit",
+   "price": 16800000,
+   "sqm": 56.0,
+   "walk_m": 38,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-noble-ploenchit-lumphini-bangkok_2b40a9f3477f-eb3e-c772-aa95-fe4ec089"
+  },
+  "dp-d6d3dbaded35": {
+   "project": "MUNIQ Langsuan",
+   "price": 55000000,
+   "sqm": 86.5,
+   "walk_m": 1117,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-muniq-langsuan-lumphini-bangkok_2d1292107725-8a8f-bb22-7cf3-7824a189"
+  },
+  "dp-14136e77fb0d": {
+   "project": "Life One Wireless",
+   "price": 5190000,
+   "sqm": 46.0,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-life-one-wireless-lumphini-bangkok_56e92bb61ee5-8cef-6f72-9d54-17e89f89"
+  },
+  "dp-5cb95c5fc859": {
+   "project": "Sindhorn Residence",
+   "price": 32000000,
+   "sqm": 86.5,
+   "walk_m": 688,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-sindhorn-residence-lumphini-bangkok_b0057e42aab9-19f0-d862-1507-02b69f89"
+  },
+  "dp-50de34456268": {
+   "project": "Langsuan Ville",
+   "price": 26900000,
+   "sqm": 160.0,
+   "walk_m": 859,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-langsuan-ville-lumphini-bangkok_a88a191e01e9-cecf-2792-006f-c396f089"
+  },
+  "dp-315763c91dba": {
+   "project": "The Seed Memories Siam",
+   "price": 9100000,
+   "sqm": 86.5,
+   "walk_m": 265,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-the-seed-memories-siam-wang-mai-bangkok_2efcfafcccf0-ea61-aa22-24ad-7a664089"
+  },
+  "dp-9b111230f6a6": {
+   "project": "Life One Wireless",
+   "price": 4200000,
+   "sqm": 28.0,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/condo-for-sale-in-life-one-wireless-lumphini-bangkok_c45466800a79-bfa0-5872-b15d-909e8f89"
+  },
+  "dp-bd724186f73d": {
+   "project": "The Room Rama 4",
+   "price": 7000000,
+   "sqm": 46.0,
+   "walk_m": 1978,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-room-rama-4-rong-mueang-bangkok_5944f63d816d-6ed1-dc12-c87f-249da189"
+  },
+  "dp-22fa11b91eaf": {
+   "project": "Chamchuri Square Residence",
+   "price": 5700000,
+   "sqm": 61.0,
+   "walk_m": 1530,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-chamchuri-square-residence-pathum-wan-bangkok_95e279fdf3e4-d631-db62-d9c0-27fd2089"
+  },
+  "dp-faf2b04b255b": {
+   "project": "The Embassy Wireless",
+   "price": 10280000,
+   "sqm": 43.0,
+   "walk_m": 466,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-embassy-wireless-lumphini-bangkok_094818bf715d-720e-3f62-8902-f8818f89"
+  },
+  "dp-f7e491ac0105": {
+   "project": "Life One Wireless",
+   "price": 5090000,
+   "sqm": 28.1,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/condo-for-sale-in-life-one-wireless-lumphini-bangkok_638468fad03a-ab0f-4946-af8b-9fa797fb"
+  },
+  "dp-7f9faddab78c": {
+   "project": "Magnolias Ratchadamri Boulevard",
+   "price": 10000000,
+   "sqm": 46.0,
+   "walk_m": 445,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-magnolias-ratchadamri-boulevard-lumphini-bangkok_6d7627548197-8afe-c872-d53d-70987089"
+  },
+  "dp-8de346e69db5": {
+   "project": "Baan Sindhorn",
+   "price": 31500000,
+   "sqm": 126.0,
+   "walk_m": 658,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-baan-sindhorn-lumphini-bangkok_9591a44cbbbc-6e81-8e92-5920-380b8f89"
+  },
+  "dp-58ca90508094": {
+   "project": "28 Chidlom",
+   "price": 17000000,
+   "sqm": 46.0,
+   "walk_m": 315,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-28-chidlom-lumphini-bangkok_d936369f1e4a-e0ff-68b2-79db-7abc7089"
+  },
+  "dp-2c45f1510b9a": {
+   "project": "Noble Ploenchit",
+   "price": 16800000,
+   "sqm": 94.0,
+   "walk_m": 38,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-noble-ploenchit-lumphini-bangkok_1a5da3c811cd-45af-1b52-570a-80488f89"
+  },
+  "dp-5a2ebb0f5f37": {
+   "project": "Na Vara Residence",
+   "price": 11500000,
+   "sqm": 46.0,
+   "walk_m": 349,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-na-vara-residence-lumphini-bangkok_a7e7c4c845b1-3041-aad2-a565-1e036089"
+  },
+  "dp-d335e1003654": {
+   "project": "Life One Wireless",
+   "price": 5900000,
+   "sqm": 46.0,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-life-one-wireless-lumphini-bangkok_f2fa43343b48-57ff-2f92-0474-71767f89"
+  },
+  "dp-3ad90ac41747": {
+   "project": "The Residences at Sindhorn Kempinski Hotel Bangkok",
+   "price": 34000000,
+   "sqm": 140.0,
+   "walk_m": 1013,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-the-residences-at-sindhorn-kempinski-hotel-bangkok-lumphini-bangkok_dc4f9e13ee20-ebee-7482-a9a2-4faf8f89"
+  },
+  "dp-c021fc500bf4": {
+   "project": "Sindhorn Tonson",
+   "price": 21900000,
+   "sqm": 46.0,
+   "walk_m": 1175,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-sindhorn-tonson-lumphini-bangkok_acd81bf4d5c8-a531-7862-66aa-07f08089"
+  },
+  "dp-c54c2033ff58": {
+   "project": "Urbana Langsuan",
+   "price": 4200000,
+   "sqm": 46.0,
+   "walk_m": 566,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-urbana-langsuan-lumphini-bangkok_be385d143ffb-3f20-8632-8f2f-e1059089"
+  },
+  "dp-9ef86f41b1f4": {
+   "project": "The Residences at Sindhorn Kempinski Hotel Bangkok",
+   "price": 49000000,
+   "sqm": 151.0,
+   "walk_m": 1013,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-the-residences-at-sindhorn-kempinski-hotel-bangkok-lumphini-bangkok_103cefa79543-ae4e-6e92-8d21-428ca089"
+  },
+  "dp-5d6f376c99b6": {
+   "project": "MUNIQ Langsuan",
+   "price": 125000000,
+   "sqm": 197.1,
+   "walk_m": 1117,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-muniq-langsuan-lumphini-bangkok_ff401e0c97b5-57d0-2a75-fcff-16126114"
+  },
+  "dp-a45d6c035c54": {
+   "project": "Klass Sarasin-Rajdamri",
+   "price": 18900000,
+   "sqm": 86.5,
+   "walk_m": 1349,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-klass-sarasin-rajdamri-lumphini-bangkok_ba259c16ec3e-0a6f-8d42-37bd-419d3089"
+  },
+  "dp-19328caaacee": {
+   "project": "Sindhorn Residence",
+   "price": 18000000,
+   "sqm": 46.0,
+   "walk_m": 688,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-sindhorn-residence-lumphini-bangkok_a9ee80487b0d-61fe-0882-714f-eef8b089"
+  },
+  "dp-2f8f7469f0bb": {
+   "project": "Maru Chula",
+   "price": 5550000,
+   "sqm": 46.0,
+   "walk_m": 2040,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-maru-chula-rong-mueang-bangkok_72591df8e388-21bf-dd82-7a07-7c05b089"
+  },
+  "dp-2a86f7a3cf9e": {
+   "project": "MUNIQ Langsuan",
+   "price": 23500000,
+   "sqm": 46.0,
+   "walk_m": 1117,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-muniq-langsuan-lumphini-bangkok_7a78a77dfb08-ffa0-d462-9988-b8fad089"
+  },
+  "dp-20b1b800c9aa": {
+   "project": "Magnolias Ratchadamri Boulevard",
+   "price": 9990000,
+   "sqm": 46.0,
+   "walk_m": 445,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-magnolias-ratchadamri-boulevard-lumphini-bangkok_6b7e77e87d95-62fe-bdb2-23b0-7f456089"
+  },
+  "dp-0378bd1178a2": {
+   "project": "Hansar Rajdamri",
+   "price": 10000000,
+   "sqm": 112.0,
+   "walk_m": 836,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-hansar-rajdamri-lumphini-bangkok_eb23aaa7daf9-5fb1-6e62-efbe-935a3089"
+  },
+  "dp-1429bff7baa5": {
+   "project": "Lumpini Park North",
+   "price": 300000000,
+   "sqm": 197.1,
+   "walk_m": 1024,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-lumpini-park-north-lumphini-bangkok_544bd08f9223-2e91-0596-a50a-a22ad4be"
+  },
+  "dp-1d8f40320623": {
+   "project": "Langsuan Ville",
+   "price": 32000000,
+   "sqm": 86.5,
+   "walk_m": 859,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-langsuan-ville-lumphini-bangkok_bcf6bd5c7ca2-ac1f-7ce2-ef31-e8e56089"
+  },
+  "dp-0ac38f191973": {
+   "project": "Noble Ploenchit",
+   "price": 9800000,
+   "sqm": 45.0,
+   "walk_m": 38,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-noble-ploenchit-lumphini-bangkok_5a73c2414ff4-846f-a956-d5f1-6fdc8118"
+  },
+  "dp-50dd8eb9c508": {
+   "project": "The Embassy Wireless",
+   "price": 11900000,
+   "sqm": 46.0,
+   "walk_m": 466,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-embassy-wireless-lumphini-bangkok_b34d778ef7a8-1e7e-fe62-e28c-00cd9f89"
+  },
+  "dp-149ec307eaf9": {
+   "project": "Navin Court",
+   "price": 14280000,
+   "sqm": 119.0,
+   "walk_m": 1200,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-navin-court-lumphini-bangkok_d1191b968945-f27f-2d92-e2c7-42b09f89"
+  },
+  "dp-55dc3aa4f743": {
+   "project": "Klass Condo Langsuan",
+   "price": 28000000,
+   "sqm": 197.1,
+   "walk_m": 339,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-klass-condo-langsuan-lumphini-bangkok_fa56f81ec8ad-7f80-bc32-fa3b-365a3089"
+  },
+  "dp-802b16ba26b2": {
+   "project": "The Rajdamri",
+   "price": 3900000,
+   "sqm": 58.0,
+   "walk_m": 749,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-rajdamri-pathum-wan-bangkok_3ad6c3d50456-dd5f-4162-6cf9-53af0089"
+  },
+  "dp-eae167790d5e": {
+   "project": "Magnolias Ratchadamri Boulevard",
+   "price": 17217700,
+   "sqm": 86.5,
+   "walk_m": 445,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-magnolias-ratchadamri-boulevard-lumphini-bangkok_d64a04b5b598-57ef-ba92-2136-3f918f89"
+  },
+  "dp-a799e09f45ca": {
+   "project": "Athenee Residence",
+   "price": 33580000,
+   "sqm": 132.0,
+   "walk_m": 728,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-athenee-residence-lumphini-bangkok_5c1db63745f2-af70-7a62-9ad4-04a88f89"
+  },
+  "dp-a9ed9a96310f": {
+   "project": "President Place",
+   "price": 1900000,
+   "sqm": 48.0,
+   "walk_m": 335,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/condo-for-sale-in-president-place-lumphini-bangkok_b617cfe91e1b-0561-2c72-6fe8-93eb9f89"
+  },
+  "dp-f963d09652c4": {
+   "project": "Baan Rajprasong",
+   "price": 5900000,
+   "sqm": 87.0,
+   "walk_m": 1045,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-baan-rajprasong-lumphini-bangkok_2925cc36314e-b9c1-1886-7513-60d585b5"
+  },
+  "dp-58f32bc3a34d": {
+   "project": "Sindhorn Tonson",
+   "price": 24900000,
+   "sqm": 46.0,
+   "walk_m": 1175,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-sindhorn-tonson-lumphini-bangkok_140ebabafd1e-c6ef-b522-443f-95f08089"
+  },
+  "dp-6f4b6ecc77b5": {
+   "project": "Na Vara Residence",
+   "price": 10000000,
+   "sqm": 46.0,
+   "walk_m": 349,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-na-vara-residence-lumphini-bangkok_d2e6592f47d7-42af-5632-2ba2-367a6089"
+  },
+  "dp-349dd4b6a013": {
+   "project": "Life One Wireless",
+   "price": 4800000,
+   "sqm": 28.1,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/condo-for-sale-in-life-one-wireless-lumphini-bangkok_15143360a9ba-5bd0-ee62-d45a-c066c089"
+  },
+  "dp-dba25fca3064": {
+   "project": "Navin Court",
+   "price": 18000000,
+   "sqm": 150.0,
+   "walk_m": 1200,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-navin-court-lumphini-bangkok_ce1fdf0eaf98-7891-8162-9530-e2b09f89"
+  },
+  "dp-2f4b1fe74bb2": {
+   "project": "Life One Wireless",
+   "price": 7800000,
+   "sqm": 46.0,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-life-one-wireless-lumphini-bangkok_965a80971c3e-83af-9902-3316-c8fe9089"
+  },
+  "dp-f6cba1fa6a28": {
+   "project": "CRC Tower All Seasons Mansion",
+   "price": 12900000,
+   "sqm": 46.0,
+   "walk_m": 640,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-crc-tower-all-seasons-mansion-lumphini-bangkok_8ff0230adbaa-dfb1-7142-db9f-c5505089"
+  },
+  "dp-427359de7dc9": {
+   "project": "Life One Wireless",
+   "price": 5490000,
+   "sqm": 46.0,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-life-one-wireless-lumphini-bangkok_23e1f106bff7-90be-5472-f377-9d99b089"
+  },
+  "dp-daed9e9c9d0d": {
+   "project": "Noble Ploenchit",
+   "price": 19000000,
+   "sqm": 86.5,
+   "walk_m": 38,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-noble-ploenchit-lumphini-bangkok_37c6a998b136-9801-e292-7c5f-ce038f89"
+  },
+  "dp-3a4f4e8ea9cd": {
+   "project": "Cooper Siam",
+   "price": 6990000,
+   "sqm": 41.0,
+   "walk_m": 850,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-cooper-siam-rong-mueang-bangkok_fc7ec7166947-a0df-5c72-b6f3-d283c089"
+  },
+  "dp-6017b59a7f5d": {
+   "project": "CRC Tower All Seasons Mansion",
+   "price": 31000000,
+   "sqm": 178.14,
+   "walk_m": 640,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-crc-tower-all-seasons-mansion-lumphini-bangkok_27df75011aa3-0030-f042-5260-052f8f89"
+  },
+  "dp-221c3fc37c85": {
+   "project": "185 Rajadamri",
+   "price": 39500000,
+   "sqm": 86.5,
+   "walk_m": 1270,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-185-rajadamri-lumphini-bangkok_8e5dd6a003a0-414f-ef22-0cd7-df34a189"
+  },
+  "dp-d2f67c6372d9": {
+   "project": "MUNIQ Langsuan",
+   "price": 23000000,
+   "sqm": 54.0,
+   "walk_m": 1117,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-muniq-langsuan-lumphini-bangkok_008dc582f142-202f-a672-9ea4-f9658f89"
+  },
+  "dp-eb05644b1d63": {
+   "project": "Noble Ploenchit",
+   "price": 11000000,
+   "sqm": 45.0,
+   "walk_m": 38,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-noble-ploenchit-lumphini-bangkok_42fefaa24e2e-6f7e-2092-4798-fced8f89"
+  },
+  "dp-7c567e098d5d": {
+   "project": "Athenee Residence",
+   "price": 120000000,
+   "sqm": 387.0,
+   "walk_m": 728,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/6-bedroom-condo-for-sale-in-athenee-residence-lumphini-bangkok_ce1fb347f0f3-8b8f-d172-97ad-b7da8f89"
+  },
+  "dp-faedd4a03772": {
+   "project": "Tonson One Residence",
+   "price": 48500000,
+   "sqm": 86.5,
+   "walk_m": 280,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-tonson-one-residence-lumphini-bangkok_82466e3756ea-d3ce-53f2-6481-b8359089"
+  },
+  "dp-605db46c8870": {
+   "project": "CRC Tower All Seasons Mansion",
+   "price": 30850000,
+   "sqm": 197.1,
+   "walk_m": 640,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-crc-tower-all-seasons-mansion-lumphini-bangkok_3115a9c04626-75f1-6a72-6d32-a1767f89"
+  },
+  "dp-ccec3d92e459": {
+   "project": "185 Rajadamri",
+   "price": 24000000,
+   "sqm": 77.5,
+   "walk_m": 1270,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-185-rajadamri-lumphini-bangkok_0a63e1fabd46-286f-5b92-3fd7-bde30089"
+  },
+  "dp-c5d4ca113f2e": {
+   "project": "Life One Wireless",
+   "price": 6600000,
+   "sqm": 35.11,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-life-one-wireless-lumphini-bangkok_5ee69a88fe69-c561-c562-6988-d5021089"
+  },
+  "dp-c19bfe1bd5a0": {
+   "project": "Life One Wireless",
+   "price": 5300000,
+   "sqm": 46.0,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-life-one-wireless-lumphini-bangkok_969f94b32c56-ade1-2562-d938-946c8f89"
+  },
+  "dp-c962dc382589": {
+   "project": "CRC Tower All Seasons Mansion",
+   "price": 28000000,
+   "sqm": 197.1,
+   "walk_m": 640,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-crc-tower-all-seasons-mansion-lumphini-bangkok_c807b17642b1-5e7f-4072-f1b6-50bc8f89"
+  },
+  "dp-538ce458fccc": {
+   "project": "Q Langsuan",
+   "price": 21000000,
+   "sqm": 86.5,
+   "walk_m": 602,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-q-langsuan-lumphini-bangkok_ce172d46c4b8-8fcf-a942-43e2-19fe9089"
+  },
+  "dp-daffa758f59b": {
+   "project": "Life One Wireless",
+   "price": 6200000,
+   "sqm": 46.0,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-life-one-wireless-lumphini-bangkok_3d3042820780-af5f-f632-9059-e8eb9089"
+  },
+  "dp-66d160d6e022": {
+   "project": "The Rajdamri",
+   "price": 7700000,
+   "sqm": 86.5,
+   "walk_m": 749,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-the-rajdamri-pathum-wan-bangkok_07f10e598d24-c4ef-0162-4697-304b6089"
+  },
+  "dp-96feb7c4ddd3": {
+   "project": "Klass Condo Langsuan",
+   "price": 9500000,
+   "sqm": 45.0,
+   "walk_m": 339,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-klass-condo-langsuan-lumphini-bangkok_466151a3fc6c-a5cf-e182-ea2e-9567d089"
+  },
+  "dp-69a4709ec1d7": {
+   "project": "TRIPLE Y RESIDENCE",
+   "price": 5500000,
+   "sqm": 34.0,
+   "walk_m": 1640,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-triple-y-residence-wang-mai-bangkok_34b3342a3b4d-f361-4f92-0cc2-cff20089"
+  },
+  "dp-2f35d4b87a66": {
+   "project": "The Embassy Wireless",
+   "price": 12420000,
+   "sqm": 46.0,
+   "walk_m": 466,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-embassy-wireless-lumphini-bangkok_c9cea555ee28-be90-1bb2-c9e1-d9fe9089"
+  },
+  "dp-cc71fd7453bb": {
+   "project": "O2 Hip",
+   "price": 8200000,
+   "sqm": 46.0,
+   "walk_m": 303,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-o2-hip-lumphini-bangkok_016ec7e59964-d8f0-d096-8f1b-ef29cec3"
+  },
+  "dp-7354721c8fd1": {
+   "project": "The Rajdamri",
+   "price": 5500000,
+   "sqm": 58.0,
+   "walk_m": 749,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-rajdamri-pathum-wan-bangkok_76ef1977963e-382f-e146-a2b6-1e14c16b"
+  },
+  "dp-9b9270d2eae2": {
+   "project": "The Embassy Wireless",
+   "price": 12804124,
+   "sqm": 46.0,
+   "walk_m": 466,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-embassy-wireless-lumphini-bangkok_1633116711fa-8f90-9952-bc5b-89fe9089"
+  },
+  "dp-d39dd740283b": {
+   "project": "Magnolias Ratchadamri Boulevard",
+   "price": 12000000,
+   "sqm": 50.0,
+   "walk_m": 445,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-magnolias-ratchadamri-boulevard-lumphini-bangkok_42065882d59b-c70f-78e6-af4d-94bac86b"
+  },
+  "dp-86cf8e173024": {
+   "project": "The Embassy Wireless",
+   "price": 23720000,
+   "sqm": 86.5,
+   "walk_m": 466,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-the-embassy-wireless-lumphini-bangkok_23a9a2c02df7-cd8e-bc82-e4d1-4b89b089"
+  },
+  "dp-0c1b6e3b1f27": {
+   "project": "Noble Ambience Sarasin",
+   "price": 9000000,
+   "sqm": 46.0,
+   "walk_m": 1289,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-noble-ambience-sarasin-lumphini-bangkok_fce325030508-f221-ec72-1216-6204a089"
+  },
+  "dp-ab9373b17fb1": {
+   "project": "Life One Wireless",
+   "price": 6590000,
+   "sqm": 46.0,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-life-one-wireless-lumphini-bangkok_ccbeb37a5cd1-ab3f-b156-3bdd-afbc5a44"
+  },
+  "dp-a34cdd6ef837": {
+   "project": "Na Vara Residence",
+   "price": 12500000,
+   "sqm": 41.65,
+   "walk_m": 349,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-na-vara-residence-lumphini-bangkok_aa9cb58e8385-a59e-f882-d10a-e5611089"
+  },
+  "dp-e77dda42c6f3": {
+   "project": "98 Wireless",
+   "price": 92000000,
+   "sqm": 86.5,
+   "walk_m": 293,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-98-wireless-lumphini-bangkok_44703ad36ec7-2940-9472-868c-3caa9f89"
+  },
+  "dp-41f1f977982c": {
+   "project": "The Embassy Wireless",
+   "price": 18720000,
+   "sqm": 86.5,
+   "walk_m": 466,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-the-embassy-wireless-lumphini-bangkok_7aee43293715-4181-2372-0039-8b89b089"
+  },
+  "dp-48becd6b9a71": {
+   "project": "MUNIQ Langsuan",
+   "price": 18500000,
+   "sqm": 46.0,
+   "walk_m": 1117,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-muniq-langsuan-lumphini-bangkok_e79f4bc93d51-7ecf-0b76-a198-48f3aa3c"
+  },
+  "dp-63685062bd51": {
+   "project": "The Residences at Sindhorn Kempinski Hotel Bangkok",
+   "price": 77000000,
+   "sqm": 216.0,
+   "walk_m": 1013,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-the-residences-at-sindhorn-kempinski-hotel-bangkok-lumphini-bangkok_9d77cafd0b14-9f21-c272-b8d5-022f8f89"
+  },
+  "dp-f7ad62dc7e07": {
+   "project": "Noble Ploenchit",
+   "price": 14750000,
+   "sqm": 46.0,
+   "walk_m": 38,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-noble-ploenchit-lumphini-bangkok_71ac34ae5617-409e-3272-e48f-c5a4a089"
+  },
+  "dp-9577b25436f2": {
+   "project": "Cooper Siam",
+   "price": 14900000,
+   "sqm": 86.5,
+   "walk_m": 850,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-cooper-siam-rong-mueang-bangkok_0619262c4080-1491-d392-2ae9-e979e089"
+  },
+  "dp-3181fc2d25cd": {
+   "project": "Lumpini Park North",
+   "price": 40000000,
+   "sqm": 92.0,
+   "walk_m": 1024,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-lumpini-park-north-lumphini-bangkok_e586f12b31e5-6e71-4362-65c9-3b978f89"
+  },
+  "dp-29d2c2e24e64": {
+   "project": "The Royal Maneeya",
+   "price": 10300000,
+   "sqm": 86.5,
+   "walk_m": 398,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-the-royal-maneeya-lumphini-bangkok_3034c4764e05-b250-cb92-155c-a9021089"
+  },
+  "dp-2e49347ab509": {
+   "project": "Noble Ploenchit",
+   "price": 10000000,
+   "sqm": 46.0,
+   "walk_m": 38,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-noble-ploenchit-lumphini-bangkok_f836a8819845-074e-6882-51d8-2e297f89"
+  },
+  "dp-cd17bc6ab1f8": {
+   "project": "Oriental Residence",
+   "price": 9400000,
+   "sqm": 86.5,
+   "walk_m": 700,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-oriental-residence-lumphini-bangkok_255c9d4e7caf-b240-2ad2-4eeb-0d7f8f89"
+  },
+  "dp-1e7f8a2afc92": {
+   "project": "The Residences at Sindhorn Kempinski Hotel Bangkok",
+   "price": 75000000,
+   "sqm": 216.0,
+   "walk_m": 1013,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-the-residences-at-sindhorn-kempinski-hotel-bangkok-lumphini-bangkok_ecd7ba49a25b-7911-bf52-fda1-d22f8f89"
+  },
+  "dp-a50a13c76fa1": {
+   "project": "CRC Tower All Seasons Mansion",
+   "price": 25320000,
+   "sqm": 86.5,
+   "walk_m": 640,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-crc-tower-all-seasons-mansion-lumphini-bangkok_122c7c9a2193-fb80-2a72-e008-41767f89"
+  },
+  "dp-de34f17f55a3": {
+   "project": "Langsuan Ville",
+   "price": 22900000,
+   "sqm": 46.0,
+   "walk_m": 859,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-langsuan-ville-lumphini-bangkok_a6c3a64a95fd-04ce-2cc2-98d5-866b4089"
+  },
+  "dp-7399535e603a": {
+   "project": "Life One Wireless",
+   "price": 8400000,
+   "sqm": 46.0,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-life-one-wireless-lumphini-bangkok_5d1c6172f52c-2791-4782-399b-ce248089"
+  },
+  "dp-6b46eb516bcb": {
+   "project": "Life One Wireless",
+   "price": 8200000,
+   "sqm": 46.0,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-life-one-wireless-lumphini-bangkok_4ec65ab01417-d450-3152-8784-14963089"
+  },
+  "dp-a5ef4cb10d08": {
+   "project": "28 Chidlom",
+   "price": 28790000,
+   "sqm": 80.0,
+   "walk_m": 315,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-28-chidlom-lumphini-bangkok_d73e14de806c-5ecf-f516-677c-2a3bc1c5"
+  },
+  "dp-7a564c04e387": {
+   "project": "MUNIQ Langsuan",
+   "price": 25370000,
+   "sqm": 46.0,
+   "walk_m": 1117,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-muniq-langsuan-lumphini-bangkok_3e68b4390911-21e1-ec92-2ba2-367a6089"
+  },
+  "dp-fd864ac005a3": {
+   "project": "Life One Wireless",
+   "price": 5990000,
+   "sqm": 28.0,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/condo-for-sale-in-life-one-wireless-lumphini-bangkok_0d928550a1fe-3e1e-c662-1566-4c178089"
+  },
+  "dp-9afa0cf766a4": {
+   "project": "Life One Wireless",
+   "price": 4990000,
+   "sqm": 28.1,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/condo-for-sale-in-life-one-wireless-lumphini-bangkok_419a78bec4a9-ff60-a462-622a-8159a089"
+  },
+  "dp-a15974133bf8": {
+   "project": "The Address Chidlom",
+   "price": 12500000,
+   "sqm": 86.5,
+   "walk_m": 583,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-the-address-chidlom-lumphini-bangkok_5fd795fdd8de-17ff-eae2-293e-51963089"
+  },
+  "dp-65a741912e58": {
+   "project": "Na Vara Residence",
+   "price": 19700000,
+   "sqm": 46.0,
+   "walk_m": 349,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-na-vara-residence-lumphini-bangkok_4af9c147e8d4-69de-e156-57a1-0ccb7c30"
+  },
+  "dp-27b34988de28": {
+   "project": "98 Wireless",
+   "price": 125000000,
+   "sqm": 250.0,
+   "walk_m": 293,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-98-wireless-lumphini-bangkok_d614633a4b9c-2f5e-d072-6f63-5cf19f89"
+  },
+  "dp-17888273e976": {
+   "project": "The Rajdamri",
+   "price": 2600000,
+   "sqm": 28.1,
+   "walk_m": 749,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/condo-for-sale-in-the-rajdamri-pathum-wan-bangkok_cacfb8ef6256-534e-c662-1d9f-bb034089"
+  },
+  "dp-035b556405e6": {
+   "project": "Sithakarn Condominium",
+   "price": 32500000,
+   "sqm": 197.1,
+   "walk_m": 246,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-sithakarn-condominium-lumphini-bangkok_ff01b55f5af6-d80f-1382-97b9-8c7cf089"
+  },
+  "dp-10ddac760a92": {
+   "project": "28 Chidlom",
+   "price": 18000000,
+   "sqm": 46.0,
+   "walk_m": 315,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-28-chidlom-lumphini-bangkok_b0c4db87a3e2-9cbe-9f62-b29b-d7998f89"
+  },
+  "dp-b17ed68a3eba": {
+   "project": "Noble Ploenchit",
+   "price": 24000000,
+   "sqm": 86.5,
+   "walk_m": 38,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-noble-ploenchit-lumphini-bangkok_73998649fda7-a26f-5b72-90b6-b02ca089"
+  },
+  "dp-d6ec65b62439": {
+   "project": "Chidlom Place",
+   "price": 35000000,
+   "sqm": null,
+   "walk_m": 471,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/4-bedroom-condo-for-sale-in-chidlom-place-lumphini-bangkok_018b35f8901f-550e-e172-b0bf-cf2c9f89"
+  },
+  "dp-841fd947920a": {
+   "project": "Noble Ploenchit",
+   "price": 19500000,
+   "sqm": 86.5,
+   "walk_m": 38,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-noble-ploenchit-lumphini-bangkok_5b3619f53159-5581-1762-aa56-3dcab089"
+  },
+  "dp-e69d2103f826": {
+   "project": "Life One Wireless",
+   "price": 14500000,
+   "sqm": 86.5,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-life-one-wireless-lumphini-bangkok_8d32b5be16eb-7d9e-1982-da25-5b45a089"
+  },
+  "dp-57c74cf639ab": {
+   "project": "Navin Court",
+   "price": 41910000,
+   "sqm": 419.1,
+   "walk_m": 1200,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/7-bedroom-condo-for-sale-in-navin-court-lumphini-bangkok_1e8416ca021f-3b7e-cd82-31cd-93519f89"
+  },
+  "dp-7dd479be736c": {
+   "project": "Maru Chula",
+   "price": 6000000,
+   "sqm": 46.0,
+   "walk_m": 2040,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-maru-chula-rong-mueang-bangkok_3f865f90413f-89ff-6472-9ae4-20297f89"
+  },
+  "dp-6b9120f61d2e": {
+   "project": "TRIPLE Y RESIDENCE",
+   "price": 4600000,
+   "sqm": 46.0,
+   "walk_m": 1640,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-triple-y-residence-wang-mai-bangkok_6222c5db1e05-022e-3262-88e8-81339f89"
+  },
+  "dp-530c10041c3a": {
+   "project": "Klass Condo Langsuan",
+   "price": 9290000,
+   "sqm": 34.0,
+   "walk_m": 339,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-klass-condo-langsuan-lumphini-bangkok_1c2017f50cfe-a331-1702-f252-5824a189"
+  },
+  "dp-d83030646c72": {
+   "project": "Baan Rajprasong",
+   "price": 9000000,
+   "sqm": 86.5,
+   "walk_m": 1045,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-baan-rajprasong-lumphini-bangkok_b4d02bd62f77-c630-3382-cc26-8f322089"
+  },
+  "dp-1564aef3169b": {
+   "project": "Life One Wireless",
+   "price": 5600000,
+   "sqm": 28.1,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/condo-for-sale-in-life-one-wireless-lumphini-bangkok_9ff20bffc2d6-2a3e-aca2-2ba2-367a6089"
+  },
+  "dp-dde96bb42364": {
+   "project": "Condo One Siam",
+   "price": 6500000,
+   "sqm": 60.0,
+   "walk_m": 411,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-condo-one-siam-wang-mai-bangkok_e19fc3cb4fd3-ba60-c886-e268-657cf935"
+  },
+  "dp-71ea7b6e2e62": {
+   "project": "Maru Chula",
+   "price": 5600000,
+   "sqm": 46.0,
+   "walk_m": 2040,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-maru-chula-rong-mueang-bangkok_447d4dde3e72-3161-9a82-0c69-3e1cb089"
+  },
+  "dp-e803b828b1b0": {
+   "project": "Baan Siri Ruedee",
+   "price": 14900000,
+   "sqm": 86.5,
+   "walk_m": 661,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-baan-siri-ruedee-lumphini-bangkok_cd1808310e24-ea21-4ae2-f1eb-2ce97089"
+  },
+  "dp-c2fd55765e79": {
+   "project": "Life One Wireless",
+   "price": 5700000,
+   "sqm": 28.0,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-life-one-wireless-lumphini-bangkok_37c4dcb9c007-1511-9f72-1098-00f39f89"
+  },
+  "dp-df7b41d5cca1": {
+   "project": "Noble Ploenchit",
+   "price": 10700000,
+   "sqm": 46.0,
+   "walk_m": 38,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-noble-ploenchit-lumphini-bangkok_9c966cf4d2cf-875f-3292-59a4-5d297f89"
+  },
+  "dp-b8bbc0c9bf71": {
+   "project": "O2 Hip",
+   "price": 5900000,
+   "sqm": 52.0,
+   "walk_m": 303,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-o2-hip-lumphini-bangkok_4c7f3d03c4e4-6ec1-c4a5-214e-d56fb26e"
+  },
+  "dp-e218917f361d": {
+   "project": "The Embassy Wireless",
+   "price": 28500000,
+   "sqm": 86.5,
+   "walk_m": 466,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-the-embassy-wireless-lumphini-bangkok_98ab38e1bf2d-1fa1-2362-b74f-54c28f89"
+  },
+  "dp-f903de94afb1": {
+   "project": "The Address Chidlom",
+   "price": 9500000,
+   "sqm": 46.0,
+   "walk_m": 583,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-address-chidlom-lumphini-bangkok_6acf42490e82-0c81-ee82-bbc1-e70d8f89"
+  },
+  "dp-5445493ee200": {
+   "project": "Sindhorn Residence",
+   "price": 74000000,
+   "sqm": 225.0,
+   "walk_m": 688,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-sindhorn-residence-lumphini-bangkok_d55aba55d268-4c30-a982-20cd-8e4ca089"
+  },
+  "dp-03bcfb385483": {
+   "project": "MUNIQ Langsuan",
+   "price": 130000000,
+   "sqm": 253.0,
+   "walk_m": 1117,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-muniq-langsuan-lumphini-bangkok_c7c15e1506e6-8dcf-cde2-b491-a7139f89"
+  },
+  "dp-1cacd9a76f17": {
+   "project": "Noble Ploenchit",
+   "price": 28000000,
+   "sqm": 86.5,
+   "walk_m": 38,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-noble-ploenchit-lumphini-bangkok_044d9507d610-e15e-0c72-9334-05a99f89"
+  },
+  "dp-5c3c6827c10b": {
+   "project": "Cooper Siam",
+   "price": 7900000,
+   "sqm": 46.0,
+   "walk_m": 850,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-cooper-siam-rong-mueang-bangkok_c85771ba4d07-0a4e-e082-0077-26919f89"
+  },
+  "dp-82d34815f302": {
+   "project": "Life One Wireless",
+   "price": 4850000,
+   "sqm": 28.1,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/condo-for-sale-in-life-one-wireless-lumphini-bangkok_78e5486cf650-e561-4962-b340-3ea29f89"
+  },
+  "dp-27cadccafb90": {
+   "project": "Lumpini Park North",
+   "price": 39000000,
+   "sqm": 86.5,
+   "walk_m": 1024,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-lumpini-park-north-lumphini-bangkok_68a727a4ee1c-bc41-0632-49a0-c6078f89"
+  },
+  "dp-640352d50c6a": {
+   "project": "98 Wireless",
+   "price": 160000000,
+   "sqm": 245.0,
+   "walk_m": 293,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-98-wireless-lumphini-bangkok_149700abdd06-38ae-f742-941a-14409f89"
+  },
+  "dp-00f59f71f555": {
+   "project": "185 Rajadamri",
+   "price": 21900000,
+   "sqm": 70.0,
+   "walk_m": 1270,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-185-rajadamri-lumphini-bangkok_d5190139998d-63b1-1e62-f0a5-87318f89"
+  },
+  "dp-c43f49d23912": {
+   "project": "MUNIQ Langsuan",
+   "price": 34000000,
+   "sqm": 86.5,
+   "walk_m": 1117,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-muniq-langsuan-lumphini-bangkok_9f836f40ed69-0f3f-6862-f8a9-a1578f89"
+  },
+  "dp-ef003f199c04": {
+   "project": "CRC Tower All Seasons Mansion",
+   "price": 29900008,
+   "sqm": 178.0,
+   "walk_m": 640,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-crc-tower-all-seasons-mansion-lumphini-bangkok_6f0df8b3c685-1e70-8c92-9c21-83a09f89"
+  },
+  "dp-333304a90162": {
+   "project": "Condo One Siam",
+   "price": 5500000,
+   "sqm": 55.0,
+   "walk_m": 411,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-condo-one-siam-wang-mai-bangkok_0437e998b395-dd1e-e272-7214-698a9f89"
+  },
+  "dp-903ceecb843b": {
+   "project": "Noble Ploenchit",
+   "price": 13500000,
+   "sqm": 46.0,
+   "walk_m": 38,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-noble-ploenchit-lumphini-bangkok_91751beab528-4570-5276-bbb6-63225fd1"
+  },
+  "dp-335deb0e7910": {
+   "project": "MUNIQ Langsuan",
+   "price": 52324000,
+   "sqm": 197.1,
+   "walk_m": 1117,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-muniq-langsuan-lumphini-bangkok_191bef2a7e81-15df-23f5-5b1a-fa231a92"
+  },
+  "dp-e308872594f0": {
+   "project": "The Rajdamri",
+   "price": 9500000,
+   "sqm": 86.5,
+   "walk_m": 749,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-the-rajdamri-pathum-wan-bangkok_55e1de49d526-3f20-18f2-531b-265a3089"
+  },
+  "dp-92bfc57afdf1": {
+   "project": "185 Rajadamri",
+   "price": 42000000,
+   "sqm": 108.0,
+   "walk_m": 1270,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-185-rajadamri-lumphini-bangkok_20ecf5e5aeb2-039e-1b25-be66-a9bdb690"
+  },
+  "dp-3d72110cd186": {
+   "project": "Life One Wireless",
+   "price": 6290000,
+   "sqm": 46.0,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-life-one-wireless-lumphini-bangkok_822c206a3bfb-2700-8182-da62-9eb4a089"
+  },
+  "dp-cd9b31873c6c": {
+   "project": "Prive by Sansiri",
+   "price": 15000000,
+   "sqm": 66.0,
+   "walk_m": 1144,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-prive-by-sansiri-lumphini-bangkok_66bc16c09a18-e6ce-0572-1a84-dcd6c089"
+  },
+  "dp-2ade3c1ab718": {
+   "project": "Noble Ploenchit",
+   "price": 9300000,
+   "sqm": 46.0,
+   "walk_m": 38,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-noble-ploenchit-lumphini-bangkok_28b130ea4401-4721-8762-c01f-b5078f89"
+  },
+  "dp-54700a98d834": {
+   "project": "Lumpini Park North",
+   "price": 35000000,
+   "sqm": 86.5,
+   "walk_m": 1024,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-lumpini-park-north-lumphini-bangkok_595595f66115-80de-bb72-7e40-f7078f89"
+  },
+  "dp-aa59b3ce7016": {
+   "project": "Noble Ploenchit",
+   "price": 21000000,
+   "sqm": 86.5,
+   "walk_m": 38,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-noble-ploenchit-lumphini-bangkok_d8866b619628-2c70-0d42-5f82-b7453089"
+  },
+  "dp-61a7f071da5f": {
+   "project": "185 Rajadamri",
+   "price": 29900000,
+   "sqm": 86.5,
+   "walk_m": 1270,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-185-rajadamri-lumphini-bangkok_98e24a81e698-bac1-40f2-a787-68ee9f89"
+  },
+  "dp-b0d6fdf1d8dd": {
+   "project": "Hansar Rajdamri",
+   "price": 5500000,
+   "sqm": 56.0,
+   "walk_m": 836,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-hansar-rajdamri-lumphini-bangkok_c151e133b3ca-7860-80e2-b10f-bb973089"
+  },
+  "dp-fba9dc008d09": {
+   "project": "MUNIQ Langsuan",
+   "price": 36900000,
+   "sqm": 197.1,
+   "walk_m": 1117,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-muniq-langsuan-lumphini-bangkok_9cfe967773b5-e571-4c32-c096-af578f89"
+  },
+  "dp-c667fcad4bb8": {
+   "project": "Life One Wireless",
+   "price": 5190000,
+   "sqm": 35.0,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-life-one-wireless-lumphini-bangkok_475aa9fbde8c-b360-4692-4a7a-471f9f89"
+  },
+  "dp-1b6e8c2b62d5": {
+   "project": "Life One Wireless",
+   "price": 5290000,
+   "sqm": 46.0,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-life-one-wireless-lumphini-bangkok_834c2ba1f0bc-bb2f-0372-b359-97999f89"
+  },
+  "dp-fe8580fce6f9": {
+   "project": "SCOPE Langsuan",
+   "price": 39500000,
+   "sqm": 46.0,
+   "walk_m": 179,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-scope-langsuan-lumphini-bangkok_6e33b17364d6-4371-5082-30ae-286b8f89"
+  },
+  "dp-65dbf8e050d6": {
+   "project": "The Embassy Wireless",
+   "price": 10500000,
+   "sqm": 46.0,
+   "walk_m": 466,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-embassy-wireless-lumphini-bangkok_3ab5d9f34126-6f3e-5492-4220-db8fa089"
+  },
+  "dp-cea4c3e6be27": {
+   "project": "The Embassy Wireless",
+   "price": 38500000,
+   "sqm": 86.5,
+   "walk_m": 466,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-the-embassy-wireless-lumphini-bangkok_a18c380eff56-b7bf-8c42-2850-c25d8f89"
+  },
+  "dp-35b101d6d57c": {
+   "project": "Life One Wireless",
+   "price": 6550000,
+   "sqm": 46.0,
+   "walk_m": 708,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-life-one-wireless-lumphini-bangkok_c7b4b802ec75-55f0-0672-e14f-b2229f89"
+  },
+  "dp-d117ed463bd9": {
+   "project": "Sindhorn Residence",
+   "price": 17500000,
+   "sqm": 114.0,
+   "walk_m": 688,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-sindhorn-residence-lumphini-bangkok_f98fcdaf7c5f-e2d0-32d5-4609-743fc9ad"
+  },
+  "dp-0dafaa046fb1": {
+   "project": "SCOPE Langsuan",
+   "price": 55000000,
+   "sqm": 46.0,
+   "walk_m": 179,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-scope-langsuan-lumphini-bangkok_0de97d2b3a54-751e-d916-b8a3-95d6f3c2"
+  },
+  "dp-ed295ad14d5c": {
+   "project": "MUNIQ Langsuan",
+   "price": 22000000,
+   "sqm": 46.0,
+   "walk_m": 1117,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-muniq-langsuan-lumphini-bangkok_9b27aef9399e-4c60-9972-d389-d924a189"
+  },
+  "dp-278419be4512": {
+   "project": "Lumpini Park North",
+   "price": 28000000,
+   "sqm": 86.5,
+   "walk_m": 1024,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-lumpini-park-north-lumphini-bangkok_a684f9fcc6cf-1c81-dd52-f725-36078f89"
+  },
+  "dp-b4e9f4992e50": {
+   "project": "185 Rajadamri",
+   "price": 56500000,
+   "sqm": 86.5,
+   "walk_m": 1270,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-185-rajadamri-lumphini-bangkok_ae9ae18137b7-c060-4582-446d-7b404089"
+  },
+  "dp-70e380681cf8": {
+   "project": "Q Langsuan",
+   "price": 20600000,
+   "sqm": 86.5,
+   "walk_m": 602,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-q-langsuan-lumphini-bangkok_fdd9d2fcb273-3cd1-fe92-b529-78ee9f89"
+  },
+  "dp-d2b78377da27": {
+   "project": "Cooper Siam",
+   "price": 8690000,
+   "sqm": 67.0,
+   "walk_m": 850,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-cooper-siam-rong-mueang-bangkok_7df57f3ab8b9-5560-6c22-5f8f-91b88f89"
+  },
+  "dp-3584ed1b08be": {
+   "project": "Na Vara Residence",
+   "price": 14000000,
+   "sqm": 46.0,
+   "walk_m": 349,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-na-vara-residence-lumphini-bangkok_a87e46b57f70-744f-7f62-ea8c-80248089"
+  },
+  "dp-d6292ed6ec57": {
+   "project": "The Seed Memories Siam",
+   "price": 11500000,
+   "sqm": 65.85,
+   "walk_m": 265,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-the-seed-memories-siam-wang-mai-bangkok_d681731a7be9-346e-aa72-64b3-de8e2089"
+  },
+  "dp-5b881b51fc4c": {
+   "project": "Sindhorn Tonson",
+   "price": 20900000,
+   "sqm": 107.0,
+   "walk_m": 1175,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-sindhorn-tonson-lumphini-bangkok_3669e2e38377-e83f-8a95-8029-1cc3d3eb"
+  },
+  "dp-dc3ae721d35f": {
+   "project": "SCOPE Langsuan",
+   "price": 52624000,
+   "sqm": 46.0,
+   "walk_m": 179,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-scope-langsuan-lumphini-bangkok_9d286a380b49-6071-5592-121b-9d0db089"
+  },
+  "dp-364bd31864e0": {
+   "project": "MUNIQ Langsuan",
+   "price": 16500000,
+   "sqm": 46.0,
+   "walk_m": 1117,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-muniq-langsuan-lumphini-bangkok_c6eb751ac270-669e-f872-ee45-80578f89"
+  },
+  "dp-ebc1c4082b25": {
+   "project": "Baan Rajprasong",
+   "price": 7000000,
+   "sqm": 86.5,
+   "walk_m": 1045,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-baan-rajprasong-lumphini-bangkok_9a16928b830c-f3de-c1f6-7239-67bf76e1"
+  },
+  "dp-5c666e475e4f": {
+   "project": "Cooper Siam",
+   "price": 9515464,
+   "sqm": 86.5,
+   "walk_m": 850,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-cooper-siam-rong-mueang-bangkok_ffa54170a2c9-111e-d492-6b50-99df8f89"
+  },
+  "dp-d94428cfb83c": {
+   "project": "MUNIQ Langsuan",
+   "price": 16700000,
+   "sqm": 46.0,
+   "walk_m": 1117,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-muniq-langsuan-lumphini-bangkok_588494554114-ac00-0ed2-8fa8-7d24a189"
+  },
+  "dp-224a70fe1c91": {
+   "project": "The Address Chidlom",
+   "price": 9000000,
+   "sqm": 46.0,
+   "walk_m": 583,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-address-chidlom-lumphini-bangkok_eeb639dc13d7-e8cf-dc42-2ba2-367a6089"
+  },
+  "dp-c49ab9ec0de7": {
+   "project": "Q Langsuan",
+   "price": 25900000,
+   "sqm": 86.5,
+   "walk_m": 602,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-q-langsuan-lumphini-bangkok_4521699ebbd2-7db0-ad82-1efb-54818f89"
+  },
+  "dp-30ad243c140e": {
+   "project": "The Residences at Sindhorn Kempinski Hotel Bangkok",
+   "price": 100000000,
+   "sqm": 216.0,
+   "walk_m": 1013,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-the-residences-at-sindhorn-kempinski-hotel-bangkok-lumphini-bangkok_1964ef488d0e-246f-eb52-eb11-912f8f89"
+  },
+  "dp-0c65dc4126f1": {
+   "project": "Baan Na Varang",
+   "price": 9500000,
+   "sqm": 50.8,
+   "walk_m": 357,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-baan-na-varang-lumphini-bangkok_4eb95b165921-c9be-4072-f96d-071a9f89"
+  },
+  "dp-14c5552bbaa2": {
+   "project": "The Address Chidlom",
+   "price": 5900000,
+   "sqm": 40.34,
+   "walk_m": 583,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-address-chidlom-lumphini-bangkok_7d0790150345-19b0-9862-c6a0-01c1c089"
+  },
+  "dp-3846c43c4c47": {
+   "project": "Wish Signature Midtown Siam",
+   "price": 4300000,
+   "sqm": 26.65,
+   "walk_m": 654,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-wish-signature-midtown-siam-thanon-phet-buri-bangkok_9fd2530cc754-1840-a4e2-7452-57fe9089"
+  },
+  "dp-82741d619368": {
+   "project": "Ideo Verve Ratchaprarop",
+   "price": 7500000,
+   "sqm": 69.0,
+   "walk_m": 1202,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-ideo-verve-ratchaprarop-makkasan-bangkok_80078270b61e-d21f-c772-8892-6dcab089"
+  },
+  "dp-a4e1da217aa6": {
+   "project": "Park Origin Ratchathewi",
+   "price": 9300000,
+   "sqm": 34.03,
+   "walk_m": 662,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-park-origin-ratchathewi-thanon-phet-buri-bangkok_9abb75a53bbd-d7ee-dd62-e392-f246a089"
+  },
+  "dp-343f56a0852e": {
+   "project": "The Line Ratchathewi",
+   "price": 15900000,
+   "sqm": 86.5,
+   "walk_m": 381,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-the-line-ratchathewi-thanon-phet-buri-bangkok_787c93f96186-417f-7d92-6588-e2a77f89"
+  },
+  "dp-319eb74b8c88": {
+   "project": "Ideo Q Phayathai",
+   "price": 9500000,
+   "sqm": 64.0,
+   "walk_m": 172,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-ideo-q-phayathai-thung-phaya-thai-bangkok_182e69248245-0431-1282-8bd8-f0767f89"
+  },
+  "dp-62a1fde66525": {
+   "project": "Park Origin Ratchathewi",
+   "price": 13000000,
+   "sqm": 86.5,
+   "walk_m": 662,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-park-origin-ratchathewi-thanon-phet-buri-bangkok_7d63d79f6ec9-9d21-d052-9809-a3667f89"
+  },
+  "dp-8bc7cd1224e7": {
+   "project": "The Complete Ratchaprarop",
+   "price": 3500000,
+   "sqm": 46.0,
+   "walk_m": 1440,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-complete-ratchaprarop-thanon-phaya-thai-bangkok_c8255d584040-7fee-ad72-0bb0-63d97f89"
+  },
+  "dp-ac58b2ddba24": {
+   "project": "Ideo Verve Ratchaprarop",
+   "price": 6582000,
+   "sqm": 58.81,
+   "walk_m": 1202,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-ideo-verve-ratchaprarop-makkasan-bangkok_bb7c7fc1acf7-d06e-2836-8516-b77b103c"
+  },
+  "dp-e75ffa8a9517": {
+   "project": "Noble Revent",
+   "price": 5500000,
+   "sqm": 39.22,
+   "walk_m": 340,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-noble-revent-thanon-phaya-thai-bangkok_c6c98bffc88a-4ff1-fe82-7031-f0967f89"
+  },
+  "dp-f75a4ffa66bd": {
+   "project": "Wittayu Complex",
+   "price": 6770000,
+   "sqm": 81.0,
+   "walk_m": 845,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-wittayu-complex-makkasan-bangkok_e781a8bfa495-789f-bcf2-fd0e-d0567f89"
+  },
+  "dp-6c1882ec1e7c": {
+   "project": "Pyne by Sansiri",
+   "price": 18000000,
+   "sqm": 76.0,
+   "walk_m": 538,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-pyne-by-sansiri-thanon-phet-buri-bangkok_0e7d0f14026d-5b2e-ea42-a812-d5e87f89"
+  },
+  "dp-f97f0f3c408e": {
+   "project": "Wittayu Complex",
+   "price": 13330000,
+   "sqm": 130.0,
+   "walk_m": 845,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-wittayu-complex-makkasan-bangkok_58bcb18b2444-3691-e172-4093-62a77f89"
+  },
+  "dp-ccbb72d7ecf6": {
+   "project": "Chewathai Ratchaprarop",
+   "price": 3350000,
+   "sqm": 46.0,
+   "walk_m": 1419,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-chewathai-ratchaprarop-makkasan-bangkok_2ec450b5f73f-401e-e362-9ff3-a22b8f89"
+  },
+  "dp-96d0fb68e9c1": {
+   "project": "The Address Phayathai",
+   "price": 11500000,
+   "sqm": 102.0,
+   "walk_m": 367,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-the-address-phayathai-thung-phaya-thai-bangkok_dcb68cc79ee0-46af-cb72-080d-9d3a8f89"
+  },
+  "dp-5a16bcbfa2bd": {
+   "project": "The Address Siam-Ratchathewi",
+   "price": 13790000,
+   "sqm": 86.5,
+   "walk_m": 341,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-the-address-siam-ratchathewi-thanon-phet-buri-bangkok_1ce206bd2f46-90e0-b3f2-ca6f-a74a8f89"
+  },
+  "dp-84dc14fd79a4": {
+   "project": "M Phayathai",
+   "price": 13200000,
+   "sqm": 65.0,
+   "walk_m": 446,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-m-phayathai-thanon-phaya-thai-bangkok_0ebbced77a5f-56a0-7382-d3ad-bfcb8f89"
+  },
+  "dp-d3c45964537a": {
+   "project": "XT Phayathai",
+   "price": 5700000,
+   "sqm": 46.0,
+   "walk_m": 736,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-xt-phayathai-thanon-phaya-thai-bangkok_43ea6eb32eb3-99b0-8ec2-20b1-bd097f89"
+  },
+  "dp-ba8147384433": {
+   "project": "The Address Siam-Ratchathewi",
+   "price": 12000000,
+   "sqm": 46.0,
+   "walk_m": 341,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-address-siam-ratchathewi-thanon-phet-buri-bangkok_814ccaba0ce3-a110-ec72-f96a-58e87f89"
+  },
+  "dp-5acbd36e58a3": {
+   "project": "XT Phayathai",
+   "price": 5460000,
+   "sqm": 46.0,
+   "walk_m": 736,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-xt-phayathai-thanon-phaya-thai-bangkok_5098b4b51e32-acc1-ac82-17a9-ad097f89"
+  },
+  "dp-3e42afa79741": {
+   "project": "Ideo Q Ratchathewi",
+   "price": 4750000,
+   "sqm": 46.0,
+   "walk_m": 427,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-ideo-q-ratchathewi-thanon-phaya-thai-bangkok_8a9745aac84d-4d91-6e82-1848-964a8f89"
+  },
+  "dp-1ea82b4d9de2": {
+   "project": "Park Origin Phayathai",
+   "price": 5990000,
+   "sqm": 24.0,
+   "walk_m": 307,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-park-origin-phayathai-thung-phaya-thai-bangkok_cbd5aae2d70d-350e-3022-4fdb-cfe97f89"
+  },
+  "dp-34700fa97a16": {
+   "project": "Rhythm Rangnam",
+   "price": 8000000,
+   "sqm": 46.0,
+   "walk_m": 568,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-rhythm-rangnam-thanon-phaya-thai-bangkok_700975355f73-9aae-0b92-23c8-dee97f89"
+  },
+  "dp-865037dc7780": {
+   "project": "Ideo Q Siam-Ratchathewi",
+   "price": 5400000,
+   "sqm": 46.0,
+   "walk_m": 566,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-ideo-q-siam-ratchathewi-thanon-phaya-thai-bangkok_9f223e1228d2-39a0-6962-fbc9-964a8f89"
+  },
+  "dp-5b9d2982e5f6": {
+   "project": "Noble Revent",
+   "price": 6200000,
+   "sqm": 46.0,
+   "walk_m": 340,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-noble-revent-thanon-phaya-thai-bangkok_695df1e9e4a8-e62f-c372-6091-ad097f89"
+  },
+  "dp-6aceb1d86f91": {
+   "project": "Supreme Condo Ratchawithi 3",
+   "price": 3300000,
+   "sqm": 46.0,
+   "walk_m": 1001,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-supreme-condo-ratchawithi-3-thanon-phaya-thai-bangkok_5c43a3901ea8-b110-2242-a84c-ed097f89"
+  },
+  "dp-a81481160ee7": {
+   "project": "XT Phayathai",
+   "price": 14900000,
+   "sqm": 86.5,
+   "walk_m": 736,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-xt-phayathai-thanon-phaya-thai-bangkok_aa032315baa1-8050-3462-e24e-1d097f89"
+  },
+  "dp-154d79c0c749": {
+   "project": "Pyne by Sansiri",
+   "price": 16700000,
+   "sqm": 68.0,
+   "walk_m": 538,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-pyne-by-sansiri-thanon-phet-buri-bangkok_6b6088542fd4-7dc1-2072-3daa-9aea8f89"
+  },
+  "dp-b261b20d24f5": {
+   "project": "Pyne by Sansiri",
+   "price": 24000000,
+   "sqm": 86.5,
+   "walk_m": 538,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-pyne-by-sansiri-thanon-phet-buri-bangkok_89ae80351d50-228e-0772-6834-12e97f89"
+  },
+  "dp-4873a0efa25e": {
+   "project": "Maestro 14 Siam - Ratchathewi",
+   "price": 9990000,
+   "sqm": 86.5,
+   "walk_m": 730,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-maestro-14-siam-ratchathewi-thanon-phet-buri-bangkok_cc7157a56d4d-fdcf-05e2-f2c9-764a8f89"
+  },
+  "dp-3f3186d67424": {
+   "project": "Multiple Units Available",
+   "price": 11980000,
+   "sqm": 86.5,
+   "walk_m": 563,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-thanon-phet-buri-bangkok_1bd82de0c3ab-0060-9242-e810-dde97f89"
+  },
+  "dp-60e0d661a5e5": {
+   "project": "Villa Rachatewi",
+   "price": 11200000,
+   "sqm": 46.0,
+   "walk_m": 267,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-villa-rachatewi-thanon-phaya-thai-bangkok_83578c541391-f3ee-5252-2cd0-b74a8f89"
+  },
+  "dp-adb71991ab53": {
+   "project": "Siam",
+   "price": 3000000,
+   "sqm": 46.0,
+   "walk_m": 506,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-wish-at-siam-thanon-phet-buri-bangkok_e4790728464b-77f0-a992-7254-b12a8f89"
+  },
+  "dp-f11c3798eea4": {
+   "project": "WISH Signature II Midtown Siam",
+   "price": 7900000,
+   "sqm": 46.0,
+   "walk_m": 624,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-wish-signature-ii-midtown-siam-thanon-phet-buri-bangkok_44d5bb14eaad-49d1-9272-2818-174ce089"
+  },
+  "dp-38fe74b85d64": {
+   "project": "Park Origin Phayathai",
+   "price": 4990000,
+   "sqm": 46.0,
+   "walk_m": 307,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-park-origin-phayathai-thung-phaya-thai-bangkok_619910e872ba-2061-3482-4a41-baed8f89"
+  },
+  "dp-2d16825f6179": {
+   "project": "Ideo Mobi Phayathai",
+   "price": 4200000,
+   "sqm": 21.0,
+   "walk_m": 300,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/condo-for-sale-in-ideo-mobi-phayathai-thung-phaya-thai-bangkok_09b9b822c0a6-c32e-8b82-55a3-f35c8f89"
+  },
+  "dp-6e490d17e727": {
+   "project": "The Complete Ratchaprarop",
+   "price": 3600000,
+   "sqm": 46.0,
+   "walk_m": 1440,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-complete-ratchaprarop-thanon-phaya-thai-bangkok_8700f8b636d0-16e1-eb72-685e-194d8f89"
+  },
+  "dp-196f60f07525": {
+   "project": "Ideo Q Siam-Ratchathewi",
+   "price": 5500000,
+   "sqm": 35.0,
+   "walk_m": 566,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-ideo-q-siam-ratchathewi-thanon-phaya-thai-bangkok_7e27eec145ab-e21f-ef82-aca3-737b8f89"
+  },
+  "dp-35e8fda37d38": {
+   "project": "The Address Siam",
+   "price": 8500000,
+   "sqm": 86.5,
+   "walk_m": 470,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-the-address-siam-thanon-phaya-thai-bangkok_c13406690bf4-4d5f-1562-b710-1a19a089"
+  },
+  "dp-1ac7fa8882bc": {
+   "project": "The Address Siam",
+   "price": 7850000,
+   "sqm": 58.5,
+   "walk_m": 470,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-the-address-siam-thanon-phaya-thai-bangkok_0d07bc013db7-3e31-7ef2-a0cc-fe772089"
+  },
+  "dp-e1e218121246": {
+   "project": "Ideo Q Siam-Ratchathewi",
+   "price": 6090000,
+   "sqm": 29.7,
+   "walk_m": 566,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-ideo-q-siam-ratchathewi-thanon-phaya-thai-bangkok_81bf6bb600dd-608e-f882-e5e6-17bd8f89"
+  },
+  "dp-f42c442421f5": {
+   "project": "Supalai Elite Phayathai",
+   "price": 39000,
+   "sqm": 70.0,
+   "walk_m": 758,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-supalai-elite-phayathai-thanon-phaya-thai-bangkok_f403c76cd269-e381-3682-5407-63e08f89"
+  },
+  "dp-c984f9cfa337": {
+   "project": "The Complete Ratchaprarop",
+   "price": 5090000,
+   "sqm": 54.0,
+   "walk_m": 1440,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-complete-ratchaprarop-thanon-phaya-thai-bangkok_9a21ea72034b-ee71-dc92-4522-eaa19f89"
+  },
+  "dp-96cecaef7c27": {
+   "project": "Ideo Q Phayathai",
+   "price": 9300000,
+   "sqm": 64.0,
+   "walk_m": 172,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-ideo-q-phayathai-thung-phaya-thai-bangkok_93ba2be794d5-d17e-7882-6083-ce767f89"
+  },
+  "dp-42dd38afbf0b": {
+   "project": "Ideo Verve Ratchaprarop",
+   "price": 9000000,
+   "sqm": 86.5,
+   "walk_m": 1202,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-ideo-verve-ratchaprarop-makkasan-bangkok_5c6c98b5851c-f8e0-d642-e52e-81c82089"
+  },
+  "dp-c65776154338": {
+   "project": "Chewathai Ratchaprarop",
+   "price": 6850000,
+   "sqm": 72.0,
+   "walk_m": 1419,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-chewathai-ratchaprarop-makkasan-bangkok_4075fe0c6a96-66be-ed92-2113-aebe8f89"
+  },
+  "dp-5ec047cabd96": {
+   "project": "Ideo Mobi Rangnam",
+   "price": 5600000,
+   "sqm": 46.0,
+   "walk_m": 1140,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-ideo-mobi-rangnam-thanon-phaya-thai-bangkok_a48a50f9ffdd-b701-bd62-94a0-b2fd8f89"
+  },
+  "dp-a46d94232ef8": {
+   "project": "Phayathai Plaza",
+   "price": 5800000,
+   "sqm": 46.0,
+   "walk_m": 84,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-phayathai-plaza-thung-phaya-thai-bangkok_7a3e11e4c41e-9b2e-8d82-36a9-e141c089"
+  },
+  "dp-4ae6fd80ce34": {
+   "project": "The Line Ratchathewi",
+   "price": 7500000,
+   "sqm": 33.0,
+   "walk_m": 381,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-line-ratchathewi-thanon-phet-buri-bangkok_3da34a62ef1d-c73e-cf82-715b-56e49f89"
+  },
+  "dp-b28a21b176cb": {
+   "project": "Ideo Q Phayathai",
+   "price": 6185567,
+   "sqm": 46.0,
+   "walk_m": 172,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-ideo-q-phayathai-thung-phaya-thai-bangkok_0d3b84611e83-47be-3692-adf7-faaf8f89"
+  },
+  "dp-e6cdbaa5d83d": {
+   "project": "Baan Klang Krung Siam - Pathumwan",
+   "price": 16900000,
+   "sqm": 197.1,
+   "walk_m": 283,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-baan-klang-krung-siam-pathumwan-thanon-phet-buri-bangkok_a353daa97429-b73f-4a62-50c5-bc0f0089"
+  },
+  "dp-64d06204b26d": {
+   "project": "Ideo Q Phayathai",
+   "price": 9500000,
+   "sqm": 46.0,
+   "walk_m": 172,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-ideo-q-phayathai-thung-phaya-thai-bangkok_294c02a5ffb8-0a61-ec92-a7f2-be667f89"
+  },
+  "dp-f23e80677e3f": {
+   "project": "Wish Signature Midtown Siam",
+   "price": 5500000,
+   "sqm": 46.0,
+   "walk_m": 654,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-wish-signature-midtown-siam-thanon-phet-buri-bangkok_5378a4feabb6-ad81-f272-3dd6-a8137089"
+  },
+  "dp-bcf01f9ec84f": {
+   "project": "Q Chidlom-Phetchaburi",
+   "price": 7400000,
+   "sqm": 46.0,
+   "walk_m": 819,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-q-chidlom-phetchaburi-makkasan-bangkok_0f5b1b4d2219-791f-e662-dd2f-2b418089"
+  },
+  "dp-b203c70b808f": {
+   "project": "The Platinum",
+   "price": 15000000,
+   "sqm": 115.0,
+   "walk_m": 1362,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-the-platinum-thanon-phet-buri-bangkok_3938dbc74c30-7e40-2472-9175-986b8f89"
+  },
+  "dp-de3152ce5ad4": {
+   "project": "Chewathai Ratchaprarop",
+   "price": 4700000,
+   "sqm": 56.0,
+   "walk_m": 1419,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-chewathai-ratchaprarop-makkasan-bangkok_2bd971bde063-54c1-c562-6bff-db6aa189"
+  },
+  "dp-66803c362d64": {
+   "project": "Ideo Q Siam-Ratchathewi",
+   "price": 5490000,
+   "sqm": 46.0,
+   "walk_m": 566,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-ideo-q-siam-ratchathewi-thanon-phaya-thai-bangkok_95edb3e0292d-7760-1e26-5826-881714c8"
+  },
+  "dp-9932688fc222": {
+   "project": "Ideo Mobi Rangnam",
+   "price": 9900000,
+   "sqm": 46.0,
+   "walk_m": 1140,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-ideo-mobi-rangnam-thanon-phaya-thai-bangkok_8aff8790ef50-8c81-c782-7407-fb6d8f89"
+  },
+  "dp-a2f3402c7583": {
+   "project": "Grand Diamond Pratunam",
+   "price": 5300000,
+   "sqm": 46.0,
+   "walk_m": 1175,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-grand-diamond-pratunam-thanon-phet-buri-bangkok_fb2bb30a05f8-4b40-c662-22e7-21ae8f89"
+  },
+  "dp-a81bf5046d63": {
+   "project": "Park Origin Ratchathewi",
+   "price": 12500000,
+   "sqm": 86.5,
+   "walk_m": 662,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-park-origin-ratchathewi-thanon-phet-buri-bangkok_25d4d6c18b39-ec61-c972-7990-5e488f89"
+  },
+  "dp-f16723a6a22b": {
+   "project": "CONNER Ratchathewi",
+   "price": 10900000,
+   "sqm": 46.0,
+   "walk_m": 511,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-conner-ratchathewi-thanon-phet-buri-bangkok_a01723c14354-481f-5f72-da89-d32a8f89"
+  },
+  "dp-c1a150cc320c": {
+   "project": "Ideo Q Siam-Ratchathewi",
+   "price": 10900000,
+   "sqm": 86.5,
+   "walk_m": 566,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-ideo-q-siam-ratchathewi-thanon-phaya-thai-bangkok_323cfbf07038-2d61-4772-0ef5-7795a089"
+  },
+  "dp-63c1b01e1cf9": {
+   "project": "XT Phayathai",
+   "price": 6200000,
+   "sqm": 46.0,
+   "walk_m": 736,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-xt-phayathai-thanon-phaya-thai-bangkok_f087b9c4000a-b6be-7bb2-d294-74807089"
+  },
+  "dp-d5a83b78d852": {
+   "project": "Wish Signature Midtown Siam",
+   "price": 6278351,
+   "sqm": 28.1,
+   "walk_m": 654,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/condo-for-sale-in-wish-signature-midtown-siam-thanon-phet-buri-bangkok_9375951969fc-1cbe-6492-d99f-87fe9089"
+  },
+  "dp-1471f7cb71ac": {
+   "project": "MANHATTAN CHIDLOM",
+   "price": 10500000,
+   "sqm": 88.8,
+   "walk_m": 1054,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-manhattan-chidlom-makkasan-bangkok_b5be413c2547-b5e1-fb62-3199-6c633089"
+  },
+  "dp-cc6d8e12f6db": {
+   "project": "Ideo Mobi Rangnam",
+   "price": 5900000,
+   "sqm": 36.2,
+   "walk_m": 1140,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-ideo-mobi-rangnam-thanon-phaya-thai-bangkok_118fd1d687c5-0a5e-f682-23a0-68087f89"
+  },
+  "dp-174301714e5c": {
+   "project": "The Room Phayathai",
+   "price": 5400000,
+   "sqm": 29.0,
+   "walk_m": 852,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-room-phayathai-thanon-phaya-thai-bangkok_8cc7aab47685-a7ee-6172-7587-b0988f89"
+  },
+  "dp-8efb6a3f6fdd": {
+   "project": "Wittayu Complex",
+   "price": 9700000,
+   "sqm": 86.5,
+   "walk_m": 845,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-wittayu-complex-makkasan-bangkok_8fcf43ae10b7-77b1-c552-2ba2-367a6089"
+  },
+  "dp-a05da775d657": {
+   "project": "Ideo Q Ratchathewi",
+   "price": 5690000,
+   "sqm": 34.0,
+   "walk_m": 427,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-ideo-q-ratchathewi-thanon-phaya-thai-bangkok_e786db17bb19-a07f-a532-527c-641b9f89"
+  },
+  "dp-031579cd652f": {
+   "project": "Supalai Elite Phayathai",
+   "price": 8000000,
+   "sqm": 46.0,
+   "walk_m": 758,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-supalai-elite-phayathai-thanon-phaya-thai-bangkok_04bc9988465e-fb2e-d122-23d3-33963089"
+  },
+  "dp-2e13e4ada96f": {
+   "project": "Ideo Q Phayathai",
+   "price": 9975000,
+   "sqm": 63.0,
+   "walk_m": 172,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-ideo-q-phayathai-thung-phaya-thai-bangkok_067f536b9448-05b1-0e62-c3b5-e34e8f89"
+  },
+  "dp-07a058be75bf": {
+   "project": "Wittayu Complex",
+   "price": 9500000,
+   "sqm": 46.0,
+   "walk_m": 845,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-wittayu-complex-makkasan-bangkok_c0efaf768fa4-435f-faf2-f970-e1af4089"
+  },
+  "dp-c7e3c19c33ff": {
+   "project": "The Room Phayathai",
+   "price": 10800000,
+   "sqm": 86.5,
+   "walk_m": 852,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-the-room-phayathai-thanon-phaya-thai-bangkok_6877882782ce-189e-8282-6387-ee0f9f89"
+  },
+  "dp-510690c76774": {
+   "project": "The Line Ratchathewi",
+   "price": 13000000,
+   "sqm": 55.0,
+   "walk_m": 381,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-the-line-ratchathewi-thanon-phet-buri-bangkok_2655adcc74c9-0611-9d92-42cf-37042089"
+  },
+  "dp-d51fdc0c2005": {
+   "project": "Park Origin Phayathai",
+   "price": 8000000,
+   "sqm": 46.0,
+   "walk_m": 307,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-park-origin-phayathai-thung-phaya-thai-bangkok_990cb0fa8b9d-3a9e-eb62-ffef-d8db9f89"
+  },
+  "dp-66e477646b0e": {
+   "project": "The Room Phayathai",
+   "price": 4950000,
+   "sqm": 27.79,
+   "walk_m": 852,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/condo-for-sale-in-the-room-phayathai-thanon-phaya-thai-bangkok_2c1148168308-040f-6992-8c81-2b71f089"
+  },
+  "dp-9cd75989f375": {
+   "project": "Wittayu Complex",
+   "price": 9800000,
+   "sqm": 86.5,
+   "walk_m": 845,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-wittayu-complex-makkasan-bangkok_86f5a09d409d-b61f-4072-2062-2cca7089"
+  },
+  "dp-e6cc053000f9": {
+   "project": "Baan Ratchathewi",
+   "price": 1590000,
+   "sqm": 25.0,
+   "walk_m": 451,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/condo-for-sale-in-baan-ratchathewi-thung-phaya-thai-bangkok_440c0b48aa7e-7fc1-1192-ecbe-06ff8f89"
+  },
+  "dp-734e20a69eaa": {
+   "project": "Ideo Q Phayathai",
+   "price": 6907216,
+   "sqm": 46.0,
+   "walk_m": 172,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-ideo-q-phayathai-thung-phaya-thai-bangkok_d63a2a9446c1-df30-cc62-c477-3baf8f89"
+  },
+  "dp-ca6433505f92": {
+   "project": "Q Chidlom-Phetchaburi",
+   "price": 7900000,
+   "sqm": 46.0,
+   "walk_m": 819,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-q-chidlom-phetchaburi-makkasan-bangkok_d9f0d3a99c69-96af-1b62-25ed-fe859f89"
+  },
+  "dp-a5b06faaa9c5": {
+   "project": "SHUSH Ratchathewi",
+   "price": 8990000,
+   "sqm": 40.5,
+   "walk_m": 333,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-shush-ratchathewi-thung-phaya-thai-bangkok_d23d8ba6620d-c8fe-3672-e7fd-d17d9f89"
+  },
+  "dp-05a9166a79c8": {
+   "project": "The Extro Phayathai - Rangnam",
+   "price": 7250000,
+   "sqm": 33.0,
+   "walk_m": 831,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-extro-phayathai-rangnam-thanon-phaya-thai-bangkok_dcad61472316-200f-6b52-3dd8-700d9f89"
+  },
+  "dp-e6667eb4e632": {
+   "project": "XT Phayathai",
+   "price": 17000000,
+   "sqm": 86.5,
+   "walk_m": 736,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-xt-phayathai-thanon-phaya-thai-bangkok_ac78d20a5548-6941-9db6-f2fd-5de4744d"
+  },
+  "dp-a806276a2363": {
+   "project": "CONNER Ratchathewi",
+   "price": 11490000,
+   "sqm": 50.22,
+   "walk_m": 511,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-conner-ratchathewi-thanon-phet-buri-bangkok_e15038422dba-2f1e-b172-4cb9-d8bb8f89"
+  },
+  "dp-0f24d50e964e": {
+   "project": "Supalai Premier Ratchathewi",
+   "price": 12000000,
+   "sqm": 70.0,
+   "walk_m": 864,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-supalai-premier-ratchathewi-thanon-phet-buri-bangkok_298351c5c916-cf2e-d682-7de7-6e318f89"
+  },
+  "dp-5224430c9a19": {
+   "project": "Pathumwan Resort",
+   "price": 9000000,
+   "sqm": 78.0,
+   "walk_m": 261,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-pathumwan-resort-thanon-phaya-thai-bangkok_59e70f571212-f7ee-b102-93d6-fa034089"
+  },
+  "dp-347e424bdb4c": {
+   "project": "Payatai Plaza",
+   "price": 5890000,
+   "sqm": 46.0,
+   "walk_m": 914,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-payatai-plaza-thanon-phaya-thai-bangkok_8b8ee3a3e1d7-fbb0-8b92-ef7a-344df089"
+  },
+  "dp-53834c614bfa": {
+   "project": "Ideo Q Phayathai",
+   "price": 18900000,
+   "sqm": 115.88,
+   "walk_m": 172,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-ideo-q-phayathai-thung-phaya-thai-bangkok_b5b9a8d5cc71-ff0e-cc62-ee67-1817c089"
+  },
+  "dp-f594f0669ed2": {
+   "project": "Villa Rachatewi",
+   "price": 11700000,
+   "sqm": 75.0,
+   "walk_m": 267,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-villa-rachatewi-thanon-phaya-thai-bangkok_4697969cc762-d63f-ead2-6c63-5d24a189"
+  },
+  "dp-116d30771584": {
+   "project": "Ideo Q Phayathai",
+   "price": 6490000,
+   "sqm": 46.0,
+   "walk_m": 172,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-ideo-q-phayathai-thung-phaya-thai-bangkok_4b9a0ca78f13-2791-1062-4b96-58467f89"
+  },
+  "dp-d35a2d472cf5": {
+   "project": "Park Origin Phayathai",
+   "price": 7500000,
+   "sqm": 28.1,
+   "walk_m": 307,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/condo-for-sale-in-park-origin-phayathai-thung-phaya-thai-bangkok_2572f058fa21-851e-be72-63a0-d34a9f89"
+  },
+  "dp-b82b4b0cdca6": {
+   "project": "Villa Rachatewi",
+   "price": 6850000,
+   "sqm": 39.33,
+   "walk_m": 267,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-villa-rachatewi-thanon-phaya-thai-bangkok_5d0e22e4f9e1-b95f-9682-b007-8916c089"
+  },
+  "dp-c58f37c616c6": {
+   "project": "Pyne by Sansiri",
+   "price": 10450000,
+   "sqm": 46.0,
+   "walk_m": 538,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-pyne-by-sansiri-thanon-phet-buri-bangkok_a06ef95e6162-2b5f-7152-095b-5e963089"
+  },
+  "dp-228772625f5d": {
+   "project": "Ideo Verve Ratchaprarop",
+   "price": 6300000,
+   "sqm": 86.5,
+   "walk_m": 1202,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-ideo-verve-ratchaprarop-makkasan-bangkok_67093e8f077e-0afe-0672-c9ea-c2e6a089"
+  },
+  "dp-c5e839899aa0": {
+   "project": "Ideo Mobi Phayathai",
+   "price": 4500000,
+   "sqm": 28.1,
+   "walk_m": 300,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/condo-for-sale-in-ideo-mobi-phayathai-thung-phaya-thai-bangkok_206a7b861908-20df-7036-64c9-171663c6"
+  },
+  "dp-f6980063f803": {
+   "project": "Ideo Q Victory",
+   "price": 15000000,
+   "sqm": 56.51,
+   "walk_m": 611,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-ideo-q-victory-thanon-phaya-thai-bangkok_8f7488b1d6ef-a2ff-e292-a2ef-28d02089"
+  },
+  "dp-5b24c416b5b3": {
+   "project": "Ideo Q Victory",
+   "price": 14800000,
+   "sqm": 86.5,
+   "walk_m": 611,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-ideo-q-victory-thanon-phaya-thai-bangkok_87401e600bd0-745e-93e2-456d-d7033089"
+  },
+  "dp-b3947bd0cd9d": {
+   "project": "Q Chidlom-Phetchaburi",
+   "price": 14500000,
+   "sqm": 86.5,
+   "walk_m": 819,
+   "station": "Chit Lom",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-q-chidlom-phetchaburi-makkasan-bangkok_b81e168c9cce-ef7e-19b2-6f5e-ad3f3089"
+  },
+  "dp-b12680c75e3b": {
+   "project": "Baan Pathumwan",
+   "price": 4500000,
+   "sqm": 47.0,
+   "walk_m": 219,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-baan-pathumwan-thung-phaya-thai-bangkok_d197a62f3b17-1e51-9072-a5d0-85c06089"
+  },
+  "dp-59c31b1a7720": {
+   "project": "Ideo Q Victory",
+   "price": 10000000,
+   "sqm": 46.0,
+   "walk_m": 611,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-ideo-q-victory-thanon-phaya-thai-bangkok_6651efa8db43-63f0-2872-0317-a534a189"
+  },
+  "dp-28b18128c2ba": {
+   "project": "Ideo Mobi Rangnam",
+   "price": 6350000,
+   "sqm": 35.6,
+   "walk_m": 1140,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-ideo-mobi-rangnam-thanon-phaya-thai-bangkok_820901e608b0-2b6e-bd36-76c5-f4fb3e5f"
+  },
+  "dp-3f3abe2da039": {
+   "project": "Wish Signature Midtown Siam",
+   "price": 14000000,
+   "sqm": 86.5,
+   "walk_m": 654,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-wish-signature-midtown-siam-thanon-phet-buri-bangkok_f8874a6ee94f-e5cf-4af2-e892-6bd72089"
+  },
+  "dp-e91cb62d9944": {
+   "project": "XT Phayathai",
+   "price": 6300000,
+   "sqm": 46.0,
+   "walk_m": 736,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-xt-phayathai-thanon-phaya-thai-bangkok_a0395628d49b-ce6f-d1f2-b80a-12c82089"
+  },
+  "dp-e26f15422fa7": {
+   "project": "Maestro 14 Siam - Ratchathewi",
+   "price": 5190000,
+   "sqm": 46.0,
+   "walk_m": 730,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-maestro-14-siam-ratchathewi-thanon-phet-buri-bangkok_882dbbc1d594-1101-87d6-8167-2d1de26c"
+  },
+  "dp-62f270e05ec3": {
+   "project": "Supalai Premier Ratchathewi",
+   "price": 5350000,
+   "sqm": 38.0,
+   "walk_m": 864,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-supalai-premier-ratchathewi-thanon-phet-buri-bangkok_76e9e3ff916a-17ce-ea42-266f-05ff8f89"
+  },
+  "dp-4159d2d8eeee": {
+   "project": "The Extro Phayathai - Rangnam",
+   "price": 7290000,
+   "sqm": 46.0,
+   "walk_m": 831,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-extro-phayathai-rangnam-thanon-phaya-thai-bangkok_05bbfa45fe3e-1f1f-db62-aee5-f1589f89"
+  },
+  "dp-c6262035c91b": {
+   "project": "Park Origin Phayathai",
+   "price": 19500000,
+   "sqm": 86.5,
+   "walk_m": 307,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-park-origin-phayathai-thung-phaya-thai-bangkok_6be4f7258cdd-7641-a976-f0af-bfaa85ca"
+  },
+  "dp-140f877d3413": {
+   "project": "Supalai Elite Phayathai",
+   "price": 8990000,
+   "sqm": 70.0,
+   "walk_m": 758,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-supalai-elite-phayathai-thanon-phaya-thai-bangkok_eec9c06a7fef-80ee-f282-52b5-903e8f89"
+  },
+  "dp-14378fad314c": {
+   "project": "The Line Ratchathewi",
+   "price": 6990000,
+   "sqm": 46.0,
+   "walk_m": 381,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-line-ratchathewi-thanon-phet-buri-bangkok_5ccc5d8623bd-1630-9582-9ac2-ed978f89"
+  },
+  "dp-bf57a37852f9": {
+   "project": "Ideo Q Ratchathewi",
+   "price": 6500000,
+   "sqm": 46.0,
+   "walk_m": 427,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-ideo-q-ratchathewi-thanon-phaya-thai-bangkok_85b41a9ea4c5-4e7e-0df2-b68c-23b33089"
+  },
+  "dp-5615deda5f2a": {
+   "project": "WISH Signature II Midtown Siam",
+   "price": 12990000,
+   "sqm": 86.5,
+   "walk_m": 624,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-wish-signature-ii-midtown-siam-thanon-phet-buri-bangkok_2b42dadbacd2-abee-0c72-5e25-63629f89"
+  },
+  "dp-afad95441e61": {
+   "project": "Park Origin Phayathai",
+   "price": 10090000,
+   "sqm": 46.0,
+   "walk_m": 307,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-park-origin-phayathai-thung-phaya-thai-bangkok_26ab1e81ebb9-6f6f-cd42-4bf9-5bff9f89"
+  },
+  "dp-283442e5835c": {
+   "project": "The Address Siam-Ratchathewi",
+   "price": 7972000,
+   "sqm": 46.0,
+   "walk_m": 341,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-address-siam-ratchathewi-thanon-phet-buri-bangkok_7d86021d0233-395e-3b52-ae4e-02738f89"
+  },
+  "dp-1c9222641285": {
+   "project": "Ideo Q Siam-Ratchathewi",
+   "price": 12100000,
+   "sqm": 66.51,
+   "walk_m": 566,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-ideo-q-siam-ratchathewi-thanon-phaya-thai-bangkok_a9be72abf228-a5bf-4ed5-9973-421c3431"
+  },
+  "dp-820555a8b223": {
+   "project": "The Address Siam-Ratchathewi",
+   "price": 18917000,
+   "sqm": 86.5,
+   "walk_m": 341,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-the-address-siam-ratchathewi-thanon-phet-buri-bangkok_176eb23a81c3-bb9f-4e82-7caf-02738f89"
+  },
+  "dp-521012645174": {
+   "project": "Pyne by Sansiri",
+   "price": 13500000,
+   "sqm": 46.0,
+   "walk_m": 538,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-pyne-by-sansiri-thanon-phet-buri-bangkok_fe17355542e0-8fbf-d7f2-4357-80d48089"
+  },
+  "dp-0bbe1d605f77": {
+   "project": "WISH SIGNATURE MIDTOWN SIAM",
+   "price": 9998900,
+   "sqm": 86.5,
+   "walk_m": 556,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-thanon-phet-buri-bangkok_805f935bb614-d5c0-29f5-1577-c85ac728"
+  },
+  "dp-67144b5da225": {
+   "project": "XT Phayathai",
+   "price": 7732000,
+   "sqm": 46.0,
+   "walk_m": 736,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-xt-phayathai-thanon-phaya-thai-bangkok_8edcc6baada8-0870-8592-8dc3-3dff9f89"
+  },
+  "dp-fcc6e8b9dc67": {
+   "project": "SHUSH Ratchathewi",
+   "price": 18580000,
+   "sqm": 86.5,
+   "walk_m": 333,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-shush-ratchathewi-thung-phaya-thai-bangkok_bc04f37e4eb9-ab2f-39f2-716a-59866089"
+  },
+  "dp-4807aa3a5044": {
+   "project": "XT Phayathai",
+   "price": 6990000,
+   "sqm": 46.0,
+   "walk_m": 736,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-xt-phayathai-thanon-phaya-thai-bangkok_1f095d5de89c-d3b0-1ac2-821f-9dff9f89"
+  },
+  "dp-241fff7a20c6": {
+   "project": "The Address Siam-Ratchathewi",
+   "price": 16566000,
+   "sqm": 86.5,
+   "walk_m": 341,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-the-address-siam-ratchathewi-thanon-phet-buri-bangkok_74786969f97e-caff-7a72-e3ff-02738f89"
+  },
+  "dp-10764a1616ca": {
+   "project": "XT Phayathai",
+   "price": 5650000,
+   "sqm": 46.0,
+   "walk_m": 736,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-xt-phayathai-thanon-phaya-thai-bangkok_b9e8fda5c2fe-8a7e-43b2-9303-9dff9f89"
+  },
+  "dp-08af71e6ac22": {
+   "project": "XT Phayathai",
+   "price": 4990000,
+   "sqm": 46.0,
+   "walk_m": 736,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-xt-phayathai-thanon-phaya-thai-bangkok_53f9e71bbabd-3c81-2032-8be4-2eff9f89"
+  },
+  "dp-a80e6753ef37": {
+   "project": "Villa Rachatewi",
+   "price": 9100000,
+   "sqm": 64.0,
+   "walk_m": 267,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-villa-rachatewi-thanon-phaya-thai-bangkok_68a6796d0afd-df61-6c52-9da9-30758089"
+  },
+  "dp-344b8b79a435": {
+   "project": "The Line Ratchathewi",
+   "price": 16640000,
+   "sqm": 86.5,
+   "walk_m": 381,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-the-line-ratchathewi-thanon-phet-buri-bangkok_d5430877d459-321e-a116-7aa5-eb4cd776"
+  },
+  "dp-9c3a2dd63667": {
+   "project": "The Line Ratchathewi",
+   "price": 10150000,
+   "sqm": 33.52,
+   "walk_m": 381,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-line-ratchathewi-thanon-phet-buri-bangkok_2ad209401efe-94ff-f892-d7c0-1cff9f89"
+  },
+  "dp-6162042ad861": {
+   "project": "The Line Ratchathewi",
+   "price": 17900000,
+   "sqm": 86.5,
+   "walk_m": 381,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-the-line-ratchathewi-thanon-phet-buri-bangkok_b42d18df539f-fbb1-7ce6-7ae3-c0d90d3c"
+  },
+  "dp-742a11057fff": {
+   "project": "XT Phayathai",
+   "price": 5290000,
+   "sqm": 46.0,
+   "walk_m": 736,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-xt-phayathai-thanon-phaya-thai-bangkok_ac34261960a4-951e-11e2-deba-7cff9f89"
+  },
+  "dp-69169b0823e5": {
+   "project": "Condolette Ize Ratchathewi",
+   "price": 4800000,
+   "sqm": 31.37,
+   "walk_m": 710,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-condolette-ize-ratchathewi-thanon-phet-buri-bangkok_d37e79469d7f-301f-d372-40d2-6c678f89"
+  },
+  "dp-b3d6f5902d7d": {
+   "project": "Park Origin Ratchathewi",
+   "price": 11720000,
+   "sqm": 34.83,
+   "walk_m": 662,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-park-origin-ratchathewi-thanon-phet-buri-bangkok_423d85f336dd-f4c0-f872-5d6a-5fef1089"
+  },
+  "dp-62640f997be1": {
+   "project": "Wittayu Complex",
+   "price": 4200000,
+   "sqm": 58.0,
+   "walk_m": 845,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-wittayu-complex-makkasan-bangkok_175b5c7f635d-18b1-6192-e7c4-cbb43089"
+  },
+  "dp-4d73517ec7a7": {
+   "project": "WISH Signature II Midtown Siam",
+   "price": 7863860,
+   "sqm": 46.0,
+   "walk_m": 624,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-wish-signature-ii-midtown-siam-thanon-phet-buri-bangkok_6a50c23f439a-05de-2272-31d3-efad1089"
+  },
+  "dp-cc7d0c0f5aa1": {
+   "project": "Ideo Q Ratchathewi",
+   "price": 4990000,
+   "sqm": 46.0,
+   "walk_m": 427,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-ideo-q-ratchathewi-thanon-phaya-thai-bangkok_76fbf26e5425-2250-a1c6-eda8-83190267"
+  },
+  "dp-390dfbdf9be4": {
+   "project": "M Phayathai",
+   "price": 11900000,
+   "sqm": 86.5,
+   "walk_m": 446,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-m-phayathai-thanon-phaya-thai-bangkok_9a67e6806419-1c3f-1732-4284-06057089"
+  },
+  "dp-e955e4dd886d": {
+   "project": "Maestro 14 Siam - Ratchathewi",
+   "price": 11700000,
+   "sqm": 65.0,
+   "walk_m": 730,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-maestro-14-siam-ratchathewi-thanon-phet-buri-bangkok_bf8fcf38b325-ae70-d162-e039-3b69d089"
+  },
+  "dp-59b11715da0d": {
+   "project": "Ideo Q Ratchathewi",
+   "price": 5690000,
+   "sqm": 46.0,
+   "walk_m": 427,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-ideo-q-ratchathewi-thanon-phaya-thai-bangkok_e511ec73f9c3-7efe-3d82-72fb-11468f89"
+  },
+  "dp-ad69ae8f94ff": {
+   "project": "The Address Siam-Ratchathewi",
+   "price": 17517500,
+   "sqm": 86.5,
+   "walk_m": 341,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-the-address-siam-ratchathewi-thanon-phet-buri-bangkok_ed0f4f783e96-c180-a072-60b7-bd8c9f89"
+  },
+  "dp-1cda7a65798b": {
+   "project": "Ideo Q Phayathai",
+   "price": 6950000,
+   "sqm": 46.0,
+   "walk_m": 172,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-ideo-q-phayathai-thung-phaya-thai-bangkok_18e2e01df709-8a40-8c82-b134-a30f8f89"
+  },
+  "dp-6593e68e1d50": {
+   "project": "Park Origin Ratchathewi",
+   "price": 10000000,
+   "sqm": 46.0,
+   "walk_m": 662,
+   "station": "Ratchathewi",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-park-origin-ratchathewi-thanon-phet-buri-bangkok_944ff076d5e9-a86f-3f82-91d0-6f158f89"
+  },
+  "dp-68825b05df8c": {
+   "project": "Noble Revent",
+   "price": 7500000,
+   "sqm": 46.0,
+   "walk_m": 340,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-noble-revent-thanon-phaya-thai-bangkok_36d1a8ec9d3d-2bf1-b062-e81e-43f0a089"
+  },
+  "dp-561f91ef0f99": {
+   "project": "Phayathai Plaza",
+   "price": 5871000,
+   "sqm": 66.0,
+   "walk_m": 84,
+   "station": "Phaya Thai",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-phayathai-plaza-thung-phaya-thai-bangkok_dc18ed668686-bd7e-ac62-310c-f3dde089"
+  },
+  "dp-7955dcebb6b9": {
+   "project": "Focus at Ploenchit",
+   "price": 6040000,
+   "sqm": 47.78,
+   "walk_m": 784,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-focus-at-ploenchit-khlong-toei-bangkok_ab00121523ed-1e9e-b382-276a-fd759f89"
+  },
+  "dp-16cfabce36ac": {
+   "project": "Focus at Ploenchit",
+   "price": 6500000,
+   "sqm": 86.5,
+   "walk_m": 784,
+   "station": "Phloen Chit",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-focus-at-ploenchit-khlong-toei-bangkok_8546d14829c0-e1ee-ef22-d0f7-fc5d7089"
+  },
+  "dp-5a97410c62c6": {
+   "project": "The Bangkok Thanon Sub",
+   "price": 7000000,
+   "sqm": 53.29,
+   "walk_m": 1929,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-bangkok-thanon-sub-si-phraya-bangkok_af43f34a5ddf-b64f-7c82-e621-6c05b089"
+  },
+  "dp-13c01e77ffd7": {
+   "project": "Ashton Chula-Silom",
+   "price": 13840000,
+   "sqm": 56.0,
+   "walk_m": 2113,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-ashton-chula-silom-si-phraya-bangkok_bae8f94005c2-a37e-d382-70b2-9ca77f89"
+  },
+  "dp-50edb26ec45e": {
+   "project": "Vertiq",
+   "price": 8800000,
+   "sqm": 86.5,
+   "walk_m": 1997,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-vertiq-maha-phruettharam-bangkok_e27e823a1325-8d5f-1382-45db-08ad8f89"
+  },
+  "dp-aafb7e72d20b": {
+   "project": "Vertiq",
+   "price": 7250000,
+   "sqm": 86.5,
+   "walk_m": 1997,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-vertiq-maha-phruettharam-bangkok_c62188b83c74-5bb1-4c42-4f27-864a8f89"
+  },
+  "dp-e4f66d6b5d1b": {
+   "project": "Ideo Q Chula - Samyan",
+   "price": 4990000,
+   "sqm": 22.78,
+   "walk_m": 1795,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/condo-for-sale-in-ideo-q-chula-samyan-maha-phruettharam-bangkok_6a87a2e363d1-a960-ed92-a1f4-b67c8f89"
+  },
+  "dp-887af886a53f": {
+   "project": "Ideo Q Chula - Samyan",
+   "price": 4500000,
+   "sqm": 22.0,
+   "walk_m": 1795,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/condo-for-sale-in-ideo-q-chula-samyan-maha-phruettharam-bangkok_2cfbc30d5ec7-f50e-8082-beed-979e8f89"
+  },
+  "dp-7801a7003a37": {
+   "project": "Samyan",
+   "price": 5900000,
+   "sqm": 46.0,
+   "walk_m": 1878,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-wish-at-samyan-maha-phruettharam-bangkok_f447429a5c1f-fc7f-6a72-1928-1308a089"
+  },
+  "dp-253d7de0d8d5": {
+   "project": "Park Origin Chula Samyan",
+   "price": 10900000,
+   "sqm": 86.5,
+   "walk_m": 1964,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-park-origin-chula-samyan-maha-phruettharam-bangkok_c817c2a4fd41-27cf-d892-a83a-590b8f89"
+  },
+  "dp-c3c010a80828": {
+   "project": "Vertiq",
+   "price": 7500000,
+   "sqm": 86.5,
+   "walk_m": 1997,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-vertiq-maha-phruettharam-bangkok_400a93d419ec-daff-0272-b065-a8ae8f89"
+  },
+  "dp-7842c1a27410": {
+   "project": "Park Origin Chula Samyan",
+   "price": 7200000,
+   "sqm": 35.0,
+   "walk_m": 1964,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-park-origin-chula-samyan-maha-phruettharam-bangkok_83ba7313fa0c-54ee-8c32-f1a2-bd4f8f89"
+  },
+  "dp-204cc56cef04": {
+   "project": "Ideo Q Chula - Samyan",
+   "price": 6000000,
+   "sqm": 34.0,
+   "walk_m": 1795,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-ideo-q-chula-samyan-maha-phruettharam-bangkok_4a5d2039d681-aeae-7e62-0786-b65db089"
+  },
+  "dp-e493ba6aedfa": {
+   "project": "Ashton Chula-Silom",
+   "price": 7500000,
+   "sqm": 46.0,
+   "walk_m": 2113,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-ashton-chula-silom-si-phraya-bangkok_340b9808ddd0-29cf-bec2-e776-fa034089"
+  },
+  "dp-d217ac275af4": {
+   "project": "Ashton Chula-Silom",
+   "price": 16000000,
+   "sqm": 55.0,
+   "walk_m": 2113,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-ashton-chula-silom-si-phraya-bangkok_ecc72b10e446-d0c1-d692-f5b6-8d86e089"
+  },
+  "dp-c290b72c2131": {
+   "project": "Park Origin Chula Samyan",
+   "price": 6950000,
+   "sqm": 46.0,
+   "walk_m": 1964,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-park-origin-chula-samyan-maha-phruettharam-bangkok_ad546df4c9b7-8fc1-1492-8b63-6db36089"
+  },
+  "dp-b637f5f82b5b": {
+   "project": "Ashton Chula-Silom",
+   "price": 7600000,
+   "sqm": 35.0,
+   "walk_m": 2113,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-ashton-chula-silom-si-phraya-bangkok_9901f95e8727-d761-d192-ba58-726c8f89"
+  },
+  "dp-0177b87b9610": {
+   "project": "Ashton Chula-Silom",
+   "price": 18900000,
+   "sqm": 86.5,
+   "walk_m": 2113,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-ashton-chula-silom-si-phraya-bangkok_c787267d2cb6-f461-0062-9d13-cd689f89"
+  },
+  "dp-5e1e78ef4dce": {
+   "project": "Ashton Chula-Silom",
+   "price": 16200000,
+   "sqm": 86.5,
+   "walk_m": 2113,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-ashton-chula-silom-si-phraya-bangkok_7e1724fbf340-75d0-dd16-b46d-7beb51ff"
+  },
+  "dp-cd49615fb08d": {
+   "project": "Ashton Chula-Silom",
+   "price": 6700000,
+   "sqm": 28.1,
+   "walk_m": 2113,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/condo-for-sale-in-ashton-chula-silom-si-phraya-bangkok_34651235da32-73df-ef92-797c-ac9d1089"
+  },
+  "dp-a21dc7cd218e": {
+   "project": "Ashton Chula-Silom",
+   "price": 8300000,
+   "sqm": 32.0,
+   "walk_m": 2113,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-ashton-chula-silom-si-phraya-bangkok_b6cb89fcada6-fef0-b472-ea59-e204a089"
+  },
+  "dp-b3725139538e": {
+   "project": "Park Origin Chula Samyan",
+   "price": 7200000,
+   "sqm": 46.0,
+   "walk_m": 1964,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-park-origin-chula-samyan-maha-phruettharam-bangkok_7b4c54581c13-fbb1-f672-be83-d5c96089"
+  },
+  "dp-657635410028": {
+   "project": "Ashton Chula-Silom",
+   "price": 14500000,
+   "sqm": 57.5,
+   "walk_m": 2113,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-ashton-chula-silom-si-phraya-bangkok_d93fb8db0bda-4011-9692-3e9e-9accb089"
+  },
+  "dp-ac46ab871174": {
+   "project": "Whizdom Craftz Samyan",
+   "price": 17430112,
+   "sqm": 197.1,
+   "walk_m": 1871,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-whizdom-craftz-samyan-maha-phruettharam-bangkok_0b7c9acd923f-40f0-eb42-8f46-e54f4089"
+  },
+  "dp-0879dbf6c527": {
+   "project": "Ideo Q Chula - Samyan",
+   "price": 6390000,
+   "sqm": 28.1,
+   "walk_m": 1795,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/condo-for-sale-in-ideo-q-chula-samyan-maha-phruettharam-bangkok_59ce410b8a33-99ff-3982-e766-7bee8f89"
+  },
+  "dp-e8ea9223f7e8": {
+   "project": "Whizdom Craftz Samyan",
+   "price": 15105506,
+   "sqm": 86.5,
+   "walk_m": 1871,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-whizdom-craftz-samyan-maha-phruettharam-bangkok_12ec6edfde8e-3b61-2802-84dd-834f4089"
+  },
+  "dp-430d3a6d900b": {
+   "project": "Siamese Surawong",
+   "price": 5200000,
+   "sqm": 46.0,
+   "walk_m": 2070,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-siamese-surawong-si-phraya-bangkok_624c83cad185-992e-1946-22a9-579e9d51"
+  },
+  "dp-d7201350070e": {
+   "project": "The Nest Chula-Samyan",
+   "price": 6580005,
+   "sqm": 46.0,
+   "walk_m": 2023,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-nest-chula-samyan-maha-phruettharam-bangkok_5a60d3978e92-42cf-f752-2ba2-367a6089"
+  },
+  "dp-ca950a8135fd": {
+   "project": "Park Origin Chula Samyan",
+   "price": 11990000,
+   "sqm": 86.5,
+   "walk_m": 1964,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-park-origin-chula-samyan-maha-phruettharam-bangkok_7bbdc9528740-649f-5f82-b032-27c28f89"
+  },
+  "dp-3932e3a9c348": {
+   "project": "Culture Chula",
+   "price": 14200000,
+   "sqm": 86.5,
+   "walk_m": 1736,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-culture-chula-si-phraya-bangkok_fc8d38f9cabd-3a7f-4282-7237-820ce089"
+  },
+  "dp-cc686ec61659": {
+   "project": "Ideo Q Chula - Samyan",
+   "price": 6200000,
+   "sqm": 29.0,
+   "walk_m": 1795,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/condo-for-sale-in-ideo-q-chula-samyan-maha-phruettharam-bangkok_ae5dd7ae7c47-df90-f882-7db9-f67d9f89"
+  },
+  "dp-5634ba41a981": {
+   "project": "Park Origin Chula Samyan",
+   "price": 16000000,
+   "sqm": 197.1,
+   "walk_m": 1964,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/3-bedroom-condo-for-sale-in-park-origin-chula-samyan-maha-phruettharam-bangkok_0fb0f1d4c4e8-840e-4062-2b91-9f7c9f89"
+  },
+  "dp-e03761acc15f": {
+   "project": "CHARN ISSARA TOWER 1",
+   "price": 2600000,
+   "sqm": 28.1,
+   "walk_m": 1750,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/condo-for-sale-in-charn-issara-tower-1-suriyawong-bangkok_d340aa5ed97e-d6b0-f882-4b11-3a109f89"
+  },
+  "dp-a094b0bf470e": {
+   "project": "Siamese Surawong",
+   "price": 4990000,
+   "sqm": 46.0,
+   "walk_m": 2070,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-siamese-surawong-si-phraya-bangkok_eb0d04822422-c541-4572-47e1-9c5ad089"
+  },
+  "dp-e8e14aaaa7da": {
+   "project": "The Nest Chula-Samyan",
+   "price": 6396131,
+   "sqm": 46.0,
+   "walk_m": 2023,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-nest-chula-samyan-maha-phruettharam-bangkok_5d2546902bab-19df-1832-2ba2-367a6089"
+  },
+  "dp-26b07c97e2df": {
+   "project": "Park Origin Chula Samyan",
+   "price": 13802000,
+   "sqm": 60.0,
+   "walk_m": 1964,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-park-origin-chula-samyan-maha-phruettharam-bangkok_192ab46636bf-63be-1262-4ff0-bdd98f89"
+  },
+  "dp-a70cfb8b3e74": {
+   "project": "Siamese Surawong",
+   "price": 6800000,
+   "sqm": 46.0,
+   "walk_m": 2070,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-siamese-surawong-si-phraya-bangkok_1d791ce40792-d631-d212-2ba2-367a6089"
+  },
+  "dp-d47c741f114c": {
+   "project": "The Nest Chula-Samyan",
+   "price": 5650463,
+   "sqm": 29.2,
+   "walk_m": 2023,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-the-nest-chula-samyan-maha-phruettharam-bangkok_1b96e3b8e251-f3fe-c822-2ba2-367a6089"
+  },
+  "dp-4ca6bf3641c0": {
+   "project": "Ideo Q Chula - Samyan",
+   "price": 14300000,
+   "sqm": 86.5,
+   "walk_m": 1795,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-ideo-q-chula-samyan-maha-phruettharam-bangkok_8555a2456e2e-988e-7f92-2b30-2d46a189"
+  },
+  "dp-5fb5e2eacf17": {
+   "project": "Ideo Q Chula - Samyan",
+   "price": 5850000,
+   "sqm": 46.0,
+   "walk_m": 1795,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-ideo-q-chula-samyan-maha-phruettharam-bangkok_a345b85e0c06-9b8f-9b72-6de5-f2971089"
+  },
+  "dp-6f36d7fc9e84": {
+   "project": "Ideo Chula - Samyan",
+   "price": 11340206,
+   "sqm": 86.5,
+   "walk_m": 2046,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/2-bedroom-condo-for-sale-in-ideo-chula-samyan-si-phraya-bangkok_10878e28f818-a8f0-d372-d89a-e404e089"
+  },
+  "dp-1581d257aeca": {
+   "project": "Vertiq",
+   "price": 6900000,
+   "sqm": 46.0,
+   "walk_m": 1997,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-vertiq-maha-phruettharam-bangkok_f73c427e5aa4-6910-3562-9a47-e588e089"
+  },
+  "dp-53999f53af18": {
+   "project": "Ashton Chula-Silom",
+   "price": 6990000,
+   "sqm": 46.0,
+   "walk_m": 2113,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-ashton-chula-silom-si-phraya-bangkok_5d324509f140-eb80-79a2-c9f4-b7d09f89"
+  },
+  "dp-537f5c4cfaf8": {
+   "project": "Park Origin Chula Samyan",
+   "price": 13090000,
+   "sqm": 46.0,
+   "walk_m": 1964,
+   "station": "Siam",
+   "source": "dotproperty",
+   "url": "https://www.dotproperty.co.th/en/ads/1-bedroom-condo-for-sale-in-park-origin-chula-samyan-maha-phruettharam-bangkok_a4aa3ce27e26-4bc1-3472-bf63-fa3a9f89"
+  }
+ }
+}
