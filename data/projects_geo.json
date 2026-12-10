@@ -1708,5 +1708,15 @@
   "osm_type": "building:apartments",
   "overlap": 3,
   "dist_to_anchor_m": 1462
+ },
+ "Baan Pathumwan": {
+  "status": "missing"
+ },
+ "Le Premier 1": {
+  "status": "ok",
+  "lat": 13.7375784,
+  "lng": 100.5625358,
+  "osm_name": "Le Premier",
+  "dist_to_anchor_m": 3170
  }
 }
