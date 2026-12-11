@@ -1718,5 +1718,32 @@
   "lng": 100.5625358,
   "osm_name": "Le Premier",
   "dist_to_anchor_m": 3170
+ },
+ "Baan Kasemsan 1": {
+  "status": "ok",
+  "lat": 13.7486943,
+  "lng": 100.5294115,
+  "osm_name": "Baan Kasemsan 1",
+  "osm_type": "building:yes",
+  "overlap": 2,
+  "dist_to_anchor_m": 617
+ },
+ "Inter Lux Premier Sukhumvit 13": {
+  "status": "missing"
+ },
+ "Noble Ambience Sarasin": {
+  "status": "missing"
+ },
+ "Supreme Condo Ratchawithi 3": {
+  "status": "missing"
+ },
+ "The Heritage": {
+  "status": "ok",
+  "lat": 13.738593,
+  "lng": 100.5556784,
+  "osm_name": "The Heritage",
+  "osm_type": "building:apartments",
+  "overlap": 1,
+  "dist_to_anchor_m": 2435
  }
 }
