@@ -1745,5 +1745,26 @@
   "osm_type": "building:apartments",
   "overlap": 1,
   "dist_to_anchor_m": 2435
+ },
+ "Grand Diamond Pratunam": {
+  "status": "ok",
+  "lat": 13.7500018,
+  "lng": 100.5383513,
+  "osm_name": "grand diamond hotel",
+  "osm_type": "tourism:hotel",
+  "overlap": 2,
+  "dist_to_anchor_m": 546
+ },
+ "The Crest Sukhumvit 24": {
+  "status": "ok",
+  "lat": 13.7291786,
+  "lng": 100.5660851,
+  "osm_name": "The Crest Sukhumvit 24",
+  "osm_type": "building:apartments",
+  "overlap": 3,
+  "dist_to_anchor_m": 3904
+ },
+ "The Pentacles": {
+  "status": "missing"
  }
 }
