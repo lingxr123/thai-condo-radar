@@ -1766,5 +1766,30 @@
  },
  "The Pentacles": {
   "status": "missing"
+ },
+ "Circle Rein Sukhumvit 12": {
+  "status": "ok",
+  "lat": 13.7356268,
+  "lng": 100.5577565,
+  "osm_name": "Circle Rein",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 2773
+ },
+ "Wilshire Sukhumvit 22": {
+  "status": "ok",
+  "lat": 13.7282103,
+  "lng": 100.5646222,
+  "osm_name": "Wilshire",
+  "osm_type": "building:apartments",
+  "overlap": 1,
+  "dist_to_anchor_m": 3825
+ },
+ "Lumpini Suite Sukhumvit 41": {
+  "status": "ok",
+  "lat": 13.7299121,
+  "lng": 100.5721293,
+  "osm_name": "Lumpini Suite",
+  "dist_to_anchor_m": 4448
  }
 }
