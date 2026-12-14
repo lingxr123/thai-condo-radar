@@ -1791,5 +1791,23 @@
   "lng": 100.5721293,
   "osm_name": "Lumpini Suite",
   "dist_to_anchor_m": 4448
+ },
+ "Sithakarn Condominium": {
+  "status": "ok",
+  "lat": 13.7510812,
+  "lng": 100.5255956,
+  "osm_name": "Charoenphol Condominium",
+  "osm_type": "building:residential",
+  "overlap": 1,
+  "dist_to_anchor_m": 1102
+ },
+ "The Prime Suites": {
+  "status": "ok",
+  "lat": 13.7326901,
+  "lng": 100.5630384,
+  "osm_name": "Prime Suites Condominium",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 3430
  }
 }
