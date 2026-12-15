@@ -1809,5 +1809,17 @@
   "osm_type": "building:apartments",
   "overlap": 2,
   "dist_to_anchor_m": 3430
+ },
+ "Chidlom Place": {
+  "status": "missing"
+ },
+ "Renova Residences Chidlom": {
+  "status": "ok",
+  "lat": 13.7456129,
+  "lng": 100.549646,
+  "osm_name": "Renova Residence",
+  "osm_type": "building:apartments",
+  "overlap": 1,
+  "dist_to_anchor_m": 1618
  }
 }
