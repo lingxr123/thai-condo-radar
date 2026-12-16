@@ -1821,5 +1821,23 @@
   "osm_type": "building:apartments",
   "overlap": 1,
   "dist_to_anchor_m": 1618
+ },
+ "Acadamia Grand Tower": {
+  "status": "ok",
+  "lat": 13.7298281,
+  "lng": 100.5726243,
+  "osm_name": "Acadamia Grand Tower",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 4501
+ },
+ "Le Cote Sukhumvit 14": {
+  "status": "ok",
+  "lat": 13.7362256,
+  "lng": 100.5602055,
+  "osm_name": "Le Côté",
+  "osm_type": "building:apartments",
+  "overlap": 1,
+  "dist_to_anchor_m": 2987
  }
 }
