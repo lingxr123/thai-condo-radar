@@ -1839,5 +1839,8 @@
   "osm_type": "building:apartments",
   "overlap": 1,
   "dist_to_anchor_m": 2987
+ },
+ "The Rich Ploenchit Nana": {
+  "status": "missing"
  }
 }
