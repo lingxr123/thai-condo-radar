@@ -1842,5 +1842,26 @@
  },
  "The Rich Ploenchit Nana": {
   "status": "missing"
+ },
+ "Happy Park Ploenchit": {
+  "status": "ok",
+  "lat": 13.7473109,
+  "lng": 100.5514602,
+  "osm_name": "Park Ploenchit",
+  "osm_type": "building:yes",
+  "overlap": 2,
+  "dist_to_anchor_m": 1812
+ },
+ "Liv 5": {
+  "status": "missing"
+ },
+ "Trapezo Sukhumvit 16": {
+  "status": "ok",
+  "lat": 13.725688,
+  "lng": 100.5619901,
+  "osm_name": "Trapezo",
+  "osm_type": "building:apartments",
+  "overlap": 1,
+  "dist_to_anchor_m": 3754
  }
 }
