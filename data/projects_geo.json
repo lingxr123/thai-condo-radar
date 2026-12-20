@@ -1863,5 +1863,20 @@
   "osm_type": "building:apartments",
   "overlap": 1,
   "dist_to_anchor_m": 3754
+ },
+ "Le Raffine Sukhumvit 39": {
+  "status": "ok",
+  "lat": 13.7332838,
+  "lng": 100.5704656,
+  "osm_name": "Le Raffiné 39",
+  "osm_type": "building:yes",
+  "overlap": 2,
+  "dist_to_anchor_m": 4137
+ },
+ "Petch 9 Tower": {
+  "status": "missing"
+ },
+ "The Bangkok Sukhumvit 43": {
+  "status": "missing"
  }
 }
