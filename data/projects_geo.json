@@ -1878,5 +1878,15 @@
  },
  "The Bangkok Sukhumvit 43": {
   "status": "missing"
+ },
+ "Belgravia Residence Sukhumvit 301": {
+  "status": "missing"
+ },
+ "Urbana Sukhumvit 15": {
+  "status": "ok",
+  "lat": 13.7447754,
+  "lng": 100.5585697,
+  "osm_name": "69 Urbana",
+  "dist_to_anchor_m": 2586
  }
 }
