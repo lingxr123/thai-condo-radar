@@ -1888,5 +1888,35 @@
   "lng": 100.5585697,
   "osm_name": "69 Urbana",
   "dist_to_anchor_m": 2586
+ },
+ "Citi Resort Sukhumvit 49": {
+  "status": "ok",
+  "lat": 13.7311317,
+  "lng": 100.5754273,
+  "osm_name": "Citi Resort Sukhumvit 49",
+  "osm_type": "building:apartments",
+  "overlap": 4,
+  "dist_to_anchor_m": 4723
+ },
+ "Noble House Ruamrudee": {
+  "status": "ok",
+  "lat": 13.7395128,
+  "lng": 100.549017,
+  "osm_name": "Noble House Ruamrudee",
+  "osm_type": "building:yes",
+  "overlap": 3,
+  "dist_to_anchor_m": 1736
+ },
+ "Pathumwan Place": {
+  "status": "missing"
+ },
+ "Ruamjai Heights": {
+  "status": "ok",
+  "lat": 13.7470933,
+  "lng": 100.5588114,
+  "osm_name": "Ruamjai Heights",
+  "osm_type": "building:yes",
+  "overlap": 2,
+  "dist_to_anchor_m": 2605
  }
 }
