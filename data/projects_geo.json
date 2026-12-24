@@ -1918,5 +1918,26 @@
   "osm_type": "building:yes",
   "overlap": 2,
   "dist_to_anchor_m": 2605
+ },
+ "Baan Rajthevee Vill": {
+  "status": "missing"
+ },
+ "Fraser Suites Sukhumvit": {
+  "status": "ok",
+  "lat": 13.7456248,
+  "lng": 100.5565953,
+  "osm_name": "Fraser Suites Sukhumvit",
+  "osm_type": "tourism:hotel",
+  "overlap": 3,
+  "dist_to_anchor_m": 2367
+ },
+ "New House": {
+  "status": "ok",
+  "lat": 13.7454499,
+  "lng": 100.5455202,
+  "osm_name": "New House Condominium",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 1176
  }
 }

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23 03:05:51",
+ "fetched_at": "2026-12-24 03:03:12",
  "anchor": {
   "name": "Siam Paragon",
   "lat": 13.7466,
@@ -7,13 +7,30 @@
  },
  "radius_m": 2000,
  "projects": {
+  "28chidlom": {
+   "name": "28 Chidlom",
+   "n": 29,
+   "rent_min": 40000,
+   "rent_med": 80000,
+   "rent_max": 120000,
+   "sqm_med": 45.0,
+   "lat": 13.746839,
+   "lng": 100.5438412,
+   "sources": [
+    "dotproperty-rent",
+    "livinginsider-rent"
+   ],
+   "walk_m": 315,
+   "walk_min": 4.2,
+   "station": "Chit Lom"
+  },
   "nobleploenchit": {
    "name": "Noble Ploenchit",
-   "n": 53,
+   "n": 62,
    "rent_min": 29500,
-   "rent_med": 45000,
-   "rent_max": 120000,
-   "sqm_med": 54.5,
+   "rent_med": 49000,
+   "rent_max": 140000,
+   "sqm_med": 110.5,
    "lat": 13.7443512,
    "lng": 100.5485517,
    "sources": [
@@ -26,11 +43,11 @@
   },
   "atheneeresidence": {
    "name": "Athenee Residence",
-   "n": 5,
-   "rent_min": 130000,
-   "rent_med": 130000,
-   "rent_max": 140000,
-   "sqm_med": 178.0,
+   "n": 9,
+   "rent_min": 75000,
+   "rent_med": 107500,
+   "rent_max": 130000,
+   "sqm_med": 136.5,
    "lat": 13.7417379,
    "lng": 100.5494451,
    "sources": [
@@ -41,29 +58,12 @@
    "walk_min": 9.7,
    "station": "Phloen Chit"
   },
-  "o2hip": {
-   "name": "O2 Hip",
-   "n": 2,
-   "rent_min": 60000,
-   "rent_med": 60000,
-   "rent_max": 60000,
-   "sqm_med": null,
-   "lat": 13.7449917,
-   "lng": 100.5494762,
-   "sources": [
-    "dotproperty-rent",
-    "livinginsider-rent"
-   ],
-   "walk_m": 303,
-   "walk_min": 4.0,
-   "station": "Phloen Chit"
-  },
   "craftploenchit": {
    "name": "Craft Ploenchit",
-   "n": 7,
-   "rent_min": 30000,
-   "rent_med": 42290,
-   "rent_max": 70000,
+   "n": 4,
+   "rent_min": 39580,
+   "rent_med": 45000,
+   "rent_max": 60000,
    "sqm_med": 47.3,
    "lat": 13.7451484,
    "lng": 100.5498196,
@@ -74,23 +74,6 @@
    "walk_m": null,
    "walk_min": null,
    "station": null
-  },
-  "28chidlom": {
-   "name": "28 Chidlom",
-   "n": 24,
-   "rent_min": 42000,
-   "rent_med": 55000,
-   "rent_max": 98000,
-   "sqm_med": 38.0,
-   "lat": 13.746839,
-   "lng": 100.5438412,
-   "sources": [
-    "dotproperty-rent",
-    "livinginsider-rent"
-   ],
-   "walk_m": 315,
-   "walk_min": 4.2,
-   "station": "Chit Lom"
   },
   "theresidencesatthestregisbangkok": {
    "name": "The Residences at the St Regis Bangkok",
@@ -108,28 +91,113 @@
    "walk_min": null,
    "station": null
   },
-  "therajdamri": {
-   "name": "The Rajdamri",
-   "n": 5,
-   "rent_min": 26000,
-   "rent_med": 75000,
-   "rent_max": 75000,
-   "sqm_med": 67.0,
-   "lat": 13.7397036,
-   "lng": 100.5410165,
+  "tonsononeresidence": {
+   "name": "Tonson One Residence",
+   "n": 6,
+   "rent_min": 90000,
+   "rent_med": 157500,
+   "rent_max": 180000,
+   "sqm_med": 66.0,
+   "lat": 13.742295,
+   "lng": 100.5456437,
    "sources": [
     "dotproperty-rent",
     "livinginsider-rent"
    ],
-   "walk_m": 749,
-   "walk_min": 10.0,
+   "walk_m": 280,
+   "walk_min": 3.7,
    "station": "Chit Lom"
+  },
+  "scopelangsuan": {
+   "name": "Scope Langsuan",
+   "n": 6,
+   "rent_min": 180000,
+   "rent_med": 180000,
+   "rent_max": 380000,
+   "sqm_med": 84.0,
+   "lat": 13.7424491,
+   "lng": 100.5441013,
+   "sources": [
+    "dotproperty-rent",
+    "livinginsider-rent"
+   ],
+   "walk_m": 179,
+   "walk_min": 2.4,
+   "station": "Chit Lom"
+  },
+  "theparkchidlom": {
+   "name": "The Park Chidlom",
+   "n": 6,
+   "rent_min": 90000,
+   "rent_med": 180000,
+   "rent_max": 220000,
+   "sqm_med": 385.0,
+   "lat": 13.7476392,
+   "lng": 100.5453318,
+   "sources": [
+    "dotproperty-rent",
+    "livinginsider-rent"
+   ],
+   "walk_m": 440,
+   "walk_min": 5.9,
+   "station": "Chit Lom"
+  },
+  "theaddresschidlom": {
+   "name": "The Address Chidlom",
+   "n": 10,
+   "rent_min": 25000,
+   "rent_med": 35000,
+   "rent_max": 60000,
+   "sqm_med": 82.0,
+   "lat": 13.7481112,
+   "lng": 100.545873,
+   "sources": [
+    "dotproperty-rent",
+    "livinginsider-rent"
+   ],
+   "walk_m": 583,
+   "walk_min": 7.8,
+   "station": "Chit Lom"
+  },
+  "ideoqvictory": {
+   "name": "Ideo Q Victory",
+   "n": 4,
+   "rent_min": 21500,
+   "rent_med": 25000,
+   "rent_max": 27000,
+   "sqm_med": 30.0,
+   "lat": 13.7622971,
+   "lng": 100.537315,
+   "sources": [
+    "dotproperty-rent",
+    "livinginsider-rent"
+   ],
+   "walk_m": 611,
+   "walk_min": 8.2,
+   "station": "Phaya Thai"
+  },
+  "noblerevent": {
+   "name": "Noble Revent",
+   "n": 23,
+   "rent_min": 19500,
+   "rent_med": 23500,
+   "rent_max": 28000,
+   "sqm_med": null,
+   "lat": 13.7571489,
+   "lng": 100.5353171,
+   "sources": [
+    "dotproperty-rent",
+    "livinginsider-rent"
+   ],
+   "walk_m": 340,
+   "walk_min": 4.5,
+   "station": "Phaya Thai"
   },
   "xtphayathai": {
    "name": "Xt Phayathai",
-   "n": 14,
+   "n": 12,
    "rent_min": 20000,
-   "rent_med": 24000,
+   "rent_med": 22000,
    "rent_max": 52000,
    "sqm_med": 42.0,
    "lat": 13.7576135,
@@ -142,81 +210,13 @@
    "walk_min": 9.8,
    "station": "Phaya Thai"
   },
-  "thelineratchathewi": {
-   "name": "The Line Ratchathewi",
-   "n": 8,
-   "rent_min": 20000,
-   "rent_med": 22950,
-   "rent_max": 57000,
-   "sqm_med": null,
-   "lat": 13.7521021,
-   "lng": 100.5333615,
-   "sources": [
-    "dotproperty-rent",
-    "livinginsider-rent"
-   ],
-   "walk_m": 381,
-   "walk_min": 5.1,
-   "station": "Ratchathewi"
-  },
-  "theextrophayathairangnam": {
-   "name": "The Extro Phayathai Rangnam",
-   "n": 2,
-   "rent_min": 29000,
-   "rent_med": 29000,
-   "rent_max": 29000,
-   "sqm_med": null,
-   "lat": 13.760678,
-   "lng": 100.5395183,
-   "sources": [
-    "dotproperty-rent",
-    "livinginsider-rent"
-   ],
-   "walk_m": 831,
-   "walk_min": 11.1,
-   "station": "Phaya Thai"
-  },
-  "ideoqvictory": {
-   "name": "Ideo Q Victory",
-   "n": 5,
-   "rent_min": 24000,
-   "rent_med": 25000,
-   "rent_max": 30000,
-   "sqm_med": 32.5,
-   "lat": 13.7622971,
-   "lng": 100.537315,
-   "sources": [
-    "dotproperty-rent",
-    "livinginsider-rent"
-   ],
-   "walk_m": 611,
-   "walk_min": 8.2,
-   "station": "Phaya Thai"
-  },
-  "ideoqsiamratchathewi": {
-   "name": "Ideo Q Siam Ratchathewi",
-   "n": 29,
-   "rent_min": 18000,
-   "rent_med": 21000,
-   "rent_max": 36000,
-   "sqm_med": 42.5,
-   "lat": 13.7528987,
-   "lng": 100.5338567,
-   "sources": [
-    "dotproperty-rent",
-    "livinginsider-rent"
-   ],
-   "walk_m": 566,
-   "walk_min": 7.5,
-   "station": "Ratchathewi"
-  },
   "theroomphayathai": {
    "name": "The Room Phayathai",
-   "n": 4,
-   "rent_min": 18000,
-   "rent_med": 19000,
+   "n": 2,
+   "rent_min": 20000,
+   "rent_med": 20000,
    "rent_max": 20000,
-   "sqm_med": 28.5,
+   "sqm_med": 29.0,
    "lat": 13.7569776,
    "lng": 100.5409794,
    "sources": [
@@ -229,11 +229,11 @@
   },
   "theaddresssiamratchathewi": {
    "name": "The Address Siam Ratchathewi",
-   "n": 11,
+   "n": 13,
    "rent_min": 27000,
-   "rent_med": 32500,
-   "rent_max": 66000,
-   "sqm_med": 35.0,
+   "rent_med": 35000,
+   "rent_max": 70000,
+   "sqm_med": null,
    "lat": 13.7524807,
    "lng": 100.5302777,
    "sources": [
@@ -244,30 +244,30 @@
    "walk_min": 4.5,
    "station": "Ratchathewi"
   },
-  "ideoqphayathai": {
-   "name": "Ideo Q Phayathai",
-   "n": 23,
-   "rent_min": 19000,
-   "rent_med": 23000,
-   "rent_max": 35000,
-   "sqm_med": 50.0,
-   "lat": 13.7558257,
-   "lng": 100.5325095,
+  "ideoqsiamratchathewi": {
+   "name": "Ideo Q Siam Ratchathewi",
+   "n": 26,
+   "rent_min": 18000,
+   "rent_med": 20000,
+   "rent_max": 36000,
+   "sqm_med": 35.0,
+   "lat": 13.7528987,
+   "lng": 100.5338567,
    "sources": [
     "dotproperty-rent",
     "livinginsider-rent"
    ],
-   "walk_m": 172,
-   "walk_min": 2.3,
-   "station": "Phaya Thai"
+   "walk_m": 566,
+   "walk_min": 7.5,
+   "station": "Ratchathewi"
   },
   "villarachatewi": {
    "name": "Villa Rachatewi",
-   "n": 21,
-   "rent_min": 20000,
-   "rent_med": 30000,
+   "n": 24,
+   "rent_min": 18000,
+   "rent_med": 28000,
    "rent_max": 50000,
-   "sqm_med": null,
+   "sqm_med": 64.5,
    "lat": 13.7525852,
    "lng": 100.5365875,
    "sources": [
@@ -278,29 +278,47 @@
    "walk_min": 3.6,
    "station": "Phaya Thai"
   },
-  "pynebysansiri": {
-   "name": "Pyne by Sansiri",
-   "n": 4,
-   "rent_min": 40000,
-   "rent_med": 40000,
-   "rent_max": 40000,
-   "sqm_med": 67.0,
-   "lat": 13.734951,
-   "lng": 100.546871,
+  "ideoqphayathai": {
+   "name": "Ideo Q Phayathai",
+   "n": 22,
+   "rent_min": 19000,
+   "rent_med": 22000,
+   "rent_max": 35000,
+   "sqm_med": null,
+   "lat": 13.7558257,
+   "lng": 100.5325095,
    "sources": [
+    "dotproperty-rent",
     "livinginsider-rent"
    ],
-   "walk_m": 538,
-   "walk_min": 7.2,
+   "walk_m": 172,
+   "walk_min": 2.3,
+   "station": "Phaya Thai"
+  },
+  "thelineratchathewi": {
+   "name": "The Line Ratchathewi",
+   "n": 7,
+   "rent_min": 20000,
+   "rent_med": 22000,
+   "rent_max": 57000,
+   "sqm_med": 57.5,
+   "lat": 13.7521021,
+   "lng": 100.5333615,
+   "sources": [
+    "dotproperty-rent",
+    "livinginsider-rent"
+   ],
+   "walk_m": 381,
+   "walk_min": 5.1,
    "station": "Ratchathewi"
   },
   "ashtonchulasilom": {
    "name": "Ashton Chula-Silom",
-   "n": 15,
+   "n": 11,
    "rent_min": 23000,
-   "rent_med": 52500,
-   "rent_max": 68000,
-   "sqm_med": 62.0,
+   "rent_med": 60000,
+   "rent_max": 75000,
+   "sqm_med": 65.0,
    "lat": 13.731303,
    "lng": 100.531019,
    "sources": [
@@ -312,10 +330,10 @@
   },
   "ideoqchulasamyan": {
    "name": "Ideo Q Chula - Samyan",
-   "n": 15,
-   "rent_min": 20000,
+   "n": 19,
+   "rent_min": 18000,
    "rent_med": 24000,
-   "rent_max": 29000,
+   "rent_max": 47000,
    "sqm_med": null,
    "lat": 13.733183,
    "lng": 100.526329,
@@ -328,10 +346,10 @@
   },
   "parkoriginchulasamyan": {
    "name": "Park Origin Chula Samyan",
-   "n": 4,
-   "rent_min": 23000,
-   "rent_med": 27500,
-   "rent_max": 31000,
+   "n": 5,
+   "rent_min": 22000,
+   "rent_med": 23000,
+   "rent_max": 25000,
    "sqm_med": null,
    "lat": 13.73532,
    "lng": 100.522237,
@@ -340,6 +358,22 @@
    ],
    "walk_m": 1964,
    "walk_min": 26.2,
+   "station": "Siam"
+  },
+  "culturechula": {
+   "name": "Culture Chula",
+   "n": 1,
+   "rent_min": 32000,
+   "rent_med": 32000,
+   "rent_max": 32000,
+   "sqm_med": null,
+   "lat": 13.731162,
+   "lng": 100.532423,
+   "sources": [
+    "dotproperty-rent"
+   ],
+   "walk_m": 1736,
+   "walk_min": 23.1,
    "station": "Siam"
   },
   "wishsamyan": {
@@ -360,10 +394,10 @@
   },
   "ideochulasamyan": {
    "name": "Ideo Chula - Samyan",
-   "n": 8,
-   "rent_min": 20000,
-   "rent_med": 25000,
-   "rent_max": 50000,
+   "n": 2,
+   "rent_min": 25000,
+   "rent_med": 25500,
+   "rent_max": 26000,
    "sqm_med": null,
    "lat": 13.731756,
    "lng": 100.525011,
@@ -374,205 +408,29 @@
    "walk_min": 27.3,
    "station": "Siam"
   },
-  "culturechula": {
-   "name": "Culture Chula",
-   "n": 6,
-   "rent_min": 35000,
-   "rent_med": 52500,
-   "rent_max": 57000,
-   "sqm_med": null,
-   "lat": 13.731162,
-   "lng": 100.532423,
-   "sources": [
-    "dotproperty-rent"
-   ],
-   "walk_m": 1736,
-   "walk_min": 23.1,
-   "station": "Siam"
-  },
-  "thenestchulasamyan": {
-   "name": "The Nest Chula-Samyan",
-   "n": 2,
-   "rent_min": 23000,
-   "rent_med": 28500,
-   "rent_max": 34000,
-   "sqm_med": null,
-   "lat": 13.732704,
-   "lng": 100.524599,
-   "sources": [
-    "dotproperty-rent"
-   ],
-   "walk_m": 2023,
-   "walk_min": 27.0,
-   "station": "Siam"
-  },
-  "forrentcondoparkoriginchulasamyanmrtsamyancx90401": {
-   "name": "FOR RENT Condo Park Origin Chula-Samyan MRT-Sam Yan CX-90401",
-   "n": 1,
-   "rent_min": 30000,
-   "rent_med": 30000,
-   "rent_max": 30000,
-   "sqm_med": null,
-   "lat": 13.735302,
-   "lng": 100.522373,
-   "sources": [
-    "dotproperty-rent"
-   ],
-   "walk_m": null,
-   "walk_min": null,
-   "station": null
-  },
-  "forrentcondoparkoriginchulasamyanmrtsamyancx137481": {
-   "name": "FOR RENT Condo Park Origin Chula-Samyan MRT-Sam Yan CX-137481",
-   "n": 1,
-   "rent_min": 35000,
-   "rent_med": 35000,
-   "rent_max": 35000,
-   "sqm_med": null,
-   "lat": 13.735302,
-   "lng": 100.522373,
-   "sources": [
-    "dotproperty-rent"
-   ],
-   "walk_m": null,
-   "walk_min": null,
-   "station": null
-  },
-  "forrentcondoparkoriginchulasamyanmrtsamyancx124504": {
-   "name": "FOR RENT Condo Park Origin Chula-Samyan MRT-Sam Yan CX-124504",
-   "n": 1,
-   "rent_min": 30000,
-   "rent_med": 30000,
-   "rent_max": 30000,
-   "sqm_med": null,
-   "lat": 13.735302,
-   "lng": 100.522373,
-   "sources": [
-    "dotproperty-rent"
-   ],
-   "walk_m": null,
-   "walk_min": null,
-   "station": null
-  },
-  "forrentcondoparkoriginchulasamyanmrtsamyancx89050": {
-   "name": "FOR RENT Condo Park Origin Chula-Samyan MRT-Sam Yan CX-89050",
-   "n": 1,
-   "rent_min": 32000,
-   "rent_med": 32000,
-   "rent_max": 32000,
-   "sqm_med": null,
-   "lat": 13.735302,
-   "lng": 100.522373,
-   "sources": [
-    "dotproperty-rent"
-   ],
-   "walk_m": null,
-   "walk_min": null,
-   "station": null
-  },
-  "forrentcondoparkoriginchulasamyanmrtsamyancx113161": {
-   "name": "FOR RENT Condo Park Origin Chula-Samyan MRT-Sam Yan CX-113161",
-   "n": 1,
+  "185rajadamri": {
+   "name": "185 Rajadamri",
+   "n": 15,
    "rent_min": 65000,
-   "rent_med": 65000,
-   "rent_max": 65000,
+   "rent_med": 110000,
+   "rent_max": 200000,
    "sqm_med": null,
-   "lat": 13.735302,
-   "lng": 100.522373,
+   "lat": 13.735472,
+   "lng": 100.538939,
    "sources": [
     "dotproperty-rent"
    ],
-   "walk_m": null,
-   "walk_min": null,
-   "station": null
-  },
-  "focusatploenchit": {
-   "name": "Focus at Ploenchit",
-   "n": 1,
-   "rent_min": 27000,
-   "rent_med": 27000,
-   "rent_max": 27000,
-   "sqm_med": null,
-   "lat": 13.73969,
-   "lng": 100.551701,
-   "sources": [
-    "dotproperty-rent"
-   ],
-   "walk_m": 784,
-   "walk_min": 10.5,
-   "station": "Phloen Chit"
-  },
-  "klasscondolangsuan": {
-   "name": "Klass Condo Langsuan",
-   "n": 14,
-   "rent_min": 25000,
-   "rent_med": 36000,
-   "rent_max": 92500,
-   "sqm_med": null,
-   "lat": 13.741962,
-   "lng": 100.544239,
-   "sources": [
-    "dotproperty-rent"
-   ],
-   "walk_m": 339,
-   "walk_min": 4.5,
-   "station": "Chit Lom"
-  },
-  "thereservekasemsan3": {
-   "name": "The Reserve Kasemsan 3",
-   "n": 25,
-   "rent_min": 20000,
-   "rent_med": 25000,
-   "rent_max": 50000,
-   "sqm_med": null,
-   "lat": 13.749092,
-   "lng": 100.527481,
-   "sources": [
-    "dotproperty-rent"
-   ],
-   "walk_m": null,
-   "walk_min": null,
-   "station": null
-  },
-  "renovaresidencechidlom": {
-   "name": "Renova Residence Chidlom",
-   "n": 2,
-   "rent_min": 35000,
-   "rent_med": 35000,
-   "rent_max": 35000,
-   "sqm_med": null,
-   "lat": 13.746851,
-   "lng": 100.549509,
-   "sources": [
-    "dotproperty-rent"
-   ],
-   "walk_m": null,
-   "walk_min": null,
-   "station": null
-  },
-  "nobleambiencesarasin": {
-   "name": "Noble Ambience Sarasin",
-   "n": 4,
-   "rent_min": 23000,
-   "rent_med": 29000,
-   "rent_max": 35000,
-   "sqm_med": null,
-   "lat": 13.735216,
-   "lng": 100.53906,
-   "sources": [
-    "dotproperty-rent"
-   ],
-   "walk_m": 1289,
-   "walk_min": 17.2,
+   "walk_m": 1270,
+   "walk_min": 16.9,
    "station": "Chit Lom"
   },
   "lifeonewireless": {
    "name": "Life One Wireless",
-   "n": 50,
-   "rent_min": 19500,
-   "rent_med": 26000,
-   "rent_max": 58000,
-   "sqm_med": 35.0,
+   "n": 22,
+   "rent_min": 19000,
+   "rent_med": 30000,
+   "rent_max": 59000,
+   "sqm_med": 45.0,
    "lat": 13.747928,
    "lng": 100.548574,
    "sources": [
@@ -582,28 +440,108 @@
    "walk_min": 9.4,
    "station": "Phloen Chit"
   },
-  "theaddresschidlom": {
-   "name": "The Address Chidlom",
-   "n": 13,
-   "rent_min": 24000,
-   "rent_med": 30000,
-   "rent_max": 60000,
+  "qlangsuan": {
+   "name": "Q Langsuan",
+   "n": 9,
+   "rent_min": 65000,
+   "rent_med": 75000,
+   "rent_max": 90000,
    "sqm_med": null,
-   "lat": 13.748296,
-   "lng": 100.545634,
+   "lat": 13.738893,
+   "lng": 100.54298,
    "sources": [
     "dotproperty-rent"
    ],
-   "walk_m": 583,
-   "walk_min": 7.8,
+   "walk_m": 602,
+   "walk_min": 8.1,
    "station": "Chit Lom"
+  },
+  "sindhorntonson": {
+   "name": "Sindhorn Tonson",
+   "n": 8,
+   "rent_min": 120000,
+   "rent_med": 142500,
+   "rent_max": 180000,
+   "sqm_med": 87.0,
+   "lat": 13.734395,
+   "lng": 100.543937,
+   "sources": [
+    "dotproperty-rent"
+   ],
+   "walk_m": 1175,
+   "walk_min": 15.7,
+   "station": "Chit Lom"
+  },
+  "98wireless": {
+   "name": "98 Wireless",
+   "n": 6,
+   "rent_min": 210000,
+   "rent_med": 255000,
+   "rent_max": 450000,
+   "sqm_med": null,
+   "lat": 13.741769,
+   "lng": 100.546815,
+   "sources": [
+    "dotproperty-rent"
+   ],
+   "walk_m": 293,
+   "walk_min": 3.9,
+   "station": "Phloen Chit"
+  },
+  "muniqlangsuan": {
+   "name": "MUNIQ Langsuan",
+   "n": 4,
+   "rent_min": 60000,
+   "rent_med": 120000,
+   "rent_max": 120000,
+   "sqm_med": null,
+   "lat": 13.7349,
+   "lng": 100.544035,
+   "sources": [
+    "dotproperty-rent"
+   ],
+   "walk_m": 1117,
+   "walk_min": 14.9,
+   "station": "Chit Lom"
+  },
+  "sindhornresidence": {
+   "name": "Sindhorn Residence",
+   "n": 12,
+   "rent_min": 57000,
+   "rent_med": 105000,
+   "rent_max": 190000,
+   "sqm_med": 80.0,
+   "lat": 13.738739,
+   "lng": 100.544009,
+   "sources": [
+    "dotproperty-rent"
+   ],
+   "walk_m": 688,
+   "walk_min": 9.2,
+   "station": "Chit Lom"
+  },
+  "orientalresidence": {
+   "name": "Oriental Residence",
+   "n": 3,
+   "rent_min": 52000,
+   "rent_med": 55000,
+   "rent_max": 60000,
+   "sqm_med": null,
+   "lat": 13.738251,
+   "lng": 100.546295,
+   "sources": [
+    "dotproperty-rent"
+   ],
+   "walk_m": 700,
+   "walk_min": 9.3,
+   "station": "Phloen Chit"
   },
   "klasssarasinrajdamri": {
    "name": "Klass Sarasin-Rajdamri",
-   "n": 2,
+   "n": 4,
    "rent_min": 30000,
-   "rent_med": 40000,
-   "rent_max": 50000,
+   "rent_med": 52500,
+   "rent_max": 55000,
    "sqm_med": null,
    "lat": 13.734797,
    "lng": 100.540607,
@@ -614,11 +552,43 @@
    "walk_min": 18.0,
    "station": "Chit Lom"
   },
+  "langsuanville": {
+   "name": "Langsuan Ville",
+   "n": 4,
+   "rent_min": 48000,
+   "rent_med": 62500,
+   "rent_max": 80000,
+   "sqm_med": null,
+   "lat": 13.739686,
+   "lng": 100.540644,
+   "sources": [
+    "dotproperty-rent"
+   ],
+   "walk_m": 859,
+   "walk_min": 11.4,
+   "station": "Chit Lom"
+  },
+  "baannavarang": {
+   "name": "Baan Na Varang",
+   "n": 1,
+   "rent_min": 30000,
+   "rent_med": 30000,
+   "rent_max": 30000,
+   "sqm_med": null,
+   "lat": 13.741232,
+   "lng": 100.543549,
+   "sources": [
+    "dotproperty-rent"
+   ],
+   "walk_m": 357,
+   "walk_min": 4.8,
+   "station": "Chit Lom"
+  },
   "theseedmemoriessiam": {
    "name": "The Seed Memories Siam",
-   "n": 19,
+   "n": 10,
    "rent_min": 22000,
-   "rent_med": 25000,
+   "rent_med": 24500,
    "rent_max": 35000,
    "sqm_med": null,
    "lat": 13.747872,
@@ -630,31 +600,31 @@
    "walk_min": 3.5,
    "station": "Siam"
   },
-  "privebysansiri": {
-   "name": "Prive by Sansiri",
-   "n": 3,
-   "rent_min": 35000,
-   "rent_med": 35000,
-   "rent_max": 46000,
+  "theresidencesatsindhornkempinskihotelbangkok": {
+   "name": "The Residences at Sindhorn Kempinski Hotel Bangkok",
+   "n": 1,
+   "rent_min": 300000,
+   "rent_med": 300000,
+   "rent_max": 300000,
    "sqm_med": null,
-   "lat": 13.734952,
-   "lng": 100.546843,
+   "lat": 13.735978,
+   "lng": 100.543391,
    "sources": [
     "dotproperty-rent"
    ],
-   "walk_m": 1144,
-   "walk_min": 15.2,
-   "station": "Phloen Chit"
+   "walk_m": 1013,
+   "walk_min": 13.5,
+   "station": "Chit Lom"
   },
-  "thenestploenchit": {
-   "name": "The Nest Ploenchit",
-   "n": 6,
-   "rent_min": 28000,
-   "rent_med": 30000,
-   "rent_max": 30000,
+  "somkidgardens": {
+   "name": "Somkid Gardens",
+   "n": 3,
+   "rent_min": 150000,
+   "rent_med": 200000,
+   "rent_max": 250000,
    "sqm_med": null,
-   "lat": 13.746249,
-   "lng": 100.54952,
+   "lat": 13.745851,
+   "lng": 100.545495,
    "sources": [
     "dotproperty-rent"
    ],
@@ -662,28 +632,12 @@
    "walk_min": null,
    "station": null
   },
-  "theroomrama4": {
-   "name": "The Room Rama 4",
-   "n": 4,
-   "rent_min": 25000,
-   "rent_med": 35000,
-   "rent_max": 55000,
-   "sqm_med": null,
-   "lat": 13.736363,
-   "lng": 100.520819,
-   "sources": [
-    "dotproperty-rent"
-   ],
-   "walk_m": 1978,
-   "walk_min": 26.4,
-   "station": "Siam"
-  },
   "baansiriruedee": {
    "name": "Baan Siri Ruedee",
-   "n": 3,
+   "n": 2,
    "rent_min": 48000,
    "rent_med": 48000,
-   "rent_max": 50000,
+   "rent_max": 48000,
    "sqm_med": null,
    "lat": 13.741316,
    "lng": 100.549929,
@@ -696,10 +650,10 @@
   },
   "baanrajprasong": {
    "name": "Baan Rajprasong",
-   "n": 6,
-   "rent_min": 50000,
-   "rent_med": 75000,
-   "rent_max": 120000,
+   "n": 5,
+   "rent_min": 40000,
+   "rent_med": 50000,
+   "rent_max": 75000,
    "sqm_med": null,
    "lat": 13.738872,
    "lng": 100.540857,
@@ -710,53 +664,21 @@
    "walk_min": 13.9,
    "station": "Chit Lom"
   },
-  "sindhorntonson": {
-   "name": "Sindhorn Tonson",
-   "n": 1,
-   "rent_min": 115000,
-   "rent_med": 115000,
-   "rent_max": 115000,
+  "therajdamri": {
+   "name": "The Rajdamri",
+   "n": 21,
+   "rent_min": 50000,
+   "rent_med": 65000,
+   "rent_max": 85000,
    "sqm_med": null,
-   "lat": 13.734395,
-   "lng": 100.543937,
+   "lat": 13.739806,
+   "lng": 100.538828,
    "sources": [
     "dotproperty-rent"
    ],
-   "walk_m": 1175,
-   "walk_min": 15.7,
+   "walk_m": 749,
+   "walk_min": 10.0,
    "station": "Chit Lom"
-  },
-  "muniqlangsuan": {
-   "name": "MUNIQ Langsuan",
-   "n": 11,
-   "rent_min": 65000,
-   "rent_med": 72000,
-   "rent_max": 120000,
-   "sqm_med": null,
-   "lat": 13.7349,
-   "lng": 100.544035,
-   "sources": [
-    "dotproperty-rent"
-   ],
-   "walk_m": 1117,
-   "walk_min": 14.9,
-   "station": "Chit Lom"
-  },
-  "regentroyalplace1": {
-   "name": "Regent Royal Place 1",
-   "n": 2,
-   "rent_min": 28000,
-   "rent_med": 28000,
-   "rent_max": 28000,
-   "sqm_med": null,
-   "lat": 13.741062,
-   "lng": 100.541361,
-   "sources": [
-    "dotproperty-rent"
-   ],
-   "walk_m": null,
-   "walk_min": null,
-   "station": null
   },
   "magnoliasratchadamriboulevard": {
    "name": "Magnolias Ratchadamri Boulevard",
@@ -774,15 +696,15 @@
    "walk_min": 5.9,
    "station": "Chit Lom"
   },
-  "klasscondosiam": {
-   "name": "Klass Condo Siam",
-   "n": 3,
-   "rent_min": 30000,
-   "rent_med": 30000,
-   "rent_max": 40000,
+  "thereservekasemsan3": {
+   "name": "The Reserve Kasemsan 3",
+   "n": 9,
+   "rent_min": 20000,
+   "rent_med": 25000,
+   "rent_max": 25000,
    "sqm_med": null,
-   "lat": 13.748236,
-   "lng": 100.528594,
+   "lat": 13.749092,
+   "lng": 100.527481,
    "sources": [
     "dotproperty-rent"
    ],
@@ -790,127 +712,15 @@
    "walk_min": null,
    "station": null
   },
-  "coopersiam": {
-   "name": "Cooper Siam",
-   "n": 4,
-   "rent_min": 30000,
-   "rent_med": 33000,
-   "rent_max": 36000,
-   "sqm_med": null,
-   "lat": 13.746062,
-   "lng": 100.522324,
-   "sources": [
-    "dotproperty-rent"
-   ],
-   "walk_m": 850,
-   "walk_min": 11.3,
-   "station": "Siam"
-  },
-  "scopelangsuan": {
-   "name": "SCOPE Langsuan",
+  "renovaresidencechidlom": {
+   "name": "Renova Residence Chidlom",
    "n": 1,
-   "rent_min": 190000,
-   "rent_med": 190000,
-   "rent_max": 190000,
+   "rent_min": 35000,
+   "rent_med": 35000,
+   "rent_max": 35000,
    "sqm_med": null,
-   "lat": 13.742572,
-   "lng": 100.543612,
-   "sources": [
-    "dotproperty-rent"
-   ],
-   "walk_m": 179,
-   "walk_min": 2.4,
-   "station": "Chit Lom"
-  },
-  "185rajadamri": {
-   "name": "185 Rajadamri",
-   "n": 1,
-   "rent_min": 200000,
-   "rent_med": 200000,
-   "rent_max": 200000,
-   "sqm_med": null,
-   "lat": 13.735472,
-   "lng": 100.538939,
-   "sources": [
-    "dotproperty-rent"
-   ],
-   "walk_m": 1270,
-   "walk_min": 16.9,
-   "station": "Chit Lom"
-  },
-  "baannavarang": {
-   "name": "Baan Na Varang",
-   "n": 3,
-   "rent_min": 30000,
-   "rent_med": 30000,
-   "rent_max": 45000,
-   "sqm_med": null,
-   "lat": 13.741232,
-   "lng": 100.543549,
-   "sources": [
-    "dotproperty-rent"
-   ],
-   "walk_m": 357,
-   "walk_min": 4.8,
-   "station": "Chit Lom"
-  },
-  "sindhornresidence": {
-   "name": "Sindhorn Residence",
-   "n": 2,
-   "rent_min": 100000,
-   "rent_med": 100000,
-   "rent_max": 100000,
-   "sqm_med": null,
-   "lat": 13.738739,
-   "lng": 100.544009,
-   "sources": [
-    "dotproperty-rent"
-   ],
-   "walk_m": 688,
-   "walk_min": 9.2,
-   "station": "Chit Lom"
-  },
-  "tripleyresidence": {
-   "name": "TRIPLE Y RESIDENCE",
-   "n": 3,
-   "rent_min": 28000,
-   "rent_med": 28000,
-   "rent_max": 30000,
-   "sqm_med": null,
-   "lat": 13.734848,
-   "lng": 100.526184,
-   "sources": [
-    "dotproperty-rent"
-   ],
-   "walk_m": 1640,
-   "walk_min": 21.9,
-   "station": "Siam"
-  },
-  "langsuanville": {
-   "name": "Langsuan Ville",
-   "n": 2,
-   "rent_min": 45000,
-   "rent_med": 55000,
-   "rent_max": 65000,
-   "sqm_med": null,
-   "lat": 13.739686,
-   "lng": 100.540644,
-   "sources": [
-    "dotproperty-rent"
-   ],
-   "walk_m": 859,
-   "walk_min": 11.4,
-   "station": "Chit Lom"
-  },
-  "somkidgardens": {
-   "name": "Somkid Gardens",
-   "n": 1,
-   "rent_min": 85000,
-   "rent_med": 85000,
-   "rent_max": 85000,
-   "sqm_med": null,
-   "lat": 13.745851,
-   "lng": 100.545495,
+   "lat": 13.746851,
+   "lng": 100.549509,
    "sources": [
     "dotproperty-rent"
    ],
@@ -920,9 +730,9 @@
   },
   "hansarrajdamri": {
    "name": "Hansar Rajdamri",
-   "n": 1,
-   "rent_min": 100000,
-   "rent_med": 100000,
+   "n": 10,
+   "rent_min": 60000,
+   "rent_med": 70000,
    "rent_max": 100000,
    "sqm_med": null,
    "lat": 13.740372,
@@ -934,15 +744,47 @@
    "walk_min": 11.2,
    "station": "Chit Lom"
   },
-  "theroyalplace2": {
-   "name": "The Royal Place 2",
+  "nobleambiencesarasin": {
+   "name": "Noble Ambience Sarasin",
+   "n": 2,
+   "rent_min": 23000,
+   "rent_med": 29000,
+   "rent_max": 35000,
+   "sqm_med": null,
+   "lat": 13.735216,
+   "lng": 100.53906,
+   "sources": [
+    "dotproperty-rent"
+   ],
+   "walk_m": 1289,
+   "walk_min": 17.2,
+   "station": "Chit Lom"
+  },
+  "privebysansiri": {
+   "name": "Prive by Sansiri",
    "n": 1,
-   "rent_min": 30000,
+   "rent_min": 35000,
+   "rent_med": 35000,
+   "rent_max": 35000,
+   "sqm_med": null,
+   "lat": 13.734952,
+   "lng": 100.546843,
+   "sources": [
+    "dotproperty-rent"
+   ],
+   "walk_m": 1144,
+   "walk_min": 15.2,
+   "station": "Phloen Chit"
+  },
+  "thenestploenchit": {
+   "name": "The Nest Ploenchit",
+   "n": 3,
+   "rent_min": 28000,
    "rent_med": 30000,
    "rent_max": 30000,
    "sqm_med": null,
-   "lat": 13.739582,
-   "lng": 100.541585,
+   "lat": 13.746249,
+   "lng": 100.54952,
    "sources": [
     "dotproperty-rent"
    ],
@@ -950,28 +792,172 @@
    "walk_min": null,
    "station": null
   },
-  "condoonesiam": {
-   "name": "Condo One Siam",
-   "n": 1,
-   "rent_min": 20000,
-   "rent_med": 20000,
-   "rent_max": 20000,
+  "klasscondolangsuan": {
+   "name": "Klass Condo Langsuan",
+   "n": 4,
+   "rent_min": 37000,
+   "rent_med": 46500,
+   "rent_max": 60000,
    "sqm_med": null,
-   "lat": 13.749195,
-   "lng": 100.527752,
+   "lat": 13.741962,
+   "lng": 100.544239,
    "sources": [
     "dotproperty-rent"
    ],
-   "walk_m": 411,
-   "walk_min": 5.5,
+   "walk_m": 339,
+   "walk_min": 4.5,
+   "station": "Chit Lom"
+  },
+  "theroomrama4": {
+   "name": "The Room Rama 4",
+   "n": 1,
+   "rent_min": 25000,
+   "rent_med": 25000,
+   "rent_max": 25000,
+   "sqm_med": null,
+   "lat": 13.736363,
+   "lng": 100.520819,
+   "sources": [
+    "dotproperty-rent"
+   ],
+   "walk_m": 1978,
+   "walk_min": 26.4,
    "station": "Siam"
+  },
+  "lamaisonruamrudee": {
+   "name": "La Maison Ruamrudee",
+   "n": 1,
+   "rent_min": 70000,
+   "rent_med": 70000,
+   "rent_max": 70000,
+   "sqm_med": null,
+   "lat": 13.738508,
+   "lng": 100.550107,
+   "sources": [
+    "dotproperty-rent"
+   ],
+   "walk_m": null,
+   "walk_min": null,
+   "station": null
+  },
+  "regentroyalplace1": {
+   "name": "Regent Royal Place 1",
+   "n": 1,
+   "rent_min": 28000,
+   "rent_med": 28000,
+   "rent_max": 28000,
+   "sqm_med": null,
+   "lat": 13.741062,
+   "lng": 100.541361,
+   "sources": [
+    "dotproperty-rent"
+   ],
+   "walk_m": null,
+   "walk_min": null,
+   "station": null
+  },
+  "grandlangsuan": {
+   "name": "Grand Langsuan",
+   "n": 1,
+   "rent_min": 95000,
+   "rent_med": 95000,
+   "rent_max": 95000,
+   "sqm_med": null,
+   "lat": 13.739767,
+   "lng": 100.543273,
+   "sources": [
+    "dotproperty-rent"
+   ],
+   "walk_m": null,
+   "walk_min": null,
+   "station": null
+  },
+  "coopersiam": {
+   "name": "Cooper Siam",
+   "n": 4,
+   "rent_min": 30000,
+   "rent_med": 31250,
+   "rent_max": 36000,
+   "sqm_med": null,
+   "lat": 13.746062,
+   "lng": 100.522324,
+   "sources": [
+    "dotproperty-rent"
+   ],
+   "walk_m": 850,
+   "walk_min": 11.3,
+   "station": "Siam"
+  },
+  "navararesidence": {
+   "name": "Na Vara Residence",
+   "n": 1,
+   "rent_min": 180000,
+   "rent_med": 180000,
+   "rent_max": 180000,
+   "sqm_med": null,
+   "lat": 13.741866,
+   "lng": 100.544318,
+   "sources": [
+    "dotproperty-rent"
+   ],
+   "walk_m": 349,
+   "walk_min": 4.7,
+   "station": "Chit Lom"
+  },
+  "presidentplace": {
+   "name": "President Place",
+   "n": 1,
+   "rent_min": 75000,
+   "rent_med": 75000,
+   "rent_max": 75000,
+   "sqm_med": null,
+   "lat": 13.746015,
+   "lng": 100.541791,
+   "sources": [
+    "dotproperty-rent"
+   ],
+   "walk_m": 335,
+   "walk_min": 4.5,
+   "station": "Chit Lom"
+  },
+  "klasscondosiam": {
+   "name": "Klass Condo Siam",
+   "n": 1,
+   "rent_min": 30000,
+   "rent_med": 30000,
+   "rent_max": 30000,
+   "sqm_med": null,
+   "lat": 13.748236,
+   "lng": 100.528594,
+   "sources": [
+    "dotproperty-rent"
+   ],
+   "walk_m": null,
+   "walk_min": null,
+   "station": null
+  },
+  "newhouse": {
+   "name": "New House",
+   "n": 3,
+   "rent_min": 60000,
+   "rent_med": 70000,
+   "rent_max": 75000,
+   "sqm_med": null,
+   "lat": 13.745543,
+   "lng": 100.545614,
+   "sources": [
+    "dotproperty-rent"
+   ],
+   "walk_m": 386,
+   "walk_min": 5.2,
+   "station": "Chit Lom"
   },
   "chamchurisquareresidence": {
    "name": "Chamchuri Square Residence",
    "n": 1,
-   "rent_min": 55000,
-   "rent_med": 55000,
-   "rent_max": 55000,
+   "rent_min": 28000,
+   "rent_med": 28000,
+   "rent_max": 28000,
    "sqm_med": null,
    "lat": 13.733316,
    "lng": 100.529216,
@@ -982,89 +968,25 @@
    "walk_min": 20.4,
    "station": "Siam"
   },
-  "forrentcondoallseasonsmansionbtsphloenchitcx117684": {
-   "name": "FOR RENT Condo All Seasons Mansion BTS-Phloen Chit CX-117684",
+  "parkoriginratchathewi": {
+   "name": "Park Origin Ratchathewi",
    "n": 1,
-   "rent_min": 60000,
-   "rent_med": 60000,
-   "rent_max": 60000,
-   "sqm_med": null,
-   "lat": 13.73928,
-   "lng": 100.549215,
+   "rent_min": 62000,
+   "rent_med": 62000,
+   "rent_max": 62000,
+   "sqm_med": 60.0,
+   "lat": 13.754513,
+   "lng": 100.527794,
    "sources": [
     "dotproperty-rent"
    ],
-   "walk_m": null,
-   "walk_min": null,
-   "station": null
-  },
-  "royalresidencepark": {
-   "name": "Royal Residence Park",
-   "n": 1,
-   "rent_min": 150000,
-   "rent_med": 150000,
-   "rent_max": 150000,
-   "sqm_med": null,
-   "lat": 13.734708,
-   "lng": 100.546516,
-   "sources": [
-    "dotproperty-rent"
-   ],
-   "walk_m": null,
-   "walk_min": null,
-   "station": null
-  },
-  "tonsononeresidence": {
-   "name": "Tonson One Residence",
-   "n": 2,
-   "rent_min": 60000,
-   "rent_med": 90000,
-   "rent_max": 120000,
-   "sqm_med": null,
-   "lat": 13.742338,
-   "lng": 100.545481,
-   "sources": [
-    "dotproperty-rent"
-   ],
-   "walk_m": 280,
-   "walk_min": 3.7,
-   "station": "Chit Lom"
-  },
-  "98wireless": {
-   "name": "98 Wireless",
-   "n": 1,
-   "rent_min": 450000,
-   "rent_med": 450000,
-   "rent_max": 450000,
-   "sqm_med": null,
-   "lat": 13.741769,
-   "lng": 100.546815,
-   "sources": [
-    "dotproperty-rent"
-   ],
-   "walk_m": 293,
-   "walk_min": 3.9,
-   "station": "Phloen Chit"
-  },
-  "forrentcondothegrandcondobtsratchadamricx97257": {
-   "name": "FOR RENT Condo The Grand Condo BTS-Ratchadamri CX-97257",
-   "n": 1,
-   "rent_min": 25000,
-   "rent_med": 25000,
-   "rent_max": 25000,
-   "sqm_med": null,
-   "lat": 13.74019,
-   "lng": 100.540309,
-   "sources": [
-    "dotproperty-rent"
-   ],
-   "walk_m": null,
-   "walk_min": null,
-   "station": null
+   "walk_m": 662,
+   "walk_min": 8.8,
+   "station": "Ratchathewi"
   },
   "ideoqratchathewi": {
    "name": "Ideo Q Ratchathewi",
-   "n": 21,
+   "n": 23,
    "rent_min": 18000,
    "rent_med": 20000,
    "rent_max": 43000,
@@ -1078,9 +1000,41 @@
    "walk_min": 5.7,
    "station": "Ratchathewi"
   },
+  "wittayucomplex": {
+   "name": "Wittayu Complex",
+   "n": 1,
+   "rent_min": 30500,
+   "rent_med": 30500,
+   "rent_max": 30500,
+   "sqm_med": 102.0,
+   "lat": 13.748651,
+   "lng": 100.549295,
+   "sources": [
+    "dotproperty-rent"
+   ],
+   "walk_m": 845,
+   "walk_min": 9.8,
+   "station": "Phloen Chit"
+  },
+  "supalaipremierratchathewi": {
+   "name": "Supalai Premier Ratchathewi",
+   "n": 3,
+   "rent_min": 22000,
+   "rent_med": 23000,
+   "rent_max": 32000,
+   "sqm_med": null,
+   "lat": 13.75496,
+   "lng": 100.525967,
+   "sources": [
+    "dotproperty-rent"
+   ],
+   "walk_m": 864,
+   "walk_min": 11.5,
+   "station": "Ratchathewi"
+  },
   "wishsignaturemidtownsiam": {
    "name": "Wish Signature Midtown Siam",
-   "n": 43,
+   "n": 38,
    "rent_min": 16000,
    "rent_med": 23000,
    "rent_max": 35000,
@@ -1093,70 +1047,6 @@
    "walk_m": 556,
    "walk_min": 7.4,
    "station": "Ratchathewi"
-  },
-  "maestro14siamratchathewi": {
-   "name": "Maestro 14 Siam - Ratchathewi",
-   "n": 3,
-   "rent_min": 19000,
-   "rent_med": 20000,
-   "rent_max": 23000,
-   "sqm_med": null,
-   "lat": 13.750698,
-   "lng": 100.529347,
-   "sources": [
-    "dotproperty-rent"
-   ],
-   "walk_m": 730,
-   "walk_min": 9.7,
-   "station": "Ratchathewi"
-  },
-  "wittayucomplex": {
-   "name": "Wittayu Complex",
-   "n": 1,
-   "rent_min": 30500,
-   "rent_med": 30500,
-   "rent_max": 30500,
-   "sqm_med": 96.0,
-   "lat": 13.748651,
-   "lng": 100.549295,
-   "sources": [
-    "dotproperty-rent"
-   ],
-   "walk_m": 845,
-   "walk_min": 9.8,
-   "station": "Phloen Chit"
-  },
-  "ideoververatchaprarop": {
-   "name": "Ideo Verve Ratchaprarop",
-   "n": 1,
-   "rent_min": 20000,
-   "rent_med": 20000,
-   "rent_max": 20000,
-   "sqm_med": null,
-   "lat": 13.754665,
-   "lng": 100.542459,
-   "sources": [
-    "dotproperty-rent"
-   ],
-   "walk_m": 1202,
-   "walk_min": 16.0,
-   "station": "Phaya Thai"
-  },
-  "qchidlomphetchaburi": {
-   "name": "Q Chidlom-Phetchaburi",
-   "n": 3,
-   "rent_min": 18000,
-   "rent_med": 22000,
-   "rent_max": 30000,
-   "sqm_med": 35.0,
-   "lat": 13.749405,
-   "lng": 100.543866,
-   "sources": [
-    "dotproperty-rent"
-   ],
-   "walk_m": 819,
-   "walk_min": 10.9,
-   "station": "Chit Lom"
   },
   "chewathairatchaprarop": {
    "name": "Chewathai Ratchaprarop",
@@ -1174,12 +1064,28 @@
    "walk_min": 18.9,
    "station": "Phaya Thai"
   },
+  "theextrophayathairangnam": {
+   "name": " The Extro Phayathai - Rangnam",
+   "n": 4,
+   "rent_min": 29000,
+   "rent_med": 31950,
+   "rent_max": 36000,
+   "sqm_med": null,
+   "lat": 13.760424,
+   "lng": 100.539314,
+   "sources": [
+    "dotproperty-rent"
+   ],
+   "walk_m": 831,
+   "walk_min": 11.1,
+   "station": "Phaya Thai"
+  },
   "supalaielitephayathai": {
    "name": "Supalai Elite Phayathai",
-   "n": 2,
+   "n": 1,
    "rent_min": 25000,
-   "rent_med": 25500,
-   "rent_max": 26000,
+   "rent_med": 25000,
+   "rent_max": 25000,
    "sqm_med": null,
    "lat": 13.756952,
    "lng": 100.539366,
@@ -1190,37 +1096,21 @@
    "walk_min": 10.1,
    "station": "Phaya Thai"
   },
-  "granddiamondpratunam": {
-   "name": "Grand Diamond Pratunam",
-   "n": 1,
-   "rent_min": 25000,
-   "rent_med": 25000,
-   "rent_max": 25000,
+  "qchidlomphetchaburi": {
+   "name": "Q Chidlom-Phetchaburi",
+   "n": 3,
+   "rent_min": 22000,
+   "rent_med": 28000,
+   "rent_max": 30000,
    "sqm_med": null,
-   "lat": 13.750684,
-   "lng": 100.538599,
+   "lat": 13.749405,
+   "lng": 100.543866,
    "sources": [
     "dotproperty-rent"
    ],
-   "walk_m": 1175,
-   "walk_min": 15.7,
-   "station": "Siam"
-  },
-  "baanklangkrungsiampathumwan": {
-   "name": "Baan Klang Krung Siam - Pathumwan",
-   "n": 1,
-   "rent_min": 23500,
-   "rent_med": 23500,
-   "rent_max": 23500,
-   "sqm_med": null,
-   "lat": 13.752697,
-   "lng": 100.532829,
-   "sources": [
-    "dotproperty-rent"
-   ],
-   "walk_m": 283,
-   "walk_min": 3.8,
-   "station": "Ratchathewi"
+   "walk_m": 819,
+   "walk_min": 10.9,
+   "station": "Chit Lom"
   },
   "theaddresspathumwan": {
    "name": "The Address Pathumwan",
@@ -1238,6 +1128,22 @@
    "walk_min": null,
    "station": null
   },
+  "maestro14siamratchathewi": {
+   "name": "Maestro 14 Siam - Ratchathewi",
+   "n": 1,
+   "rent_min": 20000,
+   "rent_med": 20000,
+   "rent_max": 20000,
+   "sqm_med": null,
+   "lat": 13.750698,
+   "lng": 100.529347,
+   "sources": [
+    "dotproperty-rent"
+   ],
+   "walk_m": 730,
+   "walk_min": 9.7,
+   "station": "Ratchathewi"
+  },
   "rhythmrangnam": {
    "name": "Rhythm Rangnam",
    "n": 2,
@@ -1253,6 +1159,22 @@
    "walk_m": 568,
    "walk_min": 7.6,
    "station": "Phaya Thai"
+  },
+  "baanklangkrungsiampathumwan": {
+   "name": "Baan Klang Krung Siam - Pathumwan",
+   "n": 3,
+   "rent_min": 21000,
+   "rent_med": 40000,
+   "rent_max": 55000,
+   "sqm_med": null,
+   "lat": 13.752697,
+   "lng": 100.532829,
+   "sources": [
+    "dotproperty-rent"
+   ],
+   "walk_m": 283,
+   "walk_min": 3.8,
+   "station": "Ratchathewi"
   },
   "wishsiam": {
    "name": "Wish @ Siam",
@@ -1270,60 +1192,28 @@
    "walk_min": null,
    "station": null
   },
-  "supalaipremierratchathewi": {
-   "name": "Supalai Premier Ratchathewi",
-   "n": 2,
-   "rent_min": 22000,
-   "rent_med": 27000,
-   "rent_max": 32000,
-   "sqm_med": null,
-   "lat": 13.75496,
-   "lng": 100.525967,
+  "connerratchathewi": {
+   "name": "CONNER Ratchathewi",
+   "n": 1,
+   "rent_min": 43000,
+   "rent_med": 43000,
+   "rent_max": 43000,
+   "sqm_med": 37.0,
+   "lat": 13.754129,
+   "lng": 100.529183,
    "sources": [
     "dotproperty-rent"
    ],
-   "walk_m": 864,
-   "walk_min": 11.5,
+   "walk_m": 511,
+   "walk_min": 6.8,
    "station": "Ratchathewi"
-  },
-  "ideomobiphayathai": {
-   "name": "Ideo Mobi Phayathai",
-   "n": 1,
-   "rent_min": 17000,
-   "rent_med": 17000,
-   "rent_max": 17000,
-   "sqm_med": null,
-   "lat": 13.759151,
-   "lng": 100.532772,
-   "sources": [
-    "dotproperty-rent"
-   ],
-   "walk_m": 300,
-   "walk_min": 4.0,
-   "station": "Phaya Thai"
-  },
-  "ideoq9": {
-   "name": "เช่า คอนโด Ideo Q ราชเทวี ชั้น 9",
-   "n": 1,
-   "rent_min": 18000,
-   "rent_med": 18000,
-   "rent_max": 18000,
-   "sqm_med": null,
-   "lat": 13.752761,
-   "lng": 100.533931,
-   "sources": [
-    "dotproperty-rent"
-   ],
-   "walk_m": null,
-   "walk_min": null,
-   "station": null
   },
   "parkoriginphayathai": {
    "name": "Park Origin Phayathai",
    "n": 1,
-   "rent_min": 25000,
-   "rent_med": 25000,
-   "rent_max": 25000,
+   "rent_min": 26000,
+   "rent_med": 26000,
+   "rent_max": 26000,
    "sqm_med": null,
    "lat": 13.759411,
    "lng": 100.533374,
