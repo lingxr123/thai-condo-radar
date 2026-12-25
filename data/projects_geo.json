@@ -1939,5 +1939,8 @@
   "osm_type": "building:apartments",
   "overlap": 2,
   "dist_to_anchor_m": 1176
+ },
+ "Grand Ville House 2": {
+  "status": "missing"
  }
 }
