@@ -1942,5 +1942,23 @@
  },
  "Grand Ville House 2": {
   "status": "missing"
+ },
+ "Pearl Residences Sukhumvit 24": {
+  "status": "ok",
+  "lat": 13.727962,
+  "lng": 100.5692976,
+  "osm_name": "Oakwood Residence Sukhumvit 24",
+  "osm_type": "tourism:hotel",
+  "overlap": 2,
+  "dist_to_anchor_m": 4273
+ },
+ "Turnberry Sukhumvit 33": {
+  "status": "ok",
+  "lat": 13.7359379,
+  "lng": 100.5674486,
+  "osm_name": "Noble Around Sukhumvit 33",
+  "osm_type": "building:apartments",
+  "overlap": 2,
+  "dist_to_anchor_m": 3731
  }
 }
