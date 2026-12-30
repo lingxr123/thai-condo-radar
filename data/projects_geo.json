@@ -1960,5 +1960,12 @@
   "osm_type": "building:apartments",
   "overlap": 2,
   "dist_to_anchor_m": 3731
+ },
+ "Phirom Garden Residence": {
+  "status": "ok",
+  "lat": 13.6981069,
+  "lng": 100.6038484,
+  "osm_name": "Viva Garden Residence",
+  "dist_to_anchor_m": 9212
  }
 }
