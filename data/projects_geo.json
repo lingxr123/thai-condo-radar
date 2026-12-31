@@ -1967,5 +1967,12 @@
   "lng": 100.6038484,
   "osm_name": "Viva Garden Residence",
   "dist_to_anchor_m": 9212
+ },
+ "First Tower": {
+  "status": "ok",
+  "lat": 13.7479495,
+  "lng": 100.552644,
+  "osm_name": "First Tower Condominium",
+  "dist_to_anchor_m": 1944
  }
 }
