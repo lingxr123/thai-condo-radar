@@ -1974,5 +1974,12 @@
   "lng": 100.552644,
   "osm_name": "First Tower Condominium",
   "dist_to_anchor_m": 1944
+ },
+ "The Teak Sukhumvit 39": {
+  "status": "ok",
+  "lat": 13.7371826,
+  "lng": 100.5709945,
+  "osm_name": "TRIBE Living Bangkok Sukhumvit 39 by AccorHotels",
+  "dist_to_anchor_m": 4058
  }
 }
